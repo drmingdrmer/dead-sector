@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" href="./assets/textures/yard/sector-192.png">
   <link rel="manifest" href="./assets/sector.webmanifest">
   <link rel="preload" as="image" href="./assets/textures/yard/dead-sector-title.webp" fetchpriority="high">
-  <link rel="stylesheet" href="./src/ui/game.css?v=45549c498356">
-  <link rel="stylesheet" href="./src/ui/touch.css?v=45549c498356">
+  <link rel="stylesheet" href="./src/ui/game.css?v=12fefe9013b9">
+  <link rel="stylesheet" href="./src/ui/touch.css?v=12fefe9013b9">
 </head>
 <body>
   <main>
@@ -429,9 +429,9 @@
     let recovery;
     try {
       if (localFile) throw new Error(`请启动本地服务，再访问 ${preview}`);
-      recovery = await import('./src/loading/recovery.js?v=45549c498356');
+      recovery = await import('./src/loading/recovery.js?v=12fefe9013b9');
       await recovery.startGame(async () => {
-        const { initialize } = await import('./src/game.js?v=45549c498356');
+        const { initialize } = await import('./src/game.js?v=12fefe9013b9');
         await initialize();
       });
     } catch (error) {

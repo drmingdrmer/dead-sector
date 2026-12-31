@@ -1,0 +1,52 @@
+{
+  "kind": "supply",
+  "resource": "health",
+  "label": "医疗箱",
+  "color": "#ff6666",
+  "scale": [0.61, 0.62, 0.61],
+  "stats": {"capacity": 25},
+  "model": {
+    "file": "supply-crate.glb",
+    "materials": {"pine green": "crateShell", "sage green": "crateLid", "charcoal": "crateHardware"},
+    "panels": {"body": {"side": 1, "top": 2, "end": 0}, "lid": {"side": 3, "top": 2, "end": 3}},
+    "source": "supply-crate.sculta"
+  },
+  "materials": {
+    "crateShell": {
+      "map": "textures/medical.svg",
+      "color": "#ffffff",
+      "roughness": 0.47,
+      "metalness": 0.1,
+      "bumpMap": "textures/medical-height.svg",
+      "bumpScale": 0.58,
+      "emissiveMap": "textures/medical.svg",
+      "emissive": "#ffffff",
+      "emissiveIntensity": 0.16,
+      "reflections": true
+    },
+    "crateLid": {
+      "map": "textures/medical.svg",
+      "color": "#ffffff",
+      "roughness": 0.42,
+      "metalness": 0.09,
+      "bumpMap": "textures/medical-height.svg",
+      "bumpScale": 0.46,
+      "emissiveMap": "textures/medical.svg",
+      "emissive": "#ffffff",
+      "emissiveIntensity": 0.12,
+      "reflections": true
+    },
+    "crateHardware": {
+      "map": "textures/iron.jpg",
+      "color": "#7f827d",
+      "roughness": 1,
+      "metalness": 1,
+      "roughnessMap": "textures/iron-surface.png",
+      "metalnessMap": "textures/iron-surface.png",
+      "bumpMap": "textures/iron-height.png",
+      "bumpScale": 0.24,
+      "reflections": true
+    }
+  },
+  "audio": {"supply": ["audio/pickup-supply.wav", 0.49]}
+}

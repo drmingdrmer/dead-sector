@@ -1,0 +1,26 @@
+{
+  "kind": "drop",
+  "resource": "plasma",
+  "scale": [0.74, 0.65, 0.76],
+  "amount": 2,
+  "model": {
+    "file": "shell-kit.glb",
+    "materials": {"cache": "fieldPack"},
+    "panels": {"carrier": {"side": 3, "top": 3, "end": 3}},
+    "source": "shell-kit.sculta"
+  },
+  "materials": {
+    "fieldPack": {
+      "map": "textures/field-pack.svg",
+      "color": "#ffffff",
+      "roughness": 0.81,
+      "metalness": 0.04,
+      "bumpMap": "textures/field-pack-height.svg",
+      "bumpScale": 0.54,
+      "emissiveMap": "textures/field-pack.svg",
+      "emissive": "#fffbe9",
+      "emissiveIntensity": 0.24
+    }
+  },
+  "audio": {"shell-kit.pickup": ["audio/pickup-supply.wav", 0.32]}
+}

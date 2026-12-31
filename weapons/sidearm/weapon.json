@@ -1,0 +1,76 @@
+{
+  "label": "手枪",
+  "key": "1",
+  "starter": true,
+  "ammo": "sidearm",
+  "traits": {"guardWeakSpots": true, "interruptPounce": true, "stunOnHeadHit": true},
+  "sound": "shot",
+  "stats": {
+    "start": 54,
+    "low": 6,
+    "interval": 0.155,
+    "speed": 158,
+    "range": 120,
+    "damage": 1,
+    "armorWear": 0.75,
+    "stagger": 0.1,
+    "kick": 0.86,
+    "spread": {"first": 0.14, "full": 0.58, "aimed": 0.44},
+    "noiseRadius": 34,
+    "volume": 1,
+    "flash": 0.048,
+    "viewScale": 0.34,
+    "reload": 0.95,
+    "muzzle": [0, 0.039, -0.306],
+    "magazine": 18
+  },
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png"},
+  "projectile": {
+    "core": [4.2, 2.45, 0.9],
+    "tail": "#ffb258",
+    "size": [1, 1, 1],
+    "width": 1,
+    "glow": "#ffb251",
+    "haloSize": 0.095,
+    "muzzle": "#ffa23d",
+    "light": "#ffbf73",
+    "flame": "#ff7726",
+    "energy": 47,
+    "flashWidth": 0.87,
+    "smoke": 0.31
+  },
+  "guide": "开局装备",
+  "tip": "与加特林共用弹药",
+  "pickup": {"color": "#ffe6ae"},
+  "portrait": "textures/portrait.webp",
+  "model": {"source": "sidearm.sculta", "file": "sidearm.glb", "materials": {"sidearm shell": "shell", "black oxide": "oxide"}},
+  "materials": {
+    "oxide": {
+      "map": "textures/slide-machined.jpg",
+      "color": "#ffffff",
+      "roughness": 0.41,
+      "metalness": 0.55,
+      "bumpMap": "textures/slide-height.png",
+      "bumpScale": 1.54,
+      "reflections": true
+    },
+    "shell": {
+      "map": "textures/tempered-color.webp",
+      "color": "#ffffff",
+      "bumpMap": "textures/machined-height.png",
+      "bumpScale": 1.36,
+      "roughness": 1,
+      "metalness": 1,
+      "roughnessMap": "textures/machined-surface.png",
+      "metalnessMap": "textures/machined-surface.png",
+      "reflections": true
+    }
+  },
+  "audio": {
+    "shot": [["audio/report-01.wav", "audio/report-02.wav", "audio/report-03.wav"], 0.92],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36],
+    "reloadStart": ["audio/weapon-equip.wav", 0.33],
+    "reloadReady": ["audio/impact-metal-02.wav", 0.22]
+  }
+}

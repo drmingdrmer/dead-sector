@@ -1,0 +1,105 @@
+{
+  "label": "散弹枪",
+  "key": "3",
+  "ammo": "scatter",
+  "traits": {},
+  "sound": "shot",
+  "windupSound": "brace",
+  "stats": {
+    "start": 20,
+    "low": 4,
+    "interval": 0.86,
+    "speed": 138,
+    "range": 120,
+    "damage": 1.4,
+    "armorWear": 0.65,
+    "stagger": 0.24,
+    "kick": 3.6,
+    "spread": {"first": 0.14, "full": 0.48, "aimed": 0.64},
+    "noiseRadius": 34,
+    "volume": 1,
+    "flash": 0.085,
+    "viewScale": 0.31,
+    "windup": 0.1,
+    "pellets": 6,
+    "volley": {"size": 1, "radius": 0.045},
+    "muzzle": [0, 0.034, -0.416]
+  },
+  "recoil": {
+    "camera": 0.1,
+    "reduced": 0.35,
+    "travel": [0.018, 0.021],
+    "attackFraction": 0.3,
+    "recoveryFraction": 0.34,
+    "pitch": [0.038, 0.042]
+  },
+  "behavior": "behavior.js",
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png"},
+  "projectile": {
+    "core": [4.2, 2.45, 0.9],
+    "tail": "#ffb258",
+    "size": [0.92, 0.92, 0.8],
+    "width": 0.84,
+    "glow": "#ffb251",
+    "haloSize": 0.072,
+    "muzzle": "#ffa23d",
+    "light": "#ffbf73",
+    "flame": "#ff7726",
+    "energy": 59,
+    "flashWidth": 1.22,
+    "smoke": 0.17
+  },
+  "guide": "每次 {rounds} 发 · {pellets} 颗弹丸",
+  "tip": "近距离重击 · 每次消耗 {rounds} 发散弹",
+  "pickup": {"color": "#f9bd65"},
+  "portrait": "textures/portrait.webp",
+  "model": {
+    "source": "scatter.sculta",
+    "file": "scatter.glb",
+    "panels": {
+      "mantle": {"side": 0, "top": 1, "end": 2, "fitBack": true},
+      "crown": {"side": 1, "top": 3, "end": 2},
+      "port": {"side": 1, "top": 3, "end": 3},
+      "starboard": {"side": 1, "top": 3, "end": 3},
+      "stock": {"side": 3, "top": 3, "end": 3},
+      "bridge": {"side": 3, "top": 1, "end": 2}
+    },
+    "materials": {
+      "scatter plates": "shell",
+      "induction fin": "shell",
+      "flux strip": "lens",
+      "graphite": "grip",
+      "power indicator": "shell"
+    }
+  },
+  "materials": {
+    "shell": {
+      "map": "textures/casing.png",
+      "color": "#b5cfee",
+      "metalness": 1,
+      "roughness": 0.96,
+      "bumpMap": "textures/casing-surface.webp",
+      "bumpScale": 0.73,
+      "roughnessMap": "textures/casing-surface.webp",
+      "metalnessMap": "textures/casing-surface.webp",
+      "reflections": true
+    },
+    "lens": {"color": "#87776a", "metalness": 0.7, "roughness": 0.39, "reflections": true},
+    "grip": {
+      "map": "textures/grip.jpg",
+      "tint": ["#e4e9f1", 0.81],
+      "bumpMap": "textures/grip-height.png",
+      "bumpScale": 0.065,
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  },
+  "audio": {
+    "shot": [["audio/report-01.wav", "audio/report-02.wav"], 1.34],
+    "brace": ["audio/scatter-brace.wav", 0.27],
+    "pull": ["audio/scatter-pull.wav", 0.32],
+    "seat": ["audio/scatter-seat.wav", 0.39],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "role": "ember",
+  "guide": {"label": "炽脊兽", "status": "追击", "detail": "火球会留下火带。它伏低时，向侧面躲开扑击。近身打碎尸体会溅出熔岩。", "color": "#ff975d"},
+  "stats": {
+    "health": 2.35,
+    "speed": 3.816,
+    "evadeSpeed": 4.56,
+    "spacing": 1.8,
+    "sight": 34,
+    "reach": 33,
+    "period": 1.87,
+    "release": 0.265,
+    "projectileSpeed": 26.1,
+    "damage": 10,
+    "projectileLead": 0.12,
+    "projectileLifetime": 1.3333333333333333,
+    "projectileRadius": 0.3,
+    "blast": {
+      "radius": 1.75, "damage": 0.72, "minForce": 0.18, "armorWear": 0.5, "selfDamage": 5,
+      "shoveDistance": 1.12
+    },
+    "crossfire": {"damage": 1.17, "armorWear": 1, "staggerRecovery": 0.78, "shellExposure": 0.92},
+    "turnRate": 9,
+    "remains": {"health": 4, "rounds": 1},
+    "wallReach": 1.16,
+    "lunge": {
+      "stepReach": 0.88,
+      "height": 0.19,
+      "contact": 1.02,
+      "damage": 16,
+      "prepSpeed": 0.77,
+      "contactLead": 0.36
+    }
+  },
+  "combat": {
+    "spitterRange": 10,
+    "magmaSplash": {"radius": 1.6, "fraction": 0.25, "minForce": 0},
+    "groundFire": {
+      "floorNormal": 0.68, "coverHeight": 0.14,
+      "minRange": 5.6, "maxRange": 12.5, "castRate": 0.62, "speed": 19.6, "lifetime": 1.5, "volleyGap": 2.8,
+      "recovery": 6, "radius": 1.55, "ignition": 0.22, "duration": 2.1, "tick": 0.48,
+      "damage": 6, "directDamage": 5, "enemyDamage": 0.36, "armorWear": 0.25
+    }
+  },
+  "residue": {"color": "#e67d8a", "roughness": 0.72, "opacity": 0.94},
+  "effectMaps": {"glow": "glow.png", "smoke": "smoke.png", "burst": "burst.webp", "residue": "residue.webp", "decay": "decay.webp"},
+  "effects": {
+    "lungeLane": {"color": "#ff956e", "opacity": 0.82},
+    "flameWake": {
+      "capacity": 1536, "spacing": 0.075, "flameLife": 0.14, "sparkLife": 0.62, "smokeLife": 0.84,
+      "light": {"color": "#ff8c3d", "intensity": 8.8, "distance": 4.2, "reach": 15}
+    },
+    "scorch": {"width": 0.92, "duration": 1.35, "flickers": [0.1, 0.23, 0.4, 0.66]},
+    "magmaDrops": {
+      "name": "ember magma", "capacity": 80, "count": 28, "hot": "#ffda57", "cool": "#d52605",
+      "spread": 3.9, "speed": [0.7, 2.35], "life": [0.42, 0.79], "size": [0.023, 0.079],
+      "gravity": 11.8, "stretch": 1.55, "fade": 0.46, "rebound": 0.22,
+      "flash": {"color": "#ff721b", "duration": 0.19}
+    },
+    "groundFire": {"warning": "#ffca72", "flame": "#ff6f42", "smoke": "#b77a63", "steam": "#dce9eb"}
+  },
+  "model": {
+    "file": "ember-beast.glb",
+    "actor": {
+      "socket": "Head",
+      "offset": [0, -0.077, 0.572],
+      "growlCaption": "emberGrowl",
+      "groundContact": 0.563,
+      "footPlants": [0.25, 0.75]
+    },
+    "materials": {"Beast atlas": "beastSkin", "Ember eyes": "emberEyes"}
+  },
+  "surfaceBake": {
+    "material": "beastSkin", "relief": 1.38, "folds": 0.88, "pores": 0.84, "polish": 1.95,
+    "roughnessBias": [20, 22, 17, 9, 3, 7, 7, 41, 22]
+  },
+  "materials": {
+    "beastSkin": {
+      "type": "physical",
+      "color": [1.12, 0.72, 0.49],
+      "roughness": 1,
+      "metalness": 0,
+      "ior": 1.46,
+      "diffuseRoughness": 0.47,
+      "subsurface": [0.54, 0.21, 0.09],
+      "specularIntensity": 0.54,
+      "reflections": true,
+      "map": "albedo.png",
+      "roughnessMap": "roughness.png",
+      "bumpMap": "height.png",
+      "bumpScale": 2.5
+    },
+    "emberEyes": {
+      "map": "iris.webp",
+      "emissiveMap": "iris.webp",
+      "emissive": "#ffc188",
+      "emissiveIntensity": 1.1,
+      "roughness": 0.2
+    }
+  },
+  "reverb": ["cellBurst", "metal", "wall", "fall", "concreteStep", "steelStep", "splash"],
+  "echo": {"growl": 1, "warning": 0.74, "lunge": 0.86, "shot": 0.74},
+  "audio": {
+    "shot": ["audio/enemy-fireball.wav", 0.68],
+    "warning": ["audio/beast-charge.wav", 0.51],
+    "steam": ["audio/steam.wav", 0.58],
+    "sizzle": ["audio/fireball-sizzle.wav", 0.68],
+    "growl": [["audio/ember-growl-01.wav", "audio/ember-growl-02.wav", "audio/ember-growl-03.wav"], 0.83],
+    "lunge": ["audio/beast-leap.wav", 0.69],
+    "fall": ["audio/enemy-fall.wav", 0.51],
+    "concreteStep": [["audio/step-concrete.wav", "audio/step-concrete-02.wav", "audio/step-concrete-03.wav", "audio/step-concrete-04.wav"], 0.355],
+    "steelStep": [["audio/step-steel.wav", "audio/step-steel-02.wav", "audio/step-steel-03.wav", "audio/step-steel-04.wav"], 0.303],
+    "splash": [["audio/splash-step-01.wav", "audio/splash-step-02.wav", "audio/splash-step-03.wav"], 0.24],
+    "flesh": ["audio/impact-enemy.wav", 0.57],
+    "metal": [["audio/impact-metal-01.wav", "audio/impact-metal-02.wav"], 0.42],
+    "wall": [["audio/impact-wall.wav", "audio/impact-wall-02.wav"], 0.398],
+    "cellBurst": ["audio/cell-burst.wav", 0.86],
+    "precisionHit": ["audio/impact-precision.wav", 0.41]
+  }
+}

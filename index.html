@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1015">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>死区 · Dead Sector</title>
+  <link rel="icon" href="./assets/textures/yard/sector.svg">
+  <link rel="apple-touch-icon" href="./assets/textures/yard/sector-192.png">
+  <link rel="manifest" href="./assets/sector.webmanifest">
+  <link rel="preload" as="image" href="./assets/textures/yard/dead-sector-title.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./src/ui/game.css?v=45549c498356">
+  <link rel="stylesheet" href="./src/ui/touch.css?v=45549c498356">
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <span class="zone"><i aria-hidden="true"></i>01 &nbsp; / &nbsp; 露天堆场</span>
+      <button id="depth" type="button" aria-pressed="true" title="远处渐渐变灰变暗" disabled>景深：开</button>
+      <button id="sound" type="button" aria-pressed="true" disabled>声音：开</button>
+      <button id="fullscreen" type="button" aria-pressed="false" aria-controls="fullscreen-help">全屏</button>
+      <p id="fullscreen-help" role="status" hidden></p>
+    </header>
+
+    <section id="game" aria-label="第一人称游戏画面">
+      <div id="view"></div>
+      <div id="gate-feed" hidden>
+        <span id="gate-player" aria-hidden="true">你在这里</span>
+        <div id="gate-targets" aria-hidden="true"></div>
+        <div class="feed-header"><span>厂区监控</span><span id="gate-index"></span></div>
+        <div class="feed-caption" role="status">
+          <strong id="gate-name"></strong><span id="gate-route"></span>
+        </div>
+        <span class="feed-skip"><kbd id="gate-key">E</kbd> 跳过</span>
+      </div>
+      <section id="fox-dialogue" role="dialog" aria-labelledby="fox-speaker" aria-describedby="fox-request" hidden>
+        <img id="factory-key-icon" alt="全厂通行的逃生钥匙">
+        <div>
+          <strong id="fox-speaker">小精灵</strong><small>东南救援站　/　留置室</small><small id="fox-page"></small>
+          <p id="fox-request" data-fox="quest" data-reply="好，我会回来接你。" hidden>没有<b>逃生钥匙</b>，我们出不去。<br>用三枚水晶打开<b>西北军械库</b>，把钥匙插回<b>西北厂区开关</b>，再来接我。</p>
+          <p id="fox-freed" data-fox="rescue" data-reply="那些管线接到哪里？" hidden>锁环松了……我自由了！<br>他们一直把我囚禁在这里，抽走我的能量，送进那些管线里。</p>
+          <p id="fox-grid" data-fox="rescue" data-reply="那我们得赶快去逃生门！" hidden>那些管线通往整个厂区。我就是这座工厂的<b>能量核心</b>。<br>你一带我离开，供能就会失去平衡，引发连环<b>爆炸</b>！</p>
+          <p id="fox-machines" data-fox="rescue" data-reply="那我们怎么出去？" hidden>我一离开，四座<b>里建筑</b>门口的<b>能量罩</b>就会消失。<br>吸能机会抢光剩下的电，连逃生门都打不开。</p>
+          <p id="fox-flight" data-fox="rescue" data-reply="跟紧我，走！" hidden>别恋战，到各楼<b>顶层</b>关掉吸能机，从<b>井口</b>跳下。<br>趁<b>爆炸</b>还没封住去路，一起冲出<b>西北逃生口</b>！</p>
+          <span><kbd id="fox-key">E</kbd> <span id="fox-answer"></span></span>
+          <small id="fox-back" data-touch="back" hidden><kbd>←</kbd> 上一句</small>
+        </div>
+      </section>
+      <div id="injury" aria-hidden="true"></div>
+      <div id="damage" aria-hidden="true"></div>
+      <div id="pursuit" aria-hidden="true"></div>
+      <div id="crosshair" aria-hidden="true">
+        <span id="spread-guide" hidden></span>
+        <span id="hit-label"></span><span id="reload-ring" hidden></span><span id="cover-warning" hidden>枪口受阻</span>
+      </div>
+      <span id="cover-contact" aria-hidden="true" hidden></span>
+      <progress id="dodge-recovery" max="1" value="1" aria-label="闪避恢复" hidden></progress>
+      <div id="mission-status">
+        <div id="objective">
+          <p><span id="objective-label">沿蓝线下楼，前往堆场</span> <strong id="cores"></strong></p>
+          <p id="navigation" hidden><span id="nav-arrow" aria-hidden="true">↑</span><span id="nav-target"></span></p>
+          <p id="breakout-clock" hidden></p>
+          <p id="replay-pace" hidden></p>
+          <p id="coaching" role="status" hidden></p>
+          <p id="gate-flanks" hidden></p>
+        </div>
+        <div id="security-alert" role="alert" hidden>
+          <span>能量核心已脱离 · 全厂供能失衡</span>
+          <strong>供能失衡 · 立即关闭四台吸能机</strong>
+        </div>
+      </div>
+      <aside id="test-hud" aria-label="破坏测试" hidden>
+        <strong id="test-status"></strong>
+        <div id="test-target"></div>
+        <div id="test-keys">
+          <kbd data-key-action="KeyG">G</kbd> 无敌
+          <kbd data-key-action="KeyJ">J</kbd> 隐敌
+          <kbd data-key-action="KeyL">L</kbd> 慢放<br>
+          <kbd data-key-action="KeyH">H</kbd> 检视
+          <kbd data-key-action="Backspace">退格</kbd> 复位
+        </div>
+      </aside>
+      <div id="radar-frame" data-touch="map">
+        <canvas id="radar" width="174" height="132" aria-label="堆场小地图" aria-describedby="radar-level"></canvas>
+        <span id="radar-level"></span>
+        <span class="fps-meter">
+          <strong id="fps">—</strong> FPS <span id="fps-limit"></span>
+          <span class="frame-peak">最长 <span id="frame-peak">—</span> ms</span>
+        </span>
+      </div>
+      <div id="prompts">
+        <p id="interact" hidden><kbd id="interact-key">E</kbd><span id="interaction-label"></span></p>
+        <p id="notice" role="status"></p>
+        <p id="vent-status" role="status" hidden><span id="vent-arrow" aria-hidden="true" hidden>↑</span><span id="vent-label"></span><span id="vent-countdown" aria-hidden="true"></span></p>
+      </div>
+      <p id="threat" aria-hidden="true" hidden><span id="threat-arrow">↑</span><span id="threat-label"></span></p>
+      <div id="threat-directions" aria-hidden="true"><span hidden></span><span hidden></span><span hidden></span></div>
+      <ul id="sound-captions" aria-label="附近声音" hidden>
+        <li hidden><span class="sound-bearing" aria-hidden="true">↑</span><strong></strong><span class="sound-direction"></span></li>
+        <li hidden><span class="sound-bearing" aria-hidden="true">↑</span><strong></strong><span class="sound-direction"></span></li>
+      </ul>
+      <div id="touch-pad" role="group" aria-label="触屏操作">
+        <button id="touch-pause" data-touch="pause" type="button" aria-label="暂停">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg>
+        </button>
+        <div id="touch-move" data-touch="move" role="group" aria-label="移动摇杆"><i></i></div>
+        <button id="touch-use" data-touch="use" type="button">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M8 10V5h17v22H8v-5M3 16h14m-5-5 5 5-5 5"/>
+          </svg>
+          交互
+        </button>
+        <button id="touch-fire" data-touch="fire" type="button">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="10"/><path d="M16 1v9m0 12v9M1 16h9m12 0h9"/>
+            <circle fill="currentColor" cx="16" cy="16" r="1"/>
+          </svg>
+          开火
+        </button>
+      </div>
+      <dialog id="tactical" aria-labelledby="map-title">
+        <div class="map-header">
+          <div><h2 id="map-title">堆场地图</h2><p id="map-task"></p></div>
+          <button id="map-return" type="button" autofocus>继续任务 <kbd id="map-key">M</kbd></button>
+        </div>
+        <div class="map-layout">
+          <div class="map-view">
+            <div id="map-guidance" hidden>
+              <p id="map-step"></p>
+            </div>
+            <div class="map-board">
+              <canvas id="map-canvas" width="640" height="510" aria-label="堆场地形和目标方向"></canvas>
+              <div id="map-markers" role="group" aria-label="地图导航目标" aria-describedby="map-marker-help"></div>
+            </div>
+            <div class="map-legend" aria-label="地图图例">
+              <span id="map-marker-help" hidden>点选目标</span>
+              <span class="map-key stairs">台阶</span><span class="map-key deck">平台</span>
+              <span class="map-key passage">下层通道</span><span class="map-key edge">可下落</span>
+              <span class="map-key crawl">蹲行通道</span>
+              <span class="map-key climb">可攀越</span>
+              <span class="map-key ladder">检修梯</span>
+              <span class="map-key zipline">单向索道</span>
+              <span class="map-key breakaway">可撞开</span>
+              <span id="map-door-key" class="map-key" hidden>可手动开启</span>
+              <span id="map-board-key" class="map-key" hidden>需破拆</span>
+              <span class="map-key dock">干船坞</span>
+              <span id="map-capacity-key" class="map-key" hidden></span>
+              <span class="map-key other-floor">其他高度</span>
+              <span id="map-landing-key" class="map-key landing" hidden>落脚点</span>
+              <span id="map-replay-key" class="map-key" hidden>个人纪录</span>
+              <span id="map-steam-key" class="map-key" hidden>泄压预警</span>
+              <span id="map-queued-steam-key" class="map-key" hidden>下一处强力蒸汽</span>
+              <span id="map-defender-key" class="map-key" hidden>剩余守军</span>
+              <span id="map-fire-key" class="map-key" hidden>火区</span>
+              <span id="map-water-key" class="map-key" hidden>带电积水</span>
+              <span id="map-flank-key" class="map-key" hidden>伏兵切入方向</span>
+              <span id="map-plasma-salvage-key" class="map-key" hidden>掉落炮弹</span>
+            </div>
+          </div>
+          <div id="map-routes" aria-label="导航目的地"></div>
+        </div>
+      </dialog>
+      <div id="overlay">
+        <div class="brief">
+          <p id="eyebrow">任务 01 / 灵狐救援</p>
+          <h1 id="headline">死区</h1>
+          <p class="wordmark" lang="en">DEAD SECTOR</p>
+          <dl id="death-report" hidden>
+            <div><dt>致命一击</dt><dd id="death-source"></dd></div>
+            <div id="death-recent" hidden><dt id="death-recent-label"></dt><dd id="death-recent-value"></dd></div>
+          </dl>
+          <p id="summary">穿过分拣厂，按下西北开关，开放三座厂区。<br>先去东南救援站，和被囚禁的小精灵交谈。<br>收齐三枚水晶，在西北军械库取钥匙，插回厂区开关。<br>四座里建筑升起后，回救援站接小精灵。<br><span id="escape-seconds"></span> 秒内关闭四台吸能机，冲过西北第一道门。<br>再用 <span id="runout-seconds"></span> 秒跑过悬崖吊桥，冲出西北关隘。</p>
+          <p id="save-error" role="alert" hidden></p>
+          <p id="brief-best" hidden></p>
+          <div id="loading">
+            <p id="loading-phase" role="status">载入游戏程序</p>
+            <progress id="loading-progress" max="8" value="0" aria-label="已完成的加载阶段"></progress>
+            <p id="loading-detail"></p>
+          </div>
+          <dl id="run-report" hidden>
+            <div><dt>用时</dt><dd id="run-time"></dd></div>
+            <div><dt id="run-accuracy-label">命中率</dt><dd id="run-accuracy"></dd></div>
+            <div><dt>承受伤害</dt><dd id="run-damage"></dd></div>
+            <div><dt id="run-best-label">最佳完整通关</dt><dd id="run-best"></dd></div>
+            <div id="run-defense" hidden><dt>弹体拦截</dt><dd id="run-intercepts"></dd></div>
+          </dl>
+          <div class="brief-actions">
+            <button id="start" type="button" disabled hidden>进入西井</button>
+            <button id="load-retry" type="button" hidden>重新加载</button>
+            <button id="redeploy" type="button" hidden>从头再来</button>
+            <button id="breach-trial" type="button" title="从北门开始计时，关闭两侧泄压台后撤离" hidden>北门突围</button>
+            <button id="full-operation" type="button" hidden>完整行动</button>
+            <button id="route-replay" type="button" hidden>复跑这条路线</button>
+          </div>
+          <details id="item-guide" class="menu-link" name="menu" hidden>
+            <summary>作战图鉴<span>返回暂停菜单</span></summary>
+            <div class="menu-sheet guide-sheet">
+              <div id="guide-filters" role="group" aria-label="物品类别">
+                <button type="button" data-group="all" aria-pressed="true">全部</button>
+                <button type="button" data-group="weapons" aria-pressed="false">武器</button>
+                <button type="button" data-group="supplies" aria-pressed="false">补给</button>
+                <button type="button" data-group="salvage" aria-pressed="false">掉落</button>
+                <button type="button" data-group="cores" aria-pressed="false">任务</button>
+                <button type="button" data-group="drums" aria-pressed="false">爆炸桶</button>
+                <button type="button" data-group="enemies" aria-pressed="false">敌人</button>
+              </div>
+              <div id="guide-list" role="region" aria-label="图鉴目录"></div>
+              <section id="showcase" aria-labelledby="model-name">
+                <header><span id="model-type"></span><span id="model-state"></span></header>
+                <h2 id="model-name" aria-live="polite"></h2>
+                <canvas id="model-view" tabindex="0" aria-label="模型展示。拖动或按方向键旋转，滚轮缩放"></canvas>
+                <div id="model-tools">
+                  <span>拖动旋转 · 滚轮缩放</span>
+                  <button id="model-spin" type="button">暂停旋转</button>
+                  <button id="model-reset" type="button">复位</button>
+                </div>
+                <p id="model-detail"></p>
+              </section>
+              <template id="guide-item">
+                <li><button type="button"><i aria-hidden="true"></i><strong></strong><span></span></button></li>
+              </template>
+            </div>
+          </details>
+          <details id="play-options" class="menu-link" name="menu" hidden>
+            <summary>游戏设置</summary>
+            <div class="menu-sheet">
+              <div class="play-option">
+                <label id="difficulty-label" for="difficulty">难度</label><select id="difficulty"></select>
+                <p id="difficulty-note"></p>
+              </div>
+              <div class="play-option">
+                <label for="sensitivity">视角速度</label>
+                <input id="sensitivity" type="range" min="35" max="200" value="100" step="5">
+                <output id="sensitivity-value" for="sensitivity">100%</output>
+              </div>
+              <div id="pad-option" hidden>
+                <div class="play-option">
+                  <label for="pad-sensitivity">手柄瞄准速度</label>
+                  <input id="pad-sensitivity" type="range" min="35" max="200" value="100" step="5">
+                  <output id="pad-speed" for="pad-sensitivity">100%</output>
+                </div>
+                <div class="play-option">
+                  <label for="pad-aim-assist">手柄瞄准辅助</label>
+                  <select id="pad-aim-assist"><option value="on">开</option><option value="off">关</option></select>
+                </div>
+              </div>
+              <div class="play-option">
+                <label for="quality">画质</label><select id="quality"></select>
+                <output id="quality-scale" for="quality" title="相对清晰档的渲染比例">100%</output>
+              </div>
+              <div class="play-option">
+                <label for="frame-limit">帧率上限</label>
+                <select id="frame-limit" aria-describedby="frame-limit-note"></select>
+                <p id="frame-limit-note">右上角显示实测帧率和所选上限。浏览器每秒只刷新 60 次时，选「不限」也最多显示 60 FPS。</p>
+              </div>
+              <div id="volume-controls" class="audio-controls" role="group" aria-labelledby="volume-label">
+                <div class="play-option">
+                  <strong id="volume-label">音量</strong>
+                  <button id="mix-preview" type="button" aria-pressed="false">试听混音</button>
+                  <button id="mix-reset" type="button">恢复默认音量</button>
+                </div>
+                <div class="play-option">
+                  <label for="effects">效果音<small>枪声、脚步、低吼</small></label>
+                  <input id="effects" type="range" min="0" max="100" value="90" step="5">
+                  <output id="effects-value" for="effects">90%</output>
+                </div>
+                <div class="play-option">
+                  <label for="environment">环境音<small>风雨、雷声、机械</small></label>
+                  <input id="environment" type="range" min="0" max="100" value="50" step="5">
+                  <output id="environment-value" for="environment">50%</output>
+                </div>
+              </div>
+              <div class="play-option">
+                <label for="sound-caption-mode">声音字幕</label>
+                <select id="sound-caption-mode">
+                  <option value="auto">静音时显示</option>
+                  <option value="always">始终显示</option>
+                  <option value="off">关闭</option>
+                </select>
+              </div>
+              <div class="play-option">
+                <label id="cheat-label" for="infinite-ammo">武器测试 <kbd data-key-action="KeyI">I</kbd></label>
+                <button id="infinite-ammo" type="button" aria-pressed="false" aria-labelledby="cheat-label" aria-describedby="cheat-note">关闭</button>
+                <p id="cheat-note">全武器解锁，同键切换版本，无限弹药，免换弹。本局只保留临时检查点，刷新回到正式存档。</p>
+              </div>
+              <div id="test-options" class="play-option" hidden>
+                <button type="button" data-test="god" aria-pressed="false">无敌 <kbd data-key-action="KeyG">G</kbd></button>
+                <button type="button" data-test="quiet" aria-pressed="false">关闭敌人 <kbd data-key-action="KeyJ">J</kbd></button>
+                <button type="button" data-test="slow" aria-pressed="false">慢放 ¼× <kbd data-key-action="KeyL">L</kbd></button>
+                <button type="button" data-test="inspect" aria-pressed="true">检视 <kbd data-key-action="KeyH">H</kbd></button>
+                <button id="reset-test" type="button" hidden>复位本关 <kbd data-key-action="Backspace">退格</kbd></button>
+              </div>
+              <details id="keyboard-options">
+                <summary>键盘按键</summary>
+                <p id="binding-status" role="status"></p>
+                <div id="key-bindings"></div>
+                <button id="reset-bindings" type="button">恢复默认按键</button>
+              </details>
+            </div>
+          </details>
+          <details id="music-options" class="menu-link" name="menu" hidden>
+            <summary>背景音乐</summary>
+            <div id="music-controls" class="menu-sheet audio-controls">
+              <div class="play-option">
+                <label for="music-track">背景音乐</label>
+                <small id="music-position" aria-hidden="true"></small>
+                <small id="music-mode">动态配乐</small>
+                <select id="music-track" aria-describedby="music-note music-hint">
+                  <option value="">关卡动态配乐（默认）</option>
+                </select>
+                <small id="music-note" role="status"></small>
+              </div>
+              <div class="play-option">
+                <label for="music">音乐音量</label>
+                <input id="music" type="range" min="0" max="100" value="80" step="5">
+                <output id="music-value" for="music">80%</output>
+              </div>
+              <div class="play-option">
+                <small id="music-hint">换曲即听</small>
+                <button id="music-preview" type="button" aria-pressed="false">试听</button>
+                <button id="music-reset" type="button">恢复默认音量</button>
+              </div>
+            </div>
+          </details>
+          <details id="instructions" class="menu-link" name="menu" hidden>
+            <summary>操作说明</summary>
+            <div class="menu-sheet">
+              <div class="control-strip" id="keyboard-controls">
+                <span><kbd data-key-action="KeyW">W</kbd><kbd data-key-action="KeyA">A</kbd><kbd data-key-action="KeyS">S</kbd><kbd data-key-action="KeyD">D</kbd> 跑动</span>
+                <span>按住 <kbd data-key-action="KeyZ">Z</kbd> / <kbd data-key-action="KeyX">X</kbd> 左右探身</span>
+                <span>按住 <kbd data-key-action="KeyC">C</kbd> 蹲伏 · 跑动中滑铲</span>
+                <span>鼠标 / <kbd data-key-action="ArrowUp">↑</kbd><kbd data-key-action="ArrowDown">↓</kbd><kbd data-key-action="ArrowLeft">←</kbd><kbd data-key-action="ArrowRight">→</kbd> 瞄准</span>
+                <span>右键 / <kbd data-key-action="KeyQ">Q</kbd> 精瞄</span>
+                <span>左键 / <kbd data-key-action="Space">空格</kbd> 射击</span>
+                <span><kbd data-key-action="KeyV">V</kbd> 近击</span>
+                <span>走近自动拾取武器和物品</span>
+                <span><kbd data-key-action="KeyE">E</kbd> 互动 / 攀爬</span>
+                <span><kbd data-key-action="KeyF">F</kbd> 换弹</span>
+                <template id="weapon-controls"></template>
+                <span><kbd data-key-action="KeyM">M</kbd> 地图和目标</span>
+                <span><kbd>Esc</kbd> 暂停</span>
+              </div>
+              <div class="control-strip" id="touch-controls" hidden>
+                <span>左下摇杆移动，轻推慢走，推满跑动</span>
+                <span>滑动画面转向，按住「开火」也可滑动瞄准</span>
+                <span>点「交互」开门、对话或跳过镜头，阀门可长按</span>
+                <span>点武器换枪，点弹量换弹</span>
+                <span>点小地图查看全图，点左上角暂停</span>
+              </div>
+              <div class="control-strip" id="pad-controls" hidden>
+                <span><kbd>左摇杆</kbd> 轻推慢移 · 推满跑动</span>
+                <span>按住 <kbd>LT</kbd> 和左摇杆按键，左右拨动探身</span>
+                <span><kbd>右摇杆</kbd> 瞄准</span>
+                <span><kbd>LT</kbd> 精瞄</span>
+                <span><kbd>RT</kbd> 射击</span>
+                <span>按下<kbd>右摇杆</kbd> 近击</span>
+                <span><kbd>LB</kbd> + 左摇杆 闪避</span>
+                <span>按住 <kbd>B</kbd> 蹲伏 · 跑动中滑铲</span>
+                <span><kbd>X</kbd> 互动 / 攀爬</span>
+                <span><kbd>Y</kbd> 换弹</span>
+                <span>走近自动拾取武器和物品</span>
+                <span id="pad-weapons"><kbd>RB</kbd> 轮换</span>
+                <span><kbd>View</kbd> 地图</span>
+                <span><kbd>Menu</kbd> 暂停</span>
+                <span><kbd>十字键</kbd> 选择或调整 <kbd>A</kbd> 确认 <kbd>B</kbd> 返回</span>
+              </div>
+            </div>
+          </details>
+        </div>
+        <details id="damage-recap" hidden>
+          <summary id="recap-title">受击复盘</summary>
+          <select id="recap-hit" aria-label="查看受击事件"></select>
+          <canvas id="recap-map" width="396" height="225" aria-label="受击时的位置与地形" aria-describedby="recap-detail"></canvas>
+          <div class="map-legend" aria-label="复盘图例">
+            <span class="map-key recap-trail">移动</span>
+            <span class="map-key recap-hit">受击点</span>
+            <span class="map-key recap-source" id="recap-source-key">来袭方向</span>
+            <span class="map-key recap-area" id="recap-area-key">攻击范围</span>
+          </div>
+          <p id="recap-detail" role="status"></p>
+          <p id="recap-tip" hidden></p>
+        </details>
+        <details id="route-report" hidden>
+          <summary id="route-summary">分段用时</summary>
+          <table aria-label="回收路线分段用时">
+            <thead>
+              <tr><th scope="col">阶段终点</th><th scope="col">用时</th><th id="route-delta" scope="col">较路线纪录</th></tr>
+            </thead>
+            <tbody id="route-splits"></tbody>
+          </table>
+        </details>
+      </div>
+    </section>
+
+    <section class="hud" aria-label="游戏状态">
+      <div class="vitals">
+        <div class="life"><strong id="health"></strong><meter id="health-bar" min="0" value="0" aria-label="生命"></meter></div>
+        <div class="status">击倒 <strong id="enemies">0</strong><span>撤离门 <strong id="exit-status">锁定</strong></span></div>
+      </div>
+      <div id="loadout">
+        <div id="weapon-rack" role="group" aria-label="可用武器"></div>
+        <div class="ammo-count" data-touch="reload">
+          <div class="ammo-line">
+            <svg id="ammo-kind" role="img"><use></use></svg>
+            <strong id="ammo"><b id="magazine"><span id="left-magazine"></span><span id="magazine-divider"></span><span id="right-magazine"></span></b><span> / <span id="reserve"></span></span></strong>
+          </div>
+          <div class="ammo-detail">
+            <svg id="ammo-advice" role="img" aria-live="polite" hidden><use></use></svg>
+            <span id="volley-size"></span>
+            <span id="ammo-capacity">
+              <span class="pack-meter" role="img"><svg aria-hidden="true"><use href="./assets/textures/yard/loadout.svg#pack"></use></svg></span>
+            </span>
+          </div>
+          <progress id="reload-progress" max="1" value="0" aria-label="换弹进度" hidden></progress>
+        </div>
+        <div id="other-ammo" role="group" aria-label="各类弹药的背包储备与容量"></div>
+        <template id="ammo-counter">
+          <span><svg role="img"><use></use></svg><span class="ammo-pair"><b></b><small></small></span></span>
+        </template>
+      </div>
+    </section>
+  </main>
+  <script type="module">
+    const localFile = location.protocol === 'file:';
+    const preview = 'http://127.0.0.1:8767/';
+    let recovery;
+    try {
+      if (localFile) throw new Error(`请启动本地服务，再访问 ${preview}`);
+      recovery = await import('./src/loading/recovery.js?v=45549c498356');
+      await recovery.startGame(async () => {
+        const { initialize } = await import('./src/game.js?v=45549c498356');
+        await initialize();
+      });
+    } catch (error) {
+      console.error(error);
+      document.getElementById('loading').dataset.error = '';
+      const phase = document.getElementById('loading-phase');
+      phase.textContent = `加载失败 · ${phase.textContent}`;
+      document.getElementById('loading-progress').hidden = true;
+      const stack = error.stack?.replace(/\?v=\w+(?=:\d+:\d+)/g, '') ?? '';
+      const frames = stack.match(/(?:src|weapons|enemies|items|node_modules)\/[\w./-]+\.js:\d+:\d+/g) ?? [];
+      const graphics = recovery && error instanceof recovery.GraphicsError;
+      const details = [error.message || String(error)];
+      if (!graphics) details.push(...frames.slice(0, 3));
+      document.getElementById('loading-detail').textContent = details.join(' · ');
+      const retry = document.getElementById('load-retry');
+      if (localFile) retry.textContent = '打开本地预览';
+      if (graphics) retry.textContent = '省内存重试';
+      retry.hidden = false;
+      retry.onclick = () => {
+        if (graphics) error.retry();
+        else if (localFile) location.assign(preview);
+        else location.reload();
+      };
+    }
+  </script>
+</body>
+</html>

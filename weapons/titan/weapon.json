@@ -1,0 +1,133 @@
+{
+  "label": "陨星重炮",
+  "shortLabel": "陨星",
+  "key": "5",
+  "ammo": "plasma",
+  "traits": {"shell": true, "modelMuzzle": true, "heavy": true},
+  "sound": "shot",
+  "stats": {
+    "start": 9,
+    "low": 9,
+    "interval": 0.875,
+    "speed": 32,
+    "range": 120,
+    "damage": 2.8032,
+    "armorWear": 4,
+    "stagger": 0.5,
+    "kick": 1.04,
+    "spread": {"first": 0.28, "full": 0.82, "aimed": 0.55},
+    "noiseRadius": 34,
+    "volume": 1,
+    "flash": 0.065,
+    "viewScale": 0.328,
+    "drawScale": 1.65,
+    "volley": {"size": 9, "radius": 0.036},
+    "blast": {
+      "radius": 8.3, "damage": 2.36544, "fragmentSpread": 2, "minForce": 0.22, "legRadiusScale": 0.6,
+      "shockwave": {
+        "radius": 16.6, "damage": 5.2224, "armorWear": 13.6, "falloffPower": 3,
+        "shoveDistance": 4.86, "speedLimit": 6.48, "liftLimit": 3.24,
+        "selfDamage": 5.376, "staggerRecovery": 0.7, "shellExposure": 0.92
+      }
+    }
+  },
+  "behavior": "behavior.js",
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png", "burst": "textures/burst.webp"},
+  "projectile": {
+    "core": [3.2, 0.78, 0.074],
+    "tail": "#ff8d36",
+    "width": 2.2,
+    "glow": "#ff721b",
+    "haloSize": 0.34,
+    "muzzle": "#ffad56",
+    "light": "#ffd795",
+    "casing": {
+      "profile": [[0, -0.19], [0.081, -0.19], [0.093, -0.14], [0.093, 0.037], [0.077, 0.111], [0.028, 0.19], [0, 0.198]],
+      "finish": {"color": "#382c28", "metalness": 0.71, "roughness": 0.52},
+      "rim": {"radius": 0.073, "width": 0.009, "offset": -0.193}
+    },
+    "flame": "#f64b15",
+    "energy": 60,
+    "flashWidth": 1.36,
+    "rimOffset": 0.105,
+    "smoke": 0.31
+  },
+  "guide": "{rounds} 发齐射",
+  "tip": "每轮 {rounds} 发齐射 · 余弹不足时全部打出",
+  "pickup": {"color": "#ff962f"},
+  "portrait": "textures/portrait.webp",
+  "model": {
+    "source": "titan.sculta",
+    "file": "titan.glb",
+    "rails": {
+      "support": {
+        "mirror": true,
+        "width": [0.194, 0.33],
+        "top": {"span": [-0.129, 0.351], "uv": [0.014, 0.366, 0.378, 0.19], "rotate": true},
+        "back": {"span": [0.584, 0.136], "uv": [0.433, 0.002, 0.36, 0.35]},
+        "side": [0.02, 0.02, 0.36, 0.30]
+      }
+    },
+    "panels": {
+      "keel": {"side": 3, "top": 1, "end": 3},
+      "spine": {"side": 3, "top": 1, "end": 3},
+      "port": {"side": 0, "top": 1, "end": 3},
+      "starboard": {"side": 0, "top": 1, "end": 3},
+      "bezel": {"side": 1, "top": 1, "end": 2},
+      "dynamo": {"side": 3, "top": 3, "end": 2},
+      "crown": {"side": 1, "top": 1, "end": 2},
+      "iris": {"side": 3, "top": 3, "end": 2}
+    },
+    "materials": {
+      "titan plates": "armor",
+      "forged spine": "armor",
+      "titan shuttle": "armor",
+      "dynamo field": "armor",
+      "titan iris": "armor",
+      "flux channel": "lens",
+      "titan ferrite": "armor",
+      "radiator alloy": "collar",
+      "carbon cradle": "grip"
+    }
+  },
+  "materials": {
+    "armor": {
+      "map": "textures/plate.webp",
+      "color": "#f2f1ed",
+      "roughness": 1.02,
+      "metalness": 1,
+      "bumpMap": "textures/height.webp",
+      "bumpScale": 0.71,
+      "roughnessMap": "textures/surface.webp",
+      "metalnessMap": "textures/surface.webp",
+      "emissiveMap": "textures/lumen.webp",
+      "emissive": "#ffffff",
+      "emissiveIntensity": 1.55,
+      "reflections": true
+    },
+    "lens": {"color": "#ffe4aa", "emissive": "#ff9a32", "emissiveIntensity": 1.52, "roughness": 0.28},
+    "collar": {
+      "map": "textures/emitter-housing.jpg",
+      "color": "#f2e9de",
+      "metalness": 0.64,
+      "roughness": 0.49,
+      "bumpMap": "textures/emitter-housing-height.png",
+      "bumpScale": 0.94,
+      "reflections": true
+    },
+    "grip": {
+      "map": "textures/grip.jpg",
+      "tint": ["#e4e9f1", 0.81],
+      "bumpMap": "textures/grip-height.png",
+      "bumpScale": 0.065,
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  },
+  "audio": {
+    "shot": [["audio/salvo-01.wav", "audio/salvo-02.wav", "audio/salvo-03.wav"], 0.91],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36],
+    "plasmaBurst": ["audio/shell-roll.wav", 0.84]
+  }
+}

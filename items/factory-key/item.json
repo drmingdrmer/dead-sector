@@ -1,0 +1,11 @@
+{
+  "kind": "key",
+  "name": "逃生钥匙",
+  "reach": 1.05,
+  "audio": {"factory-key.pickup": ["audio/pickup-core.wav", 0.5]},
+  "effectMaps": {
+    "face": "textures/factory-key.svg",
+    "dial": "textures/core-dial.svg",
+    "glow": "textures/soft-glow.png"
+  }
+}

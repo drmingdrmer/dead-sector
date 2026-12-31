@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <pattern id="canvas" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 1h10M1 0v10" stroke="#0d0811" stroke-width="2"/>
+      <path d="M2 3h6m-6 4h6" stroke="#ffecdf"/>
+    </pattern>
+    <linearGradient id="fabric" x2=".1" y2="1">
+      <stop stop-color="#301a29"/><stop offset=".18" stop-color="#99416f"/>
+      <stop offset=".40" stop-color="#6b274f"/><stop offset=".8" stop-color="#431f33"/><stop offset="1" stop-color="#241625"/>
+    </linearGradient>
+    <linearGradient id="pad">
+      <stop stop-color="#0c1112"/><stop offset=".12" stop-color="#39333b"/>
+      <stop offset=".24" stop-color="#1e1c22"/><stop offset=".83" stop-color="#332938"/><stop offset="1" stop-color="#0d0911"/>
+    </linearGradient>
+    <g id="seam">
+      <path d="M0 0h512" stroke="#0e1216" stroke-width="30"/>
+      <path d="M0 0h512" stroke="#9b8693" stroke-dasharray="6 4" stroke-width="14"/>
+      <path d="M0 0h512" stroke="#28252f" stroke-width="4"/>
+    </g>
+    <g id="web">
+      <path d="M0 0h512v65H0z" fill="#17161e"/>
+      <path d="M0 8h512M0 57h512" stroke="#95798a" stroke-width="3" stroke-dasharray="7 6"/>
+      <path d="M0 32h512" stroke="#c33485" stroke-width="20"/>
+    </g>
+    <g id="chevrons" stroke-linejoin="round" stroke-width="39" fill="none" stroke="#fffbea">
+      <path d="M-91 32 0-35 91 32m-182 94L0 59l91 67"/>
+    </g>
+    <filter id="wear">
+      <feTurbulence type="fractalNoise" baseFrequency=".06 .09" numOctaves="4" seed="18"/>
+      <feColorMatrix values="0 0 0 0 .06  0 0 0 0 .02  0 0 0 0 .08  0 0 0 3 -1.23"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#fabric)"/>
+  <use xlink:href="#seam" y="84"/>
+  <use xlink:href="#web" y="373"/>
+  <path d="M86 0v512M426 0v512" stroke="#1e1921" stroke-width="61"/>
+  <path d="M86 0v512M426 0v512" stroke="#d43c96" stroke-width="21"/>
+  <path d="M139 126h234v85H139z" fill="#281b28" stroke="#895171" stroke-width="5"/>
+  <path d="M155 157h63m16 0h58m16 0h49" stroke="#ff96d4" stroke-width="31"/>
+  <g transform="translate(512 0)">
+    <rect width="512" height="512" fill="url(#fabric)"/>
+    <use xlink:href="#seam" y="71"/>
+    <rect x="56" y="97" width="400" height="359" rx="63" fill="#261522" stroke="#cea0b7" stroke-dasharray="8 6" stroke-width="4"/>
+    <rect x="74" y="117" width="364" height="319" rx="48" fill="#d22891"/>
+    <use xlink:href="#chevrons" transform="translate(256 218) scale(1.23 1.31)"/>
+    <path d="M95 70h81v16H95z" fill="#14151b" stroke="#c5b9ae" stroke-width="5"/>
+  </g>
+  <g transform="translate(0 512)">
+    <rect width="512" height="512" fill="url(#fabric)"/>
+    <use xlink:href="#seam" y="56"/>
+    <use xlink:href="#web" y="90"/>
+    <use xlink:href="#web" y="360"/>
+    <path d="M225 90h62v335h-62z" fill="#18141a" stroke="#5d4b59" stroke-width="6"/>
+    <rect x="198" y="196" width="116" height="126" rx="16" fill="#222127" stroke="#101013" stroke-width="9"/>
+    <path d="M217 222h78m-78 75h78" stroke="#675762" stroke-width="12"/>
+  </g>
+  <g transform="translate(512 512)">
+    <rect width="512" height="512" fill="url(#pad)"/>
+    <path d="M73 0v512M439 0v512" stroke="#d74498" stroke-width="40"/>
+    <path d="M120 0v512M392 0v512" stroke="#a9829a" stroke-width="6" stroke-dasharray="7 4"/>
+    <path d="M150 132h212m-212 27h212" stroke="#e5d5bf" stroke-width="13"/>
+  </g>
+  <rect width="1024" height="1024" fill="url(#canvas)" opacity=".21"/>
+  <rect width="1024" height="1024" filter="url(#wear)" opacity=".26"/>
+</svg>

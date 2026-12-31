@@ -1,0 +1,103 @@
+{
+  "label": "双持脉冲枪",
+  "shortLabel": "双持",
+  "key": "2",
+  "ammo": "pulse",
+  "magazineSlot": "pulse",
+  "offhand": "pulseLeft",
+  "traits": {"interceptFireballs": true, "electrifyWater": true, "interruptPounce": true, "armorBreaker": true},
+  "sound": "shot",
+  "stats": {
+    "start": 80,
+    "low": 12,
+    "interval": 0.05,
+    "speed": 124,
+    "range": 120,
+    "damage": 0.9,
+    "armorWear": 1.25,
+    "stagger": 0.055,
+    "kick": 0.51,
+    "spread": {"first": 0.24, "full": 0.92, "aimed": 0.52},
+    "noiseRadius": 28,
+    "volume": 1,
+    "flash": 0.036,
+    "viewScale": 0.3,
+    "magazine": 40,
+    "reload": 0.54,
+    "muzzle": [0, 0.039, -0.373]
+  },
+  "behavior": "behavior.js",
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png"},
+  "projectile": {
+    "core": [0.35, 2.45, 4.2],
+    "tail": "#49baff",
+    "size": [2.05, 2.05, 3.2],
+    "width": 1.7,
+    "glow": "#52ffe6",
+    "haloSize": 0.24,
+    "muzzle": "#79ffdc",
+    "light": "#77ffdf",
+    "flame": "#12e4ba",
+    "energy": 9,
+    "flashWidth": 0.81,
+    "smoke": 0.17
+  },
+  "guide": "交替射击，错开换弹",
+  "tip": "左右交替开火 · 单枪换弹时另一把继续打",
+  "pickup": {"color": "#5affdf"},
+  "portrait": "textures/portrait.webp",
+  "model": {
+    "source": "pulsePlus.sculta",
+    "file": "pulsePlus.glb",
+    "panels": {
+      "chassis": {"side": 0, "top": 1, "end": 2, "fitBack": true, "mirrorSides": true},
+      "shroud": {"side": 3, "top": 3, "end": 2}
+    },
+    "materials": {
+      "ceramic chassis": "chrome",
+      "projector shroud": "chrome",
+      "textured polymer": "grip",
+      "pulse cell": "flux",
+      "pulse emitter": "emitter"
+    }
+  },
+  "materials": {
+    "chrome": {
+      "map": "textures/casing.png",
+      "color": [0.33, 0.92, 0.78],
+      "metalness": 1,
+      "roughness": 0.84,
+      "bumpMap": "textures/casing-surface.webp",
+      "bumpScale": 0.76,
+      "roughnessMap": "textures/casing-surface.webp",
+      "metalnessMap": "textures/casing-surface.webp",
+      "reflections": true
+    },
+    "grip": {
+      "map": "textures/grip.jpg",
+      "tint": ["#bdc0bf", 0.54],
+      "bumpMap": "textures/grip-height.png",
+      "bumpScale": 0.031,
+      "roughness": 0.82,
+      "metalness": 0
+    },
+    "flux": {
+      "map": "textures/power-cell.jpg",
+      "color": "#a4ffdd",
+      "bumpMap": "textures/power-cell-height.png",
+      "bumpScale": 0.042,
+      "emissiveMap": "textures/power-cell-glow.png",
+      "emissive": "#1affad",
+      "emissiveIntensity": 1.68,
+      "roughness": 0.32
+    },
+    "emitter": {"color": "#a4ffdd", "emissive": "#1affad", "emissiveIntensity": 1.68, "roughness": 0.24}
+  },
+  "audio": {
+    "shot": [["audio/report-01.wav", "audio/report-02.wav", "audio/report-03.wav"], 0.71],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36],
+    "reloadStart": ["audio/weapon-equip.wav", 0.33],
+    "reloadReady": ["audio/impact-metal-02.wav", 0.22]
+  }
+}

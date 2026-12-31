@@ -1,0 +1,136 @@
+{
+  "label": "火炮",
+  "key": "5",
+  "ammo": "plasma",
+  "traits": {"shell": true, "airburst": true},
+  "sound": "shot",
+  "windupSound": "windup",
+  "stats": {
+    "start": 5,
+    "low": 2,
+    "interval": 0.875,
+    "speed": 32,
+    "range": 120,
+    "damage": 2.8032,
+    "armorWear": 4,
+    "stagger": 0.4,
+    "kick": 1.23,
+    "spread": {"first": 0.28, "full": 0.48, "aimed": 0.55},
+    "noiseRadius": 31,
+    "volume": 1,
+    "flash": 0.088,
+    "viewScale": 0.3,
+    "windup": 0.18,
+    "launchSpeed": 8,
+    "accelerationTime": 0.12,
+    "muzzle": [0, 0.043, -0.321],
+    "blast": {
+      "radius": 8.3, "damage": 2.36544, "fragmentSpread": 2, "minForce": 0.22, "legRadiusScale": 0.6,
+      "shockwave": {
+        "radius": 16.6, "damage": 5.2224, "armorWear": 13.6, "falloffPower": 3,
+        "shoveDistance": 4.86, "speedLimit": 6.48, "liftLimit": 3.24,
+        "selfDamage": 5.376, "staggerRecovery": 0.7, "shellExposure": 0.92
+      }
+    }
+  },
+  "behavior": "behavior.js",
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png", "burst": "textures/burst.webp"},
+  "projectile": {
+    "core": [3.2, 0.78, 0.074],
+    "tail": "#ff8d36",
+    "width": 2.2,
+    "glow": "#ff721b",
+    "haloSize": 0.34,
+    "muzzle": "#ff9c37",
+    "light": "#ffb455",
+    "casing": {
+      "profile": [[0, -0.19], [0.081, -0.19], [0.093, -0.14], [0.093, 0.037], [0.077, 0.111], [0.028, 0.19], [0, 0.198]],
+      "finish": {"color": "#382c28", "metalness": 0.71, "roughness": 0.52},
+      "rim": {"radius": 0.073, "width": 0.009, "offset": -0.193}
+    },
+    "flame": "#ff4319",
+    "energy": 74,
+    "flashWidth": 1.23,
+    "smoke": 0.31
+  },
+  "guide": "蓄力单发",
+  "tip": "点按蓄力发射 · 飞行时再按可空爆",
+  "pickup": {"color": "#ff93b5"},
+  "portrait": "textures/portrait.webp",
+  "model": {
+    "source": "plasma.sculta",
+    "file": "plasma.glb",
+    "rails": {
+      "bracket": {
+        "width": [-0.165, -0.019],
+        "top": {"span": [0.018, 0.389], "uv": [0.433, 0.002, 0.36, 0.35]},
+        "back": {"span": [0.398, 0.169], "uv": [0.014, 0.366, 0.378, 0.19], "rotate": true},
+        "side": [0.02, 0.02, 0.36, 0.30]
+      }
+    },
+    "panels": {
+      "receiver": {"side": 0, "top": 3, "end": 2, "fitBack": true},
+      "cell": {"side": 3, "top": 3, "end": 3}
+    },
+    "materials": {
+      "ceramic receiver": "receiver",
+      "emitter collar": "collar",
+      "rubber grip": "grip",
+      "plasma reservoir": "cell",
+      "plasma aperture": "lens"
+    }
+  },
+  "materials": {
+    "receiver": {
+      "map": "textures/equipment.webp",
+      "color": "#ffebd6",
+      "metalness": 1,
+      "roughness": 0.93,
+      "bumpMap": "textures/equipment-surface.webp",
+      "bumpScale": 0.65,
+      "roughnessMap": "textures/equipment-surface.webp",
+      "metalnessMap": "textures/equipment-surface.webp",
+      "reflections": true
+    },
+    "collar": {
+      "map": "textures/emitter-housing.jpg",
+      "color": "#f2e9de",
+      "metalness": 0.64,
+      "roughness": 0.49,
+      "bumpMap": "textures/emitter-housing-height.png",
+      "bumpScale": 0.94,
+      "reflections": true
+    },
+    "cell": {
+      "map": "textures/equipment.webp",
+      "color": "#ddc6a8",
+      "metalness": 0.9,
+      "roughness": 0.87,
+      "bumpMap": "textures/equipment-surface.webp",
+      "bumpScale": 0.67,
+      "roughnessMap": "textures/equipment-surface.webp",
+      "metalnessMap": "textures/equipment-surface.webp",
+      "reflections": true,
+      "emissiveMap": "textures/equipment.webp",
+      "emissive": "#ff7136",
+      "emissiveIntensity": 0.36
+    },
+    "lens": {"color": "#ffe4aa", "emissive": "#ff9a32", "emissiveIntensity": 1.52, "roughness": 0.28},
+    "grip": {
+      "map": "textures/grip.jpg",
+      "tint": ["#bdc0bf", 0.54],
+      "bumpMap": "textures/grip-height.png",
+      "bumpScale": 0.031,
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  },
+  "audio": {
+    "shot": [["audio/bore-01.wav", "audio/bore-02.wav"], 0.87],
+    "windup": ["audio/plasma-windup.wav", 0.24],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36],
+    "plasmaBurst": ["audio/shell-roll.wav", 0.84]
+  },
+  "weaponCues": ["windup"]
+}

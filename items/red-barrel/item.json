@@ -1,0 +1,38 @@
+{
+  "kind": "drum",
+  "name": "红色爆炸桶",
+  "shape": {"radius": 0.302, "height": 1.07, "wreckHeight": 0.36, "sides": 16},
+  "stats": {
+    "fuseDelay": 0.105,
+    "fuseSecondsPerMeter": 0.034,
+    "roofCharge": 0.8,
+    "radius": 8.1,
+    "damage": 4.896,
+    "wreckScale": 0.35,
+    "minForce": 0.24,
+    "armorWear": 3,
+    "health": 3.84,
+    "selfDamage": 20.736,
+    "staggerRecovery": 0.78,
+    "shellExposure": 1.15,
+    "shoveDistance": 6.1,
+    "speedLimit": 19.2,
+    "liftLimit": 9.6
+  },
+  "materials": {
+    "energyCell": {
+      "map": "textures/energy-cell.webp",
+      "color": "#ffebdf",
+      "roughness": 0.65,
+      "metalness": 0.94,
+      "bumpMap": "textures/energy-cell-surface.webp",
+      "bumpScale": 0.64,
+      "roughnessMap": "textures/energy-cell-surface.webp",
+      "metalnessMap": "textures/energy-cell-surface.webp",
+      "emissive": "#ff7c19",
+      "emissiveIntensity": 1.8
+    }
+  },
+  "audio": {"cellBurst": ["audio/cell-burst.wav", 0.86]},
+  "effectMaps": {"burst": "textures/detonation.webp", "soot": "textures/soot.webp", "smoke": "textures/smoke.png"}
+}

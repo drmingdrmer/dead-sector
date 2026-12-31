@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="enamel" x2=".07" y2="1">
+      <stop stop-color="#c3c8ca"/><stop offset=".13" stop-color="#fff"/>
+      <stop offset=".78" stop-color="#fffdf8"/><stop offset="1" stop-color="#acb6b8"/>
+    </linearGradient>
+    <linearGradient id="clamp">
+      <stop stop-color="#1c282d"/><stop offset=".16" stop-color="#919fa3"/>
+      <stop offset=".42" stop-color="#535e60"/><stop offset=".87" stop-color="#34444a"/><stop offset="1" stop-color="#142327"/>
+    </linearGradient>
+    <path id="cross" d="M-50 -150H50V-50H150V50H50V150H-50V50H-150V-50H-50Z" fill="#df0011"/>
+    <g id="lock">
+      <rect x="-31" y="12" width="62" height="202" rx="11" fill="#273437"/>
+      <rect x="-26" y="16" width="52" height="184" rx="8" fill="url(#clamp)"/>
+      <path d="M-20 55h40v33h-40zm3 57h34v60h-34z" fill="#10171a"/>
+      <path d="M-14 62h28v19h-28z" fill="#fffce7"/>
+      <circle cy="188" r="6" fill="#a8aeae"/>
+    </g>
+    <g id="wall">
+      <rect width="512" height="512" fill="url(#enamel)"/>
+      <path d="M0 29h512M0 461h512" stroke="#3f4949" stroke-width="41"/>
+      <path d="M0 56h512M0 411h512" stroke="#e0000b" stroke-width="20"/>
+      <path d="M45 75v290M467 75v290" stroke="#aab5b7" stroke-width="9"/>
+      <path d="M53 75v290M459 75v290" stroke="#fafafa" stroke-width="5"/>
+    </g>
+    <filter id="grit">
+      <feTurbulence type="fractalNoise" baseFrequency=".042 .108" numOctaves="3" seed="87"/>
+      <feColorMatrix values="0 0 0 0 .14  0 0 0 0 .14  0 0 0 0 .1  0 0 0 4 -2.18"/>
+    </filter>
+  </defs>
+  <use xlink:href="#wall"/>
+  <use xlink:href="#lock" x="97"/><use xlink:href="#lock" x="415"/>
+  <use xlink:href="#cross" transform="translate(256 294) scale(.35 .72)"/>
+  <g transform="translate(512 0)">
+    <use xlink:href="#wall"/>
+    <use xlink:href="#cross" transform="translate(256 232) scale(.68 1)"/>
+  </g>
+  <g transform="translate(0 512)">
+    <rect width="512" height="512" fill="url(#enamel)"/>
+    <rect x="46" y="52" width="420" height="408" rx="46" fill="none" stroke="#a2adb0" stroke-width="7"/>
+    <rect x="56" y="62" width="400" height="388" rx="36" fill="none" stroke="#eb0010" stroke-width="9"/>
+    <use xlink:href="#cross" transform="translate(256 256) scale(.81 1.12)"/>
+    <path d="M83 92v93m346-93v93M83 327v93m346-93v93" stroke="#9aabad" stroke-width="8"/>
+  </g>
+  <g transform="translate(512 512)">
+    <rect width="512" height="512" fill="url(#enamel)"/>
+    <path d="M0 390h512" stroke="#ce0010" stroke-width="67"/>
+    <path d="M0 477h512" stroke="#2c3639" stroke-width="58"/>
+  </g>
+  <rect width="1024" height="1024" filter="url(#grit)" opacity=".22"/>
+</svg>

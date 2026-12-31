@@ -1,0 +1,35 @@
+{
+  "kind": "pack",
+  "label": "弹药扩容包",
+  "color": "#ff65db",
+  "scale": [1.18, 1.18, 1.18],
+  "stats": {"reach": 1.2, "maxLevel": 10, "ammo": {"sidearm": 12, "pulse": 18, "scatter": 4, "plasma": 2}},
+  "model": {
+    "file": "backpack.glb",
+    "materials": {"*": "backpack"},
+    "panels": {
+      "bag": {"side": 2, "top": 0, "end": 0},
+      "pouch": {"side": 3, "top": 3, "end": 1},
+      "leftPocket": {"side": 2, "top": 3, "end": 3},
+      "rightPocket": {"side": 2, "top": 3, "end": 3},
+      "leftStrap": {"side": 3, "top": 3, "end": 3},
+      "rightStrap": {"side": 3, "top": 3, "end": 3},
+      "handle": {"side": 3, "top": 3, "end": 3}
+    },
+    "source": "backpack.sculta"
+  },
+  "materials": {
+    "backpack": {
+      "map": "textures/capacity.svg",
+      "color": "#ffffff",
+      "roughness": 0.88,
+      "metalness": 0.02,
+      "bumpMap": "textures/capacity-height.svg",
+      "bumpScale": 0.58,
+      "emissiveMap": "textures/capacity.svg",
+      "emissive": "#ffecff",
+      "emissiveIntensity": 0.36
+    }
+  },
+  "audio": {"backpack.pickup": ["audio/pickup-supply.wav", 0.49]}
+}

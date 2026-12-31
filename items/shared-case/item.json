@@ -1,0 +1,28 @@
+{
+  "kind": "supply",
+  "resource": "sidearm",
+  "label": "通用弹",
+  "color": "#ffb744",
+  "scale": [1.07, 0.84, 1.04],
+  "stats": {"spareCapacity": 54, "capacity": 38, "limit": 400, "largeCapacity": 54},
+  "model": {
+    "file": "shared-case.glb",
+    "materials": {"cache": "cacheCase"},
+    "panels": {"carrier": {"side": 3, "top": 0, "end": 0}},
+    "source": "shared-case.sculta"
+  },
+  "materials": {
+    "cacheCase": {
+      "map": "textures/cache-atlas.svg",
+      "color": "#eee9d7",
+      "roughness": 0.52,
+      "metalness": 0.34,
+      "bumpMap": "textures/cache-height.svg",
+      "bumpScale": 0.76,
+      "emissiveMap": "textures/cache-atlas.svg",
+      "emissive": "#fff8ee",
+      "emissiveIntensity": 0.14
+    }
+  },
+  "audio": {"ammoPickup": ["audio/pickup-supply.wav", 0.49]}
+}

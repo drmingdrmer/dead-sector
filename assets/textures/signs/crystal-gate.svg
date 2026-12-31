@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="960" viewBox="0 0 960 960">
+  <defs>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#637078"/><stop offset=".08" stop-color="#29343d"/>
+      <stop offset=".55" stop-color="#18232b"/><stop offset="1" stop-color="#0b1015"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#1b2631"/><stop offset=".46" stop-color="#0d161f"/><stop offset="1" stop-color="#070e17"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="white" stop-opacity=".38"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <g id="stud" stroke="#080e14" stroke-width="4">
+      <circle r="10" fill="#839099"/><path d="M-4 4 4 -4"/>
+    </g>
+    <g id="gem">
+      <circle r="105" fill="currentColor" opacity=".1"/>
+      <circle r="103" fill="url(#aura)" opacity=".4"/>
+      <path d="M0 -89 55 -40 51 39 0 88 -51 39 -55 -40Z" fill="currentColor" stroke="currentColor" stroke-width="6"/>
+      <path d="M0 -89 55 -40 15 -24 -55 -40Z" fill="white" opacity=".33"/>
+      <path d="M0 -89 -55 -40 -17 -50Z" fill="white"/>
+      <path d="M0 -89 -17 -50 15 -24Z" fill="currentColor"/>
+      <path d="M0 -89 15 -24 55 -40Z" fill="#071448" opacity=".33"/>
+      <path d="M-55 -40 -17 -50 -27 27 -51 39Z" fill="white" opacity=".38"/>
+      <path d="M-17 -50 15 -24 -27 27Z" fill="white" opacity=".17"/>
+      <path d="M55 -40 15 -24 0 88 51 39Z" fill="#13103b" opacity=".6"/>
+      <path d="M55 -40 51 39 35 20Z" fill="currentColor" opacity=".78"/>
+      <path d="M-51 39 -27 27 0 88Z" fill="white" opacity=".42"/>
+      <path d="M-27 27 15 -24 0 88Z" fill="#240c49" opacity=".23"/>
+      <path d="M-55 -40 -17 -50 15 -24 55 -40M-17 -50 -27 27 0 88 15 -24" fill="none" stroke="white" stroke-opacity=".68" stroke-width="3"/>
+    </g>
+    <g id="panel">
+      <rect width="960" height="480" fill="#090e13"/>
+      <rect x="5" y="5" width="950" height="470" fill="url(#steel)" stroke="#53616a" stroke-width="3"/>
+      <use xlink:href="#stud" x="24" y="24"/><use xlink:href="#stud" x="936" y="24"/>
+      <use xlink:href="#stud" x="24" y="456"/><use xlink:href="#stud" x="936" y="456"/>
+      <path d="M30 55 55 30H905L930 55V425L905 450H55L30 425Z" fill="url(#glass)" stroke="#596571" stroke-width="4"/>
+      <path d="M30 55 55 30H905L930 55V136H30Z" fill="currentColor" opacity=".12"/>
+      <path d="M30 136V55L55 30H905L930 55V136Z" fill="none" stroke="currentColor" stroke-width="5"/>
+      <path d="M338 168V418M622 168V418" stroke="#384854" stroke-width="3"/>
+      <g fill="none" stroke="currentColor" stroke-width="5">
+        <g transform="translate(196 319)" color="#ad6af9">
+          <circle r="98" opacity=".65"/><path d="M-109 0H-85M85 0H109"/>
+          <use xlink:href="#gem" stroke="none"/>
+        </g>
+        <g transform="translate(480 319)" color="#f59723">
+          <path d="M-101 53V-56L-61 -96H61L101 -56V53M-83 83V-41L-54 -71M83 83V-41L54 -71" opacity=".72"/>
+          <use xlink:href="#gem" stroke="none"/>
+        </g>
+        <g transform="translate(764 319)" color="#24cee1">
+          <path d="M-13 -94 -113 0 -13 94M13 -94 113 0 13 94" opacity=".76"/>
+          <use xlink:href="#gem" stroke="none"/>
+        </g>
+      </g>
+      <g fill="#becdd6" font-size="44" font-weight="700" text-anchor="middle">
+        <text x="196" y="201">空运筒仓</text>
+        <text x="480" y="201">南港卷扬塔</text>
+        <text x="764" y="201">压铸厂</text>
+      </g>
+    </g>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="71" font-weight="850" text-anchor="middle" fill="#f5f5ed">
+    <g color="#ff724a">
+      <use xlink:href="#panel"/>
+      <path d="M89 77V67A20 20 0 0 1 129 67V77" fill="none" stroke="currentColor" stroke-width="11"/>
+      <rect x="76" y="74" width="66" height="43" rx="6" fill="currentColor"/>
+      <path d="M109 91V106" stroke="#16191d" stroke-width="9"/><circle cx="109" cy="91" r="7" fill="#16191d"/>
+      <text x="521" y="109">集齐 <tspan fill="#ffb16e">3</tspan> 枚水晶才能开门</text>
+    </g>
+    <g transform="translate(0 480)" color="#54dda6">
+      <use xlink:href="#panel"/>
+      <path d="M72 82 96 106 143 57" fill="none" stroke="currentColor" stroke-width="16"/>
+      <text x="522" y="108" font-size="65">已集齐　靠近即可开门</text>
+    </g>
+  </g>
+</svg>

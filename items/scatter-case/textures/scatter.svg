@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#182321"/><stop offset=".14" stop-color="#68736b"/>
+      <stop offset=".22" stop-color="#25302f"/><stop offset=".62" stop-color="#49514a"/>
+      <stop offset=".89" stop-color="#272e2c"/><stop offset="1" stop-color="#101a19"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".15" y2="1">
+      <stop stop-color="#b9ee92"/><stop offset=".33" stop-color="#74dd7e"/>
+      <stop offset=".87" stop-color="#339363"/><stop offset="1" stop-color="#17533e"/>
+    </linearGradient>
+    <pattern id="strap" width="12" height="8" patternUnits="userSpaceOnUse">
+      <rect width="12" height="8" fill="#242e28"/><path d="M0 1h12M0 5h12" stroke="#555c46" stroke-width="2"/>
+    </pattern>
+    <pattern id="stripes" width="38" height="28" patternUnits="userSpaceOnUse" patternTransform="skewX(-35)">
+      <rect width="18" height="28" fill="#161f20"/>
+    </pattern>
+    <pattern id="wear" width="37" height="53" patternUnits="userSpaceOnUse">
+      <path d="M5 13h9m-2 28 4-3m15-8v-4" stroke="#171d16" stroke-width="2" opacity=".27"/>
+      <path d="M9 1h2m10 34h4m7 11 3-3" stroke="#fff4cf" opacity=".44"/>
+    </pattern>
+    <g id="buckshot" fill="#e3ffc6">
+      <circle cx="0" cy="-42" r="17"/>
+      <circle cx="-25" cy="0" r="17"/><circle cx="25" cy="0" r="17"/>
+      <circle cx="-50" cy="42" r="17"/><circle cx="0" cy="42" r="17"/><circle cx="50" cy="42" r="17"/>
+    </g>
+    <g id="clasp">
+      <rect width="43" height="94" rx="5" fill="#191c1a" stroke="#85867d" stroke-width="4"/>
+      <path d="M5 7h33v61H5z" fill="url(#steel)" stroke="#ada688" stroke-width="3"/>
+      <path d="M10 23h23v10H10z" fill="#0e1614"/>
+      <circle cx="22" cy="82" r="5" fill="#c5bc97"/>
+    </g>
+    <g id="case">
+      <rect width="512" height="512" fill="url(#steel)"/>
+      <path d="M0 40h512v66H0zm0 379h512v30H0z" fill="url(#paint)"/>
+      <path d="M122 53h268v42H122zm0 370h268v22H122z" fill="url(#stripes)"/>
+      <path d="M0 114h512M0 405h512M72 195v144m368-144v144" stroke="#121919" stroke-width="10"/>
+      <path d="M0 121h512M0 412h512M68 195v144m368-144v144" stroke="#a0ad92" stroke-width="3"/>
+      <path d="M108 133h296l25 26v206l-25 25H108l-25-25V159z" fill="#132320" stroke="#838273" stroke-width="5"/>
+      <path d="M116 143h280l22 23v192l-22 22H116l-22-22V166z" fill="url(#paint)"/>
+      <use xlink:href="#clasp" x="64" y="60"/><use xlink:href="#clasp" x="404" y="60"/>
+      <rect x="157" y="167" width="198" height="145" rx="9" fill="#102924"/>
+      <use xlink:href="#buckshot" x="256" y="240"/>
+      <text x="256" y="355" text-anchor="middle" fill="#10241b" font-family="Arial,sans-serif" font-size="38" font-weight="900" letter-spacing="5">03</text>
+    </g>
+    <g id="webbing">
+      <rect width="76" height="512" fill="url(#strap)" stroke="#181e1e" stroke-width="6"/>
+      <path d="M9 0v512M67 0v512" stroke="#c4b177" stroke-width="3" stroke-dasharray="8 6"/>
+      <rect y="200" width="76" height="104" rx="7" fill="url(#steel)" stroke="#938c74" stroke-width="6"/>
+      <path d="M10 218h56v17H10zm0 55h56v13H10z" fill="#141f1a"/>
+    </g>
+  </defs>
+  <use xlink:href="#case"/><use xlink:href="#case" x="512"/>
+  <g transform="translate(0 512)">
+    <rect width="512" height="512" fill="url(#paint)"/>
+    <rect width="512" height="512" fill="url(#strap)" opacity=".24"/>
+    <rect x="138" y="126" width="236" height="253" rx="18" fill="#102922" stroke="#b8ecae" stroke-width="6" stroke-dasharray="9 5"/>
+    <use xlink:href="#buckshot" transform="translate(256 250) scale(1.45)"/>
+    <use xlink:href="#webbing" x="45"/><use xlink:href="#webbing" x="391"/>
+  </g>
+  <rect width="1024" height="1024" fill="url(#wear)" opacity=".44"/>
+</svg>

@@ -1,0 +1,28 @@
+{
+  "kind": "supply",
+  "resource": "plasma",
+  "label": "炮弹",
+  "color": "#ff806e",
+  "scale": [1.6, 1.57, 1.48],
+  "stats": {"spareCapacity": 15, "capacity": 10, "limit": 36},
+  "model": {
+    "file": "shell-case.glb",
+    "materials": {"cache": "cacheCase"},
+    "panels": {"carrier": {"side": 3, "top": 2, "end": 2}},
+    "source": "shell-case.sculta"
+  },
+  "materials": {
+    "cacheCase": {
+      "map": "textures/cache-atlas.svg",
+      "color": "#eee9d7",
+      "roughness": 0.52,
+      "metalness": 0.34,
+      "bumpMap": "textures/cache-height.svg",
+      "bumpScale": 0.76,
+      "emissiveMap": "textures/cache-atlas.svg",
+      "emissive": "#fff8ee",
+      "emissiveIntensity": 0.14
+    }
+  },
+  "audio": {"shell-case.pickup": ["audio/pickup-supply.wav", 0.49]}
+}

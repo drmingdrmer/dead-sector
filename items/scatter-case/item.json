@@ -1,0 +1,28 @@
+{
+  "kind": "supply",
+  "resource": "scatter",
+  "label": "散弹",
+  "color": "#88e69a",
+  "scale": [1.02, 0.94, 0.74],
+  "stats": {"spareCapacity": 30, "capacity": 20, "limit": 72},
+  "model": {
+    "file": "scatter-case.glb",
+    "materials": {"cache": "scatterCase"},
+    "panels": {"carrier": {"side": 1, "top": 0, "end": 0}},
+    "source": "scatter-case.sculta"
+  },
+  "materials": {
+    "scatterCase": {
+      "map": "textures/scatter.svg",
+      "color": "#eee9d7",
+      "roughness": 0.52,
+      "metalness": 0.34,
+      "bumpMap": "textures/cache-height.svg",
+      "bumpScale": 0.76,
+      "emissiveMap": "textures/scatter.svg",
+      "emissive": "#fff8ee",
+      "emissiveIntensity": 0.14
+    }
+  },
+  "audio": {"scatter-case.pickup": ["audio/pickup-supply.wav", 0.49]}
+}

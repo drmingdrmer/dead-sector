@@ -1,0 +1,129 @@
+{
+  "label": "加特林",
+  "key": "4",
+  "ammo": "sidearm",
+  "traits": {"rotary": true, "modelMuzzle": true},
+  "sound": "shot",
+  "stats": {
+    "start": 48,
+    "low": 16,
+    "interval": 0.03968253968253968,
+    "speed": 158,
+    "range": 120,
+    "damage": 0.78,
+    "armorWear": 0.46,
+    "stagger": 0.065,
+    "kick": 0.46,
+    "spread": {"first": 0.29, "full": 1.06, "aimed": 0.55},
+    "noiseRadius": 34,
+    "volume": 1,
+    "flash": 0.027,
+    "viewScale": 0.28
+  },
+  "behavior": "behavior.js",
+  "effectMaps": {"flash": "textures/muzzle.webp", "glow": "textures/glow.png", "smoke": "textures/smoke.png"},
+  "projectile": {
+    "core": [4.2, 2.45, 0.9],
+    "tail": "#ffb258",
+    "size": [1, 1, 1.7],
+    "width": 1.34,
+    "glow": "#ffac42",
+    "haloSize": 0.135,
+    "muzzle": "#ffb652",
+    "light": "#ffd697",
+    "flame": "#ff5113",
+    "energy": 26,
+    "flashWidth": 1,
+    "smoke": 0.17
+  },
+  "guide": "持续连射",
+  "tip": "按住扫射 · 与手枪共用弹药",
+  "pickup": {"color": "#91ebb1", "light": "#84f8ac"},
+  "portrait": "textures/portrait.webp",
+  "model": {
+    "source": "gatling.sculta",
+    "file": "gatling.glb",
+    "ports": {
+      "material": "shell",
+      "face": [0.3618, 0.8804, 0.082],
+      "strip": [0.034, 0.599, 0.55, 0.09],
+      "nodes": ["rotor0", "rotor1", "rotor2", "rotor3", "rotor4", "rotor5"]
+    },
+    "panels": {
+      "cowl": {"side": 1, "top": 3, "end": 3},
+      "feedGuide": {"side": 3, "top": 3, "end": 3},
+      "body": {"side": 3, "top": 3, "end": 3},
+      "rear": {"side": 3, "top": 3, "end": 3},
+      "bearing": {"side": 1, "top": 3, "end": 3},
+      "rotorDial": {"side": 3, "top": 3, "end": 2},
+      "rotorBand": {"side": 1, "top": 1, "end": 3}
+    },
+    "materials": {
+      "turbine shell": "housing",
+      "rotary shroud": "housing",
+      "heat sink": "grip",
+      "power strip": "cell",
+      "status strip": "emitter",
+      "dial": "dial"
+    }
+  },
+  "materials": {
+    "housing": {
+      "map": "textures/equipment.webp",
+      "color": "#d0e4e1",
+      "metalness": 1,
+      "roughness": 0.93,
+      "bumpMap": "textures/equipment-surface.webp",
+      "bumpScale": 0.7,
+      "roughnessMap": "textures/equipment-surface.webp",
+      "metalnessMap": "textures/equipment-surface.webp",
+      "reflections": true
+    },
+    "dial": {
+      "map": "textures/equipment.webp",
+      "color": "#ffe6d7",
+      "metalness": 0.86,
+      "roughness": 0.93,
+      "bumpMap": "textures/equipment-surface.webp",
+      "bumpScale": 0.41,
+      "roughnessMap": "textures/equipment-surface.webp",
+      "metalnessMap": "textures/equipment-surface.webp",
+      "reflections": true
+    },
+    "cell": {
+      "map": "textures/power-cell.jpg",
+      "color": "#d3efd5",
+      "roughness": 0.35,
+      "bumpMap": "textures/power-cell-height.png",
+      "bumpScale": 0.047,
+      "emissiveMap": "textures/power-cell-glow.png",
+      "emissive": "#7ced9a",
+      "emissiveIntensity": 1.3
+    },
+    "emitter": {"color": "#a7e6bd", "emissive": "#62dea2", "emissiveIntensity": 1.05, "roughness": 0.26},
+    "shell": {
+      "map": "textures/tempered-color.webp",
+      "color": "#ffffff",
+      "bumpMap": "textures/machined-height.png",
+      "bumpScale": 1.36,
+      "roughness": 1,
+      "metalness": 1,
+      "roughnessMap": "textures/machined-surface.png",
+      "metalnessMap": "textures/machined-surface.png",
+      "reflections": true
+    },
+    "grip": {
+      "map": "textures/grip.jpg",
+      "tint": ["#e4e9f1", 0.81],
+      "bumpMap": "textures/grip-height.png",
+      "bumpScale": 0.065,
+      "roughness": 0.82,
+      "metalness": 0
+    }
+  },
+  "audio": {
+    "shot": [["audio/report-01.wav", "audio/report-02.wav", "audio/report-03.wav"], 0.68],
+    "equip": ["audio/weapon-equip.wav", 0.46],
+    "empty": ["audio/sidearm-empty.wav", 0.36]
+  }
+}

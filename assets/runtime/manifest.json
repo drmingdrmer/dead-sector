@@ -1,0 +1,3632 @@
+{
+  "audio": {
+    "audio/rain-on-steel.wav": "runtime/rain-on-steel.ogg?v=a903c4ffae0b",
+    "audio/yard-wind.wav": "runtime/yard-wind.ogg?v=f3228445e3bb",
+    "audio/cooling-loop.wav": "runtime/cooling-loop.ogg?v=7ce865442ede",
+    "audio/gantry-loop.wav": "runtime/gantry-loop.flac?v=ef87fd6e63a0",
+    "audio/volcano-loop.wav": "runtime/volcano-loop.flac?v=a97f44dc62c5",
+    "audio/containment-score.wav": "runtime/containment-score.ogg?v=0771a4e57adb",
+    "audio/return-to-kashmir.wav": "runtime/return-to-kashmir.ogg?v=00d9f1b1a02c",
+    "audio/last-crossing.wav": "runtime/last-crossing.ogg?v=b94d8d67dcf6",
+    "audio/closing-gate.wav": "runtime/closing-gate.ogg?v=8a64c1dafe8f"
+  },
+  "surfaces": {
+    "../enemies/ember-beast/height.png": {
+      "roughnessMap": "../enemies/ember-beast/roughness.png",
+      "occlusion": true,
+      "file": "runtime/ember-beast.finish.webp?v=3d338576fc24",
+      "normalMap": "runtime/ember-beast.normal.webp?v=3f832ca470e5"
+    },
+    "../enemies/basalt-beast/height.png": {
+      "roughnessMap": "../enemies/basalt-beast/roughness.png",
+      "occlusion": true,
+      "file": "runtime/basalt-beast.finish.webp?v=d0e652f4fb82",
+      "normalMap": "runtime/basalt-beast.normal.webp?v=476c741d0b95"
+    },
+    "../enemies/rift-guard/height.png": {
+      "roughnessMap": "../enemies/rift-guard/roughness.png",
+      "metalnessMap": "../enemies/rift-guard/metalness.png",
+      "occlusion": true,
+      "file": "runtime/rift-guard.finish.webp?v=9a5f0206701a",
+      "normalMap": "runtime/rift-guard.normal.webp?v=6a151d3c1659"
+    },
+    "textures/yard/induction-height.svg": {
+      "occlusion": true,
+      "file": "runtime/inductionPlate.finish.webp?v=8012ea54adc1",
+      "normalMap": "runtime/inductionPlate.normal.webp?v=c6fac837abd3"
+    },
+    "../weapons/sidearm/textures/machined-height.png": {
+      "roughnessMap": "../weapons/sidearm/textures/machined-surface.png",
+      "metalnessMap": "../weapons/sidearm/textures/machined-surface.png",
+      "occlusion": true,
+      "file": "runtime/sidearm.shell.finish.webp?v=db5751aae0e4",
+      "normalMap": "runtime/sidearm.shell.normal.webp?v=38973fcc2753"
+    },
+    "../weapons/pulsePlus/textures/casing-surface.webp": {
+      "roughnessMap": "../weapons/pulsePlus/textures/casing-surface.webp",
+      "metalnessMap": "../weapons/pulsePlus/textures/casing-surface.webp",
+      "occlusion": true,
+      "file": "runtime/pulsePlus.chrome.finish.webp?v=0d6208e211f7",
+      "normalMap": "runtime/pulsePlus.chrome.normal.webp?v=6035b0039943"
+    },
+    "../weapons/scatter/textures/casing-surface.webp": {
+      "roughnessMap": "../weapons/scatter/textures/casing-surface.webp",
+      "metalnessMap": "../weapons/scatter/textures/casing-surface.webp",
+      "occlusion": true,
+      "file": "runtime/scatter.shell.finish.webp?v=d4f14fb14c81",
+      "normalMap": "runtime/scatter.shell.normal.webp?v=62070d83539f"
+    },
+    "../weapons/scatterPlus/textures/casing-surface.webp": {
+      "roughnessMap": "../weapons/scatterPlus/textures/casing-surface.webp",
+      "metalnessMap": "../weapons/scatterPlus/textures/casing-surface.webp",
+      "occlusion": true,
+      "file": "runtime/scatterPlus.steel.finish.webp?v=d4f14fb14c81",
+      "normalMap": "runtime/scatterPlus.steel.normal.webp?v=62070d83539f"
+    },
+    "../weapons/gatling/textures/equipment-surface.webp": {
+      "roughnessMap": "../weapons/gatling/textures/equipment-surface.webp",
+      "metalnessMap": "../weapons/gatling/textures/equipment-surface.webp",
+      "occlusion": true,
+      "file": "runtime/gatling.housing.finish.webp?v=a860a781df28",
+      "normalMap": "runtime/gatling.housing.normal.webp?v=e0c1a4554713"
+    },
+    "../weapons/gatling/textures/machined-height.png": {
+      "roughnessMap": "../weapons/gatling/textures/machined-surface.png",
+      "metalnessMap": "../weapons/gatling/textures/machined-surface.png",
+      "occlusion": true,
+      "file": "runtime/gatling.shell.finish.webp?v=db5751aae0e4",
+      "normalMap": "runtime/gatling.shell.normal.webp?v=38973fcc2753"
+    },
+    "../weapons/plasma/textures/equipment-surface.webp": {
+      "roughnessMap": "../weapons/plasma/textures/equipment-surface.webp",
+      "metalnessMap": "../weapons/plasma/textures/equipment-surface.webp",
+      "occlusion": true,
+      "file": "runtime/plasma.receiver.finish.webp?v=a860a781df28",
+      "normalMap": "runtime/plasma.receiver.normal.webp?v=e0c1a4554713"
+    },
+    "../weapons/titan/textures/height.webp": {
+      "roughnessMap": "../weapons/titan/textures/surface.webp",
+      "metalnessMap": "../weapons/titan/textures/surface.webp",
+      "occlusion": true,
+      "file": "runtime/titan.armor.finish.webp?v=115bb435080d",
+      "normalMap": "runtime/titan.armor.normal.webp?v=a3f52c45d01f"
+    },
+    "../items/supply-crate/textures/medical-height.svg": {
+      "occlusion": true,
+      "file": "runtime/supply-crate.crateShell.finish.webp?v=aadad2916436",
+      "normalMap": "runtime/supply-crate.crateShell.normal.webp?v=0d3541f24cb7"
+    },
+    "../items/supply-crate/textures/iron-height.png": {
+      "roughnessMap": "../items/supply-crate/textures/iron-surface.png",
+      "metalnessMap": "../items/supply-crate/textures/iron-surface.png",
+      "occlusion": true,
+      "file": "runtime/supply-crate.crateHardware.finish.webp?v=efc651a3e5f9",
+      "normalMap": "runtime/supply-crate.crateHardware.normal.webp?v=1f5f534c825f"
+    },
+    "../items/shared-case/textures/cache-height.svg": {
+      "occlusion": true,
+      "file": "runtime/shared-case.cacheCase.finish.webp?v=a60815e9df7c",
+      "normalMap": "runtime/shared-case.cacheCase.normal.webp?v=61916e7b43f9"
+    },
+    "../items/pulse-case/textures/cache-height.svg": {
+      "occlusion": true,
+      "file": "runtime/pulse-case.cacheCase.finish.webp?v=a60815e9df7c",
+      "normalMap": "runtime/pulse-case.cacheCase.normal.webp?v=61916e7b43f9"
+    },
+    "../items/scatter-case/textures/cache-height.svg": {
+      "occlusion": true,
+      "file": "runtime/scatter-case.scatterCase.finish.webp?v=a60815e9df7c",
+      "normalMap": "runtime/scatter-case.scatterCase.normal.webp?v=61916e7b43f9"
+    },
+    "../items/shell-case/textures/cache-height.svg": {
+      "occlusion": true,
+      "file": "runtime/shell-case.cacheCase.finish.webp?v=a60815e9df7c",
+      "normalMap": "runtime/shell-case.cacheCase.normal.webp?v=61916e7b43f9"
+    },
+    "../items/backpack/textures/capacity-height.svg": {
+      "occlusion": true,
+      "file": "runtime/backpack.backpack.finish.webp?v=635ea504b5ca",
+      "normalMap": "runtime/backpack.backpack.normal.webp?v=53066b411b16"
+    },
+    "../items/aid-kit/textures/field-pack-height.svg": {
+      "occlusion": true,
+      "file": "runtime/aid-kit.fieldPack.finish.webp?v=7a8a15ffa853",
+      "normalMap": "runtime/aid-kit.fieldPack.normal.webp?v=eeba7761983b"
+    },
+    "../items/ammo-kit/textures/field-pack-height.svg": {
+      "occlusion": true,
+      "file": "runtime/ammo-kit.fieldPack.finish.webp?v=7a8a15ffa853",
+      "normalMap": "runtime/ammo-kit.fieldPack.normal.webp?v=eeba7761983b"
+    },
+    "../items/pulse-kit/textures/field-pack-height.svg": {
+      "occlusion": true,
+      "file": "runtime/pulse-kit.fieldPack.finish.webp?v=7a8a15ffa853",
+      "normalMap": "runtime/pulse-kit.fieldPack.normal.webp?v=eeba7761983b"
+    },
+    "../items/scatter-kit/textures/field-pack-height.svg": {
+      "occlusion": true,
+      "file": "runtime/scatter-kit.scatterPack.finish.webp?v=7a8a15ffa853",
+      "normalMap": "runtime/scatter-kit.scatterPack.normal.webp?v=eeba7761983b"
+    },
+    "../items/shell-kit/textures/field-pack-height.svg": {
+      "occlusion": true,
+      "file": "runtime/shell-kit.fieldPack.finish.webp?v=7a8a15ffa853",
+      "normalMap": "runtime/shell-kit.fieldPack.normal.webp?v=eeba7761983b"
+    },
+    "../items/west-core/textures/machined-cradle-height.png": {
+      "roughnessMap": "../items/west-core/textures/machined-cradle-roughness.png",
+      "file": "runtime/west-core.coreCradle.rg.webp?v=30e797d61736"
+    },
+    "../items/south-core/textures/machined-cradle-height.png": {
+      "roughnessMap": "../items/south-core/textures/machined-cradle-roughness.png",
+      "file": "runtime/south-core.coreCradle.rg.webp?v=30e797d61736"
+    },
+    "../items/east-core/textures/machined-cradle-height.png": {
+      "roughnessMap": "../items/east-core/textures/machined-cradle-roughness.png",
+      "file": "runtime/east-core.coreCradle.rg.webp?v=30e797d61736"
+    },
+    "../items/red-barrel/textures/energy-cell-surface.webp": {
+      "roughnessMap": "../items/red-barrel/textures/energy-cell-surface.webp",
+      "metalnessMap": "../items/red-barrel/textures/energy-cell-surface.webp",
+      "occlusion": true,
+      "file": "runtime/energyCell.finish.webp?v=b12fd98a34ac",
+      "normalMap": "runtime/energyCell.normal.webp?v=a7ab06d7a982"
+    }
+  },
+  "textures": {
+    "textures/factory/rain-film-height.png": "runtime/rain-film-height.webp?v=151fba439277",
+    "textures/yard/lightning-left.png": "runtime/lightning-left.webp?v=ea5b0e04c87d",
+    "textures/yard/lightning-right.png": "runtime/lightning-right.webp?v=26f2da6ec3f5",
+    "textures/yard/ash-smoke.png": "runtime/ash-smoke.webp?v=947d8e8ecc25",
+    "textures/yard/fence.png": "runtime/fence.webp?v=320920be0e30",
+    "textures/factory/concrete_floor_worn_02_diff_1k.jpg": "runtime/textures.factory.concrete_floor_worn_02_diff_1k.webp?v=2041278ca822",
+    "textures/architecture/freight-surface.png": "runtime/freight-surface.webp?v=dcdba54c4440",
+    "textures/factory/vessel-aged-surface.png": "runtime/vessel-aged-surface.webp?v=b7b6e59139ff",
+    "textures/factory/iron-surface.png": "runtime/iron-surface.webp?v=6d420003aaab",
+    "textures/factory/compressor-cast-surface.png": "runtime/compressor-cast-surface.webp?v=8e48641deca5",
+    "textures/factory/compressor-cage.png": "runtime/compressor-cage.webp?v=8ff1745418bb",
+    "textures/yard/tire-tracks.png": "runtime/tire-tracks.webp?v=c4123bb435dd",
+    "textures/factory/floor-stain.png": "runtime/floor-stain.webp?v=bc565d6c5443",
+    "textures/factory/cement-grain-height.png": "runtime/cement-grain-height.webp?v=710fb9bd1fd9",
+    "textures/factory/steel-wear-height.png": "runtime/steel-wear-height.webp?v=78294e017493",
+    "textures/yard/ash-cloud-density.png": "runtime/ash-cloud-density.webp?v=fe2c5d46e850",
+    "textures/yard/basalt-height.png": "runtime/basalt-height.webp?v=5f8920a4b453",
+    "textures/checkpoint/portal-face-height.png": "runtime/portal-face-height.webp?v=3941f705a0a6",
+    "../enemies/ember-beast/albedo.png": "runtime/enemies.ember-beast.albedo.webp?v=fbe258a239fa",
+    "../enemies/basalt-beast/albedo.png": "runtime/enemies.basalt-beast.albedo.webp?v=e08fcec14a42",
+    "../enemies/rift-guard/albedo.png?v=oxide4": "runtime/enemies.rift-guard.albedo.webp?v=50982b7bfc5a",
+    "../weapons/pulsePlus/textures/casing.png": "runtime/pulsePlus.textures.casing.webp?v=d0f8634e66c1",
+    "../weapons/scatter/textures/casing.png": "runtime/scatter.textures.casing.webp?v=e2c4af8e03b7",
+    "../weapons/scatterPlus/textures/casing.png": "runtime/scatterPlus.textures.casing.webp?v=e2c4af8e03b7",
+    "../enemies/ember-beast/smoke.png": "runtime/enemies.ember-beast.smoke.webp?v=947d8e8ecc25",
+    "../enemies/basalt-beast/smoke.png": "runtime/enemies.basalt-beast.smoke.webp?v=947d8e8ecc25",
+    "../enemies/rift-guard/smoke.png": "runtime/enemies.rift-guard.smoke.webp?v=947d8e8ecc25",
+    "../weapons/sidearm/textures/smoke.png": "runtime/sidearm.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/pulsePlus/textures/smoke.png": "runtime/pulsePlus.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/scatter/textures/smoke.png": "runtime/scatter.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/scatterPlus/textures/smoke.png": "runtime/scatterPlus.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/gatling/textures/smoke.png": "runtime/gatling.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/plasma/textures/smoke.png": "runtime/plasma.textures.smoke.webp?v=947d8e8ecc25",
+    "../weapons/titan/textures/smoke.png": "runtime/titan.textures.smoke.webp?v=947d8e8ecc25",
+    "../items/red-barrel/textures/smoke.png": "runtime/items.red-barrel.textures.smoke.webp?v=947d8e8ecc25"
+  },
+  "reflections": {
+    "lighting/yard-reflections.bin.gz": "runtime/reflections.bin.gz?v=603194e168a1"
+  },
+  "sounds": {
+    "file": "runtime/sounds.bin?v=0a553cf32473",
+    "ranges": {
+      "audio/shell-burst.wav": [
+        0,
+        56115
+      ],
+      "audio/plasma-burst.wav": [
+        56115,
+        64655
+      ],
+      "audio/chip-concrete-01.wav": [
+        64655,
+        76856
+      ],
+      "audio/chip-concrete-02.wav": [
+        76856,
+        89745
+      ],
+      "audio/strike-steel-01.wav": [
+        89745,
+        102426
+      ],
+      "audio/strike-steel-02.wav": [
+        102426,
+        114714
+      ],
+      "audio/impact-armor-break.wav": [
+        114714,
+        125740
+      ],
+      "audio/impact-precision.wav": [
+        125740,
+        130557
+      ],
+      "audio/impact-defeat.wav": [
+        130557,
+        137082
+      ],
+      "audio/whip-pass-01.wav": [
+        137082,
+        146976
+      ],
+      "audio/whip-pass-02.wav": [
+        146976,
+        156906
+      ],
+      "audio/player-hurt.wav": [
+        156906,
+        173034
+      ],
+      "audio/player-impact-01.wav": [
+        173034,
+        187725
+      ],
+      "audio/player-impact-02.wav": [
+        187725,
+        202599
+      ],
+      "audio/pickup-core.wav": [
+        202599,
+        225777
+      ],
+      "audio/weapon-equip.wav": [
+        225777,
+        241591
+      ],
+      "audio/yard-clear.wav": [
+        241591,
+        288207
+      ],
+      "audio/signal-lost.wav": [
+        288207,
+        320131
+      ],
+      "audio/switch-latch.wav": [
+        320131,
+        336912
+      ],
+      "audio/valve-lock.wav": [
+        336912,
+        372923
+      ],
+      "audio/concrete-return.wav": [
+        372923,
+        402508
+      ],
+      "audio/storm-roll-01.wav?v=roll2": [
+        402508,
+        479672
+      ],
+      "audio/storm-roll-02.wav?v=roll2": [
+        479672,
+        568250
+      ],
+      "audio/splash-step-01.wav": [
+        568250,
+        582416
+      ],
+      "audio/splash-step-02.wav": [
+        582416,
+        597159
+      ],
+      "audio/splash-step-03.wav": [
+        597159,
+        612241
+      ],
+      "audio/ui-click.wav": [
+        612241,
+        617877
+      ],
+      "audio/step-concrete.wav": [
+        617877,
+        627593
+      ],
+      "audio/step-concrete-02.wav": [
+        627593,
+        636231
+      ],
+      "audio/step-concrete-03.wav": [
+        636231,
+        644823
+      ],
+      "audio/step-concrete-04.wav": [
+        644823,
+        652861
+      ],
+      "audio/step-steel.wav": [
+        652861,
+        658861
+      ],
+      "audio/step-steel-02.wav": [
+        658861,
+        664832
+      ],
+      "audio/step-steel-03.wav": [
+        664832,
+        671140
+      ],
+      "audio/step-steel-04.wav": [
+        671140,
+        677372
+      ],
+      "audio/slide-concrete.wav": [
+        677372,
+        691797
+      ],
+      "audio/slide-steel.wav": [
+        691797,
+        707386
+      ],
+      "audio/girder-strain.wav": [
+        707386,
+        749480
+      ],
+      "audio/slab-touchdown.wav": [
+        749480,
+        818829
+      ],
+      "audio/rail-echo-1.wav": [
+        818829,
+        841568
+      ],
+      "audio/rail-echo-2.wav": [
+        841568,
+        864068
+      ],
+      "audio/pressure-tail.wav": [
+        864068,
+        890483
+      ],
+      "audio/pipe-runoff.wav": [
+        890483,
+        961307
+      ],
+      "audio/freight-land.wav": [
+        961307,
+        1000272
+      ],
+      "audio/steel-buckle.wav": [
+        1000272,
+        1034363
+      ],
+      "audio/pierce-glass-01.wav": [
+        1034363,
+        1082651
+      ],
+      "audio/cable-snap.wav": [
+        1082651,
+        1110988
+      ],
+      "audio/concrete-break.wav": [
+        1110988,
+        1158973
+      ],
+      "audio/stone-land.wav": [
+        1158973,
+        1184340
+      ],
+      "audio/sheet-land.wav": [
+        1184340,
+        1205191
+      ],
+      "audio/shard-land.wav": [
+        1205191,
+        1228794
+      ],
+      "audio/fire-roll-01.wav": [
+        1228794,
+        1291512
+      ],
+      "audio/fire-roll-02.wav": [
+        1291512,
+        1351864
+      ],
+      "audio/freight-alarm.wav": [
+        1351864,
+        1383518
+      ],
+      "audio/vent-release.wav": [
+        1383518,
+        1395589
+      ],
+      "audio/gate-unlock.wav": [
+        1395589,
+        1406355
+      ],
+      "audio/gate-travel.wav": [
+        1406355,
+        1455796
+      ],
+      "audio/gate-stop.wav": [
+        1455796,
+        1466784
+      ],
+      "audio/induction-stop.wav": [
+        1466784,
+        1550833
+      ],
+      "audio/evacuation-alarm.wav": [
+        1550833,
+        1630761
+      ],
+      "../enemies/ember-beast/audio/enemy-fireball.wav": [
+        1630761,
+        1650966
+      ],
+      "../enemies/ember-beast/audio/beast-charge.wav": [
+        1650966,
+        1657667
+      ],
+      "../enemies/ember-beast/audio/steam.wav": [
+        1657667,
+        1684275
+      ],
+      "../enemies/ember-beast/audio/fireball-sizzle.wav": [
+        1684275,
+        1726859
+      ],
+      "../enemies/ember-beast/audio/ember-growl-01.wav": [
+        1726859,
+        1754404
+      ],
+      "../enemies/ember-beast/audio/ember-growl-02.wav": [
+        1754404,
+        1778211
+      ],
+      "../enemies/ember-beast/audio/ember-growl-03.wav": [
+        1778211,
+        1812569
+      ],
+      "../enemies/ember-beast/audio/beast-leap.wav": [
+        1812569,
+        1835382
+      ],
+      "../enemies/ember-beast/audio/enemy-fall.wav": [
+        1835382,
+        1862429
+      ],
+      "../enemies/ember-beast/audio/step-concrete.wav": [
+        1862429,
+        1869612
+      ],
+      "../enemies/ember-beast/audio/step-concrete-02.wav": [
+        1869612,
+        1877192
+      ],
+      "../enemies/ember-beast/audio/step-concrete-03.wav": [
+        1877192,
+        1885103
+      ],
+      "../enemies/ember-beast/audio/step-concrete-04.wav": [
+        1885103,
+        1892664
+      ],
+      "../enemies/ember-beast/audio/step-steel.wav": [
+        1892664,
+        1901771
+      ],
+      "../enemies/ember-beast/audio/step-steel-02.wav": [
+        1901771,
+        1910318
+      ],
+      "../enemies/ember-beast/audio/step-steel-03.wav": [
+        1910318,
+        1918997
+      ],
+      "../enemies/ember-beast/audio/step-steel-04.wav": [
+        1918997,
+        1927534
+      ],
+      "../enemies/ember-beast/audio/splash-step-01.wav": [
+        1927534,
+        1939761
+      ],
+      "../enemies/ember-beast/audio/splash-step-02.wav": [
+        1939761,
+        1950353
+      ],
+      "../enemies/ember-beast/audio/splash-step-03.wav": [
+        1950353,
+        1959661
+      ],
+      "../enemies/ember-beast/audio/impact-enemy.wav": [
+        1959661,
+        1966747
+      ],
+      "../enemies/ember-beast/audio/impact-metal-01.wav": [
+        1966747,
+        1977391
+      ],
+      "../enemies/ember-beast/audio/impact-metal-02.wav": [
+        1977391,
+        1989167
+      ],
+      "../enemies/ember-beast/audio/impact-wall.wav": [
+        1989167,
+        1998579
+      ],
+      "../enemies/ember-beast/audio/impact-wall-02.wav": [
+        1998579,
+        2009614
+      ],
+      "../enemies/ember-beast/audio/cell-burst.wav": [
+        2009614,
+        2044436
+      ],
+      "../enemies/ember-beast/audio/impact-precision.wav": [
+        2044436,
+        2051272
+      ],
+      "../enemies/basalt-beast/audio/basalt-charge.wav": [
+        2051272,
+        2077706
+      ],
+      "../enemies/basalt-beast/audio/basalt-ram.wav": [
+        2077706,
+        2093632
+      ],
+      "../enemies/basalt-beast/audio/basalt-slam.wav": [
+        2093632,
+        2114182
+      ],
+      "../enemies/basalt-beast/audio/basalt-growl-01.wav": [
+        2114182,
+        2142451
+      ],
+      "../enemies/basalt-beast/audio/basalt-growl-02.wav": [
+        2142451,
+        2170048
+      ],
+      "../enemies/basalt-beast/audio/basalt-growl-03.wav": [
+        2170048,
+        2202020
+      ],
+      "../enemies/basalt-beast/audio/enemy-fall.wav": [
+        2202020,
+        2225198
+      ],
+      "../enemies/basalt-beast/audio/step-concrete.wav": [
+        2225198,
+        2233012
+      ],
+      "../enemies/basalt-beast/audio/step-concrete-02.wav": [
+        2233012,
+        2240622
+      ],
+      "../enemies/basalt-beast/audio/step-concrete-03.wav": [
+        2240622,
+        2248458
+      ],
+      "../enemies/basalt-beast/audio/step-concrete-04.wav": [
+        2248458,
+        2256212
+      ],
+      "../enemies/basalt-beast/audio/step-steel.wav": [
+        2256212,
+        2265034
+      ],
+      "../enemies/basalt-beast/audio/step-steel-02.wav": [
+        2265034,
+        2274125
+      ],
+      "../enemies/basalt-beast/audio/step-steel-03.wav": [
+        2274125,
+        2282750
+      ],
+      "../enemies/basalt-beast/audio/step-steel-04.wav": [
+        2282750,
+        2291874
+      ],
+      "../enemies/basalt-beast/audio/splash-step-01.wav": [
+        2291874,
+        2302678
+      ],
+      "../enemies/basalt-beast/audio/splash-step-02.wav": [
+        2302678,
+        2314453
+      ],
+      "../enemies/basalt-beast/audio/splash-step-03.wav": [
+        2314453,
+        2325216
+      ],
+      "../enemies/basalt-beast/audio/impact-enemy.wav": [
+        2325216,
+        2333766
+      ],
+      "../enemies/basalt-beast/audio/impact-metal-01.wav": [
+        2333766,
+        2344164
+      ],
+      "../enemies/basalt-beast/audio/impact-metal-02.wav": [
+        2344164,
+        2354585
+      ],
+      "../enemies/basalt-beast/audio/impact-armor-break.wav": [
+        2354585,
+        2376593
+      ],
+      "../enemies/basalt-beast/audio/impact-precision.wav": [
+        2376593,
+        2383229
+      ],
+      "../enemies/rift-guard/audio/guard-charge.wav": [
+        2383229,
+        2395179
+      ],
+      "../enemies/rift-guard/audio/guard-bolt.wav": [
+        2395179,
+        2410948
+      ],
+      "../enemies/rift-guard/audio/guard-growl-01.wav": [
+        2410948,
+        2445968
+      ],
+      "../enemies/rift-guard/audio/guard-growl-02.wav": [
+        2445968,
+        2490896
+      ],
+      "../enemies/rift-guard/audio/guard-growl-03.wav": [
+        2490896,
+        2541327
+      ],
+      "../enemies/rift-guard/audio/enemy-fall.wav": [
+        2541327,
+        2571460
+      ],
+      "../enemies/rift-guard/audio/step-concrete.wav": [
+        2571460,
+        2580609
+      ],
+      "../enemies/rift-guard/audio/step-concrete-02.wav": [
+        2580609,
+        2589780
+      ],
+      "../enemies/rift-guard/audio/step-concrete-03.wav": [
+        2589780,
+        2598918
+      ],
+      "../enemies/rift-guard/audio/step-concrete-04.wav": [
+        2598918,
+        2608317
+      ],
+      "../enemies/rift-guard/audio/step-steel.wav": [
+        2608317,
+        2617289
+      ],
+      "../enemies/rift-guard/audio/step-steel-02.wav": [
+        2617289,
+        2627834
+      ],
+      "../enemies/rift-guard/audio/step-steel-03.wav": [
+        2627834,
+        2636714
+      ],
+      "../enemies/rift-guard/audio/step-steel-04.wav": [
+        2636714,
+        2646476
+      ],
+      "../enemies/rift-guard/audio/splash-step-01.wav": [
+        2646476,
+        2657912
+      ],
+      "../enemies/rift-guard/audio/splash-step-02.wav": [
+        2657912,
+        2669254
+      ],
+      "../enemies/rift-guard/audio/splash-step-03.wav": [
+        2669254,
+        2679560
+      ],
+      "../enemies/rift-guard/audio/impact-enemy.wav": [
+        2679560,
+        2689681
+      ],
+      "../enemies/rift-guard/audio/impact-metal-01.wav": [
+        2689681,
+        2699020
+      ],
+      "../enemies/rift-guard/audio/impact-metal-02.wav": [
+        2699020,
+        2708115
+      ],
+      "../enemies/rift-guard/audio/impact-wall.wav": [
+        2708115,
+        2717030
+      ],
+      "../enemies/rift-guard/audio/impact-wall-02.wav": [
+        2717030,
+        2726351
+      ],
+      "../enemies/rift-guard/audio/cell-burst.wav": [
+        2726351,
+        2751740
+      ],
+      "../enemies/rift-guard/audio/impact-armor-break.wav": [
+        2751740,
+        2780456
+      ],
+      "../weapons/sidearm/audio/report-01.wav": [
+        2780456,
+        2794112
+      ],
+      "../weapons/sidearm/audio/report-02.wav": [
+        2794112,
+        2807742
+      ],
+      "../weapons/sidearm/audio/report-03.wav": [
+        2807742,
+        2821287
+      ],
+      "../weapons/sidearm/audio/weapon-equip.wav": [
+        2821287,
+        2837101
+      ],
+      "../weapons/sidearm/audio/sidearm-empty.wav": [
+        2837101,
+        2842945
+      ],
+      "../weapons/sidearm/audio/impact-metal-02.wav": [
+        2842945,
+        2853664
+      ],
+      "../weapons/pulsePlus/audio/report-01.wav": [
+        2853664,
+        2862297
+      ],
+      "../weapons/pulsePlus/audio/report-02.wav": [
+        2862297,
+        2871007
+      ],
+      "../weapons/pulsePlus/audio/report-03.wav": [
+        2871007,
+        2879768
+      ],
+      "../weapons/pulsePlus/audio/weapon-equip.wav": [
+        2879768,
+        2895582
+      ],
+      "../weapons/pulsePlus/audio/sidearm-empty.wav": [
+        2895582,
+        2901426
+      ],
+      "../weapons/pulsePlus/audio/impact-metal-02.wav": [
+        2901426,
+        2912145
+      ],
+      "../weapons/scatter/audio/report-01.wav": [
+        2912145,
+        2939441
+      ],
+      "../weapons/scatter/audio/report-02.wav": [
+        2939441,
+        2966605
+      ],
+      "../weapons/scatter/audio/scatter-brace.wav": [
+        2966605,
+        2970150
+      ],
+      "../weapons/scatter/audio/scatter-pull.wav": [
+        2970150,
+        2977873
+      ],
+      "../weapons/scatter/audio/scatter-seat.wav": [
+        2977873,
+        2984972
+      ],
+      "../weapons/scatter/audio/weapon-equip.wav": [
+        2984972,
+        3000786
+      ],
+      "../weapons/scatter/audio/sidearm-empty.wav": [
+        3000786,
+        3006630
+      ],
+      "../weapons/scatterPlus/audio/scatter-brace.wav": [
+        3006630,
+        3010175
+      ],
+      "../weapons/scatterPlus/audio/scatter-pull.wav": [
+        3010175,
+        3017898
+      ],
+      "../weapons/scatterPlus/audio/scatter-seat.wav": [
+        3017898,
+        3024997
+      ],
+      "../weapons/scatterPlus/audio/report-01.wav": [
+        3024997,
+        3054527
+      ],
+      "../weapons/scatterPlus/audio/weapon-equip.wav": [
+        3054527,
+        3070341
+      ],
+      "../weapons/scatterPlus/audio/sidearm-empty.wav": [
+        3070341,
+        3076185
+      ],
+      "../weapons/gatling/audio/report-01.wav": [
+        3076185,
+        3082488
+      ],
+      "../weapons/gatling/audio/report-02.wav": [
+        3082488,
+        3088952
+      ],
+      "../weapons/gatling/audio/report-03.wav": [
+        3088952,
+        3095235
+      ],
+      "../weapons/gatling/audio/weapon-equip.wav": [
+        3095235,
+        3111049
+      ],
+      "../weapons/gatling/audio/sidearm-empty.wav": [
+        3111049,
+        3116893
+      ],
+      "../weapons/plasma/audio/bore-01.wav": [
+        3116893,
+        3153026
+      ],
+      "../weapons/plasma/audio/bore-02.wav": [
+        3153026,
+        3185291
+      ],
+      "../weapons/plasma/audio/plasma-windup.wav": [
+        3185291,
+        3191320
+      ],
+      "../weapons/plasma/audio/weapon-equip.wav": [
+        3191320,
+        3207134
+      ],
+      "../weapons/plasma/audio/sidearm-empty.wav": [
+        3207134,
+        3212978
+      ],
+      "../weapons/plasma/audio/shell-roll.wav": [
+        3212978,
+        3246552
+      ],
+      "../weapons/titan/audio/salvo-01.wav": [
+        3246552,
+        3287846
+      ],
+      "../weapons/titan/audio/salvo-02.wav": [
+        3287846,
+        3328661
+      ],
+      "../weapons/titan/audio/salvo-03.wav": [
+        3328661,
+        3368065
+      ],
+      "../weapons/titan/audio/weapon-equip.wav": [
+        3368065,
+        3383879
+      ],
+      "../weapons/titan/audio/sidearm-empty.wav": [
+        3383879,
+        3389723
+      ],
+      "../weapons/titan/audio/shell-roll.wav": [
+        3389723,
+        3423663
+      ],
+      "../items/supply-crate/audio/pickup-supply.wav": [
+        3423663,
+        3439121
+      ],
+      "../items/shared-case/audio/pickup-supply.wav": [
+        3439121,
+        3454579
+      ],
+      "../items/pulse-case/audio/pickup-supply.wav": [
+        3454579,
+        3470037
+      ],
+      "../items/scatter-case/audio/pickup-supply.wav": [
+        3470037,
+        3485495
+      ],
+      "../items/shell-case/audio/pickup-supply.wav": [
+        3485495,
+        3500953
+      ],
+      "../items/backpack/audio/pickup-supply.wav": [
+        3500953,
+        3516411
+      ],
+      "../items/aid-kit/audio/pickup-supply.wav": [
+        3516411,
+        3531869
+      ],
+      "../items/ammo-kit/audio/pickup-supply.wav": [
+        3531869,
+        3547327
+      ],
+      "../items/pulse-kit/audio/pickup-supply.wav": [
+        3547327,
+        3562785
+      ],
+      "../items/scatter-kit/audio/pickup-supply.wav": [
+        3562785,
+        3578243
+      ],
+      "../items/shell-kit/audio/pickup-supply.wav": [
+        3578243,
+        3593701
+      ],
+      "../items/west-core/audio/pickup-core.wav": [
+        3593701,
+        3616879
+      ],
+      "../items/south-core/audio/pickup-core.wav": [
+        3616879,
+        3640057
+      ],
+      "../items/east-core/audio/pickup-core.wav": [
+        3640057,
+        3663235
+      ],
+      "../items/factory-key/audio/pickup-core.wav": [
+        3663235,
+        3686413
+      ],
+      "../items/red-barrel/audio/cell-burst.wav": [
+        3686413,
+        3756875
+      ]
+    }
+  },
+  "models": {
+    "file": "runtime/models.bin.gz?v=cdfb22d65726",
+    "ranges": {
+      "checkpoint.glb": [
+        0,
+        19320
+      ],
+      "../enemies/ember-beast/ember-beast.glb": [
+        19320,
+        343680
+      ],
+      "../enemies/basalt-beast/basalt-beast.glb": [
+        343680,
+        681608
+      ],
+      "../enemies/rift-guard/rift-guard.glb": [
+        681608,
+        898260
+      ],
+      "../weapons/sidearm/sidearm.glb": [
+        898260,
+        924388
+      ],
+      "../weapons/pulsePlus/pulsePlus.glb": [
+        924388,
+        953484
+      ],
+      "../weapons/scatter/scatter.glb": [
+        953484,
+        997288
+      ],
+      "../weapons/scatterPlus/scatterPlus.glb": [
+        997288,
+        1037856
+      ],
+      "../weapons/gatling/gatling.glb": [
+        1037856,
+        1096568
+      ],
+      "../weapons/plasma/plasma.glb": [
+        1096568,
+        1126460
+      ],
+      "../weapons/titan/titan.glb": [
+        1126460,
+        1173516
+      ],
+      "../items/supply-crate/supply-crate.glb": [
+        1173516,
+        1203464
+      ],
+      "../items/shared-case/shared-case.glb": [
+        1203464,
+        1210280
+      ],
+      "../items/pulse-case/pulse-case.glb": [
+        1210280,
+        1217096
+      ],
+      "../items/scatter-case/scatter-case.glb": [
+        1217096,
+        1223912
+      ],
+      "../items/shell-case/shell-case.glb": [
+        1223912,
+        1230728
+      ],
+      "../items/backpack/backpack.glb": [
+        1230728,
+        1263648
+      ],
+      "../items/aid-kit/aid-kit.glb": [
+        1263648,
+        1270464
+      ],
+      "../items/ammo-kit/ammo-kit.glb": [
+        1270464,
+        1277280
+      ],
+      "../items/pulse-kit/pulse-kit.glb": [
+        1277280,
+        1284096
+      ],
+      "../items/scatter-kit/scatter-kit.glb": [
+        1284096,
+        1290912
+      ],
+      "../items/shell-kit/shell-kit.glb": [
+        1290912,
+        1297728
+      ],
+      "../items/west-core/west-core.glb": [
+        1297728,
+        1324900
+      ],
+      "../items/south-core/south-core.glb": [
+        1324900,
+        1352072
+      ],
+      "../items/east-core/east-core.glb": [
+        1352072,
+        1379244
+      ],
+      "../enemies/ember-beast/ember-beast.glb#0.0": [
+        1379244,
+        1385232
+      ],
+      "../enemies/basalt-beast/basalt-beast.glb#0.0": [
+        1385232,
+        1389768
+      ],
+      "../enemies/basalt-beast/basalt-beast.glb#0.2": [
+        1389768,
+        1393044
+      ],
+      "../enemies/rift-guard/rift-guard.glb#0.0": [
+        1393044,
+        1399380
+      ]
+    }
+  },
+  "reflectionInputs": "9a301a2c633e0cc5e664150d7ba9678930e0526420e600f8bf6ad64a31cd198c",
+  "mobileLight": {
+    "fullEdge": 711,
+    "lighting/yard-view-shadows.bin.gz": {
+      "file": "runtime/mobile-yard-view-shadows.bin.gz?v=ea6a1ded8a8a",
+      "step": 3
+    },
+    "lighting/yard-bounce.bin.gz": {
+      "file": "runtime/mobile-yard-bounce.bin.gz?v=1582f3d1928e",
+      "step": 2
+    },
+    "atlas": "runtime/mobile-yard-atlas.bin.gz?v=f1ed71807cbe"
+  },
+  "collision": "runtime/walk-index.bin.gz?v=e902b7b48165",
+  "mobileTextures": {
+    "file": "runtime/mobile-textures.bin?v=372a20c90114",
+    "ranges": {
+      "textures/architecture/galvanized-steel.jpg": [
+        0,
+        31676,
+        544,
+        544
+      ],
+      "textures/architecture/galvanized-steel-height.png": [
+        31676,
+        71614,
+        544,
+        544
+      ],
+      "textures/factory/rain-film-height.png": [
+        71614,
+        127632,
+        1254,
+        1254
+      ],
+      "textures/architecture/board-concrete.jpg": [
+        127632,
+        158980,
+        544,
+        544
+      ],
+      "textures/architecture/board-concrete-height.png": [
+        158980,
+        210014,
+        544,
+        544
+      ],
+      "textures/yard/factory-windows.webp": [
+        210014,
+        232042,
+        1536,
+        1024
+      ],
+      "textures/yard/service-panels.webp": [
+        232042,
+        266266,
+        1254,
+        1254
+      ],
+      "textures/yard/service-panels-height.webp": [
+        266266,
+        310588,
+        1024,
+        1024
+      ],
+      "textures/yard/switchgear.webp": [
+        310588,
+        323482,
+        768,
+        384
+      ],
+      "textures/yard/switchgear-height.webp": [
+        323482,
+        337054,
+        768,
+        384
+      ],
+      "textures/yard/industrial-horizon.webp": [
+        337054,
+        387812,
+        1774,
+        887
+      ],
+      "textures/yard/lightning-left.png": [
+        387812,
+        409876,
+        256,
+        512
+      ],
+      "textures/yard/lightning-right.png": [
+        409876,
+        429922,
+        256,
+        512
+      ],
+      "textures/yard/ash-smoke.png": [
+        429922,
+        487764,
+        480,
+        220
+      ],
+      "textures/factory/concrete.jpg": [
+        487764,
+        510816,
+        512,
+        512
+      ],
+      "textures/yard/fence.png": [
+        510816,
+        538288,
+        512,
+        512
+      ],
+      "textures/factory/concrete_floor_worn_02_diff_1k.jpg": [
+        538288,
+        556362,
+        1024,
+        1024
+      ],
+      "textures/factory/concrete_floor_worn_02_rough_1k.jpg": [
+        556362,
+        586252,
+        1024,
+        1024
+      ],
+      "textures/factory/concrete_floor_worn_02_disp_1k.jpg": [
+        586252,
+        625842,
+        1024,
+        1024
+      ],
+      "textures/factory/stair-steel-worn.webp": [
+        625842,
+        634166,
+        512,
+        1024
+      ],
+      "textures/factory/stair-steel-surface.webp": [
+        634166,
+        671254,
+        512,
+        1024
+      ],
+      "textures/floor/steel-tread.jpg": [
+        671254,
+        706996,
+        512,
+        512
+      ],
+      "textures/factory/tread-height.png": [
+        706996,
+        789526,
+        512,
+        512
+      ],
+      "textures/architecture/aggregate.webp": [
+        789526,
+        836606,
+        512,
+        512
+      ],
+      "textures/architecture/aggregate-height.webp": [
+        836606,
+        919492,
+        512,
+        512
+      ],
+      "textures/architecture/basalt-masonry.jpg": [
+        919492,
+        958596,
+        544,
+        544
+      ],
+      "textures/architecture/basalt-masonry-height.png": [
+        958596,
+        1022092,
+        544,
+        544
+      ],
+      "textures/architecture/freight-atlas.webp": [
+        1022092,
+        1038942,
+        1152,
+        768
+      ],
+      "textures/architecture/freight-surface.png": [
+        1038942,
+        1121616,
+        768,
+        512
+      ],
+      "textures/factory/vessel-aged-surface.png": [
+        1121616,
+        1169302,
+        1024,
+        640
+      ],
+      "textures/architecture/furnace-skin.webp": [
+        1169302,
+        1206880,
+        1254,
+        1254
+      ],
+      "textures/architecture/furnace-skin-height.webp": [
+        1206880,
+        1267760,
+        1254,
+        1254
+      ],
+      "textures/architecture/hoist-house.webp": [
+        1267760,
+        1289466,
+        1024,
+        1536
+      ],
+      "textures/architecture/hoist-house-height.webp": [
+        1289466,
+        1320402,
+        1024,
+        1536
+      ],
+      "textures/architecture/roller-shutter.webp": [
+        1320402,
+        1354636,
+        896,
+        896
+      ],
+      "textures/architecture/roller-shutter-height.webp": [
+        1354636,
+        1410120,
+        896,
+        896
+      ],
+      "textures/architecture/bay-05.webp": [
+        1410120,
+        1437792,
+        1518,
+        1036
+      ],
+      "textures/architecture/bay-05-height.webp": [
+        1437792,
+        1486260,
+        1518,
+        1036
+      ],
+      "textures/architecture/intake-louvers.jpg": [
+        1486260,
+        1511312,
+        544,
+        544
+      ],
+      "textures/architecture/intake-louvers-height.png": [
+        1511312,
+        1558898,
+        544,
+        544
+      ],
+      "textures/factory/rolled-steel.webp": [
+        1558898,
+        1564070,
+        1152,
+        384
+      ],
+      "textures/factory/rolled-steel-surface.webp": [
+        1564070,
+        1603196,
+        768,
+        256
+      ],
+      "textures/factory/rolled-steel-height.webp": [
+        1603196,
+        1617412,
+        1152,
+        384
+      ],
+      "textures/factory/iron.jpg": [
+        1617412,
+        1645342,
+        512,
+        512
+      ],
+      "textures/factory/iron-height.png": [
+        1645342,
+        1723596,
+        512,
+        512
+      ],
+      "textures/factory/vessel-aged.jpg": [
+        1723596,
+        1750988,
+        1024,
+        640
+      ],
+      "textures/factory/vessel-aged-height.png": [
+        1750988,
+        1785264,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast.jpg": [
+        1785264,
+        1803814,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast-surface.png": [
+        1803814,
+        1851452,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast-height.png": [
+        1851452,
+        1879546,
+        1024,
+        640
+      ],
+      "textures/factory/rail-enamel-worn.webp": [
+        1879546,
+        1889792,
+        1152,
+        384
+      ],
+      "textures/factory/rail-enamel-surface.webp": [
+        1889792,
+        1933928,
+        768,
+        256
+      ],
+      "textures/factory/rail-enamel-height.webp": [
+        1933928,
+        1955234,
+        1152,
+        384
+      ],
+      "textures/factory/yellow.jpg": [
+        1955234,
+        1993300,
+        512,
+        512
+      ],
+      "textures/factory/paint-height.png": [
+        1993300,
+        2055180,
+        512,
+        512
+      ],
+      "textures/factory/compressor-cage.png": [
+        2055180,
+        2223980,
+        512,
+        512
+      ],
+      "textures/factory/compressor-cage-height.png": [
+        2223980,
+        2283848,
+        512,
+        512
+      ],
+      "textures/factory/compressor-fan.jpg": [
+        2283848,
+        2305776,
+        512,
+        512
+      ],
+      "textures/yard/tire-tracks.png": [
+        2305776,
+        2360958,
+        224,
+        480
+      ],
+      "textures/yard/rain-runoff.png": [
+        2360958,
+        2414668,
+        180,
+        360
+      ],
+      "textures/factory/floor-stain.png": [
+        2414668,
+        2497588,
+        384,
+        384
+      ],
+      "textures/yard/puddle-mask.webp": [
+        2497588,
+        2518260,
+        640,
+        331
+      ],
+      "textures/pulse/charge-dock.jpg": [
+        2518260,
+        2532690,
+        512,
+        512
+      ],
+      "textures/pulse/charge-dock-height.png": [
+        2532690,
+        2558362,
+        512,
+        512
+      ],
+      "textures/pulse/charge-dock-glow.png": [
+        2558362,
+        2560576,
+        512,
+        512
+      ],
+      "textures/signs/filters.png": [
+        2560576,
+        2563874,
+        512,
+        192
+      ],
+      "textures/signs/cooling.png": [
+        2563874,
+        2567486,
+        512,
+        192
+      ],
+      "textures/signs/egress.png": [
+        2567486,
+        2570430,
+        512,
+        192
+      ],
+      "textures/factory/cement-grain-height.png": [
+        2570430,
+        2659476,
+        1254,
+        1254
+      ],
+      "textures/factory/steel-wear-height.png": [
+        2659476,
+        2730060,
+        1254,
+        1254
+      ],
+      "textures/yard/ash-cloud-density.png": [
+        2730060,
+        2823522,
+        1254,
+        1254
+      ],
+      "textures/yard/basalt-height.png": [
+        2823522,
+        2943216,
+        1254,
+        1254
+      ],
+      "textures/checkpoint/portal-face.jpg": [
+        2943216,
+        2952910,
+        960,
+        960
+      ],
+      "textures/checkpoint/portal-face-height.png": [
+        2952910,
+        2974082,
+        960,
+        960
+      ],
+      "textures/checkpoint/portal-base.jpg": [
+        2974082,
+        2986016,
+        384,
+        384
+      ],
+      "textures/checkpoint/portal-base-height.png": [
+        2986016,
+        3016410,
+        384,
+        384
+      ],
+      "textures/checkpoint/portal-header.jpg": [
+        3016410,
+        3024796,
+        512,
+        512
+      ],
+      "textures/checkpoint/portal-header-height.png": [
+        3024796,
+        3042080,
+        512,
+        512
+      ],
+      "../enemies/ember-beast/albedo.png": [
+        3042080,
+        3137190,
+        1254,
+        1254
+      ],
+      "../enemies/basalt-beast/albedo.png": [
+        3137190,
+        3232088,
+        1254,
+        1254
+      ],
+      "../enemies/rift-guard/albedo.png?v=oxide4": [
+        3232088,
+        3300332,
+        1254,
+        1254
+      ],
+      "../weapons/sidearm/textures/slide-machined.jpg": [
+        3300332,
+        3327738,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/slide-height.png": [
+        3327738,
+        3449308,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/tempered-color.webp": [
+        3449308,
+        3488032,
+        1024,
+        1024
+      ],
+      "../weapons/pulsePlus/textures/casing.png": [
+        3488032,
+        3546200,
+        1254,
+        1254
+      ],
+      "../weapons/pulsePlus/textures/grip.jpg": [
+        3546200,
+        3617056,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/grip-height.png": [
+        3617056,
+        3784386,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell.jpg": [
+        3784386,
+        3798868,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell-height.png": [
+        3798868,
+        3847150,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell-glow.png": [
+        3847150,
+        3848414,
+        512,
+        512
+      ],
+      "../weapons/scatter/textures/casing.png": [
+        3848414,
+        3929250,
+        1254,
+        1254
+      ],
+      "../weapons/scatter/textures/grip.jpg": [
+        3929250,
+        4000106,
+        512,
+        512
+      ],
+      "../weapons/scatter/textures/grip-height.png": [
+        4000106,
+        4167436,
+        512,
+        512
+      ],
+      "../weapons/scatterPlus/textures/casing.png": [
+        4167436,
+        4248272,
+        1254,
+        1254
+      ],
+      "../weapons/scatterPlus/textures/grip.jpg": [
+        4248272,
+        4319128,
+        512,
+        512
+      ],
+      "../weapons/scatterPlus/textures/grip-height.png": [
+        4319128,
+        4486458,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/equipment.webp": [
+        4486458,
+        4579668,
+        1254,
+        1254
+      ],
+      "../weapons/gatling/textures/power-cell.jpg": [
+        4579668,
+        4594150,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/power-cell-height.png": [
+        4594150,
+        4642432,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/power-cell-glow.png": [
+        4642432,
+        4643696,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/tempered-color.webp": [
+        4643696,
+        4682420,
+        1024,
+        1024
+      ],
+      "../weapons/gatling/textures/grip.jpg": [
+        4682420,
+        4753276,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/grip-height.png": [
+        4753276,
+        4920606,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/equipment.webp": [
+        4920606,
+        5013816,
+        1254,
+        1254
+      ],
+      "../weapons/plasma/textures/emitter-housing.jpg": [
+        5013816,
+        5028990,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/emitter-housing-height.png": [
+        5028990,
+        5079356,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/grip.jpg": [
+        5079356,
+        5150212,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/grip-height.png": [
+        5150212,
+        5317542,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/plate.webp": [
+        5317542,
+        5392976,
+        1536,
+        1536
+      ],
+      "../weapons/titan/textures/lumen.webp": [
+        5392976,
+        5407300,
+        768,
+        768
+      ],
+      "../weapons/titan/textures/emitter-housing.jpg": [
+        5407300,
+        5422474,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/emitter-housing-height.png": [
+        5422474,
+        5472840,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/grip.jpg": [
+        5472840,
+        5543696,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/grip-height.png": [
+        5543696,
+        5711026,
+        512,
+        512
+      ],
+      "../items/supply-crate/textures/iron.jpg": [
+        5711026,
+        5730554,
+        512,
+        512
+      ],
+      "../items/west-core/textures/machined-cradle.jpg": [
+        5730554,
+        5744808,
+        672,
+        672
+      ],
+      "../items/west-core/textures/machined-cradle-glow.png": [
+        5744808,
+        5745392,
+        672,
+        672
+      ],
+      "../items/west-core/textures/core-mineral.jpg?v=polished2": [
+        5745392,
+        5748028,
+        640,
+        640
+      ],
+      "../items/west-core/textures/core-mineral-height.png": [
+        5748028,
+        5794890,
+        640,
+        640
+      ],
+      "../items/south-core/textures/machined-cradle.jpg": [
+        5794890,
+        5809144,
+        672,
+        672
+      ],
+      "../items/south-core/textures/machined-cradle-glow.png": [
+        5809144,
+        5809728,
+        672,
+        672
+      ],
+      "../items/south-core/textures/core-mineral.jpg?v=polished2": [
+        5809728,
+        5812364,
+        640,
+        640
+      ],
+      "../items/south-core/textures/core-mineral-height.png": [
+        5812364,
+        5859226,
+        640,
+        640
+      ],
+      "../items/east-core/textures/machined-cradle.jpg": [
+        5859226,
+        5873480,
+        672,
+        672
+      ],
+      "../items/east-core/textures/machined-cradle-glow.png": [
+        5873480,
+        5874064,
+        672,
+        672
+      ],
+      "../items/east-core/textures/core-mineral.jpg?v=polished2": [
+        5874064,
+        5876700,
+        640,
+        640
+      ],
+      "../items/east-core/textures/core-mineral-height.png": [
+        5876700,
+        5923562,
+        640,
+        640
+      ],
+      "../items/red-barrel/textures/energy-cell.webp": [
+        5923562,
+        5951790,
+        1254,
+        1254
+      ],
+      "../enemies/ember-beast/burst.webp": [
+        5951790,
+        6301594,
+        1254,
+        1254
+      ],
+      "../enemies/ember-beast/residue.webp": [
+        6301594,
+        6447264,
+        768,
+        512
+      ],
+      "../enemies/ember-beast/decay.webp": [
+        6447264,
+        6626574,
+        512,
+        512
+      ],
+      "../enemies/basalt-beast/residue.webp": [
+        6626574,
+        6772244,
+        768,
+        512
+      ],
+      "../enemies/basalt-beast/decay.webp": [
+        6772244,
+        6951554,
+        512,
+        512
+      ],
+      "../enemies/rift-guard/burst.webp": [
+        6951554,
+        7301358,
+        1254,
+        1254
+      ],
+      "../enemies/rift-guard/residue.webp": [
+        7301358,
+        7447028,
+        768,
+        512
+      ],
+      "../enemies/rift-guard/decay.webp": [
+        7447028,
+        7626338,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/muzzle.webp": [
+        7626338,
+        7741588,
+        1254,
+        314
+      ],
+      "../weapons/pulsePlus/textures/muzzle.webp": [
+        7741588,
+        7856838,
+        1254,
+        314
+      ],
+      "../weapons/scatter/textures/muzzle.webp": [
+        7856838,
+        7972088,
+        1254,
+        314
+      ],
+      "../weapons/scatterPlus/textures/muzzle.webp": [
+        7972088,
+        8087338,
+        1254,
+        314
+      ],
+      "../weapons/gatling/textures/muzzle.webp": [
+        8087338,
+        8202588,
+        1254,
+        314
+      ],
+      "../weapons/plasma/textures/muzzle.webp": [
+        8202588,
+        8317838,
+        1254,
+        314
+      ],
+      "../weapons/plasma/textures/burst.webp": [
+        8317838,
+        8667642,
+        1254,
+        1254
+      ],
+      "../weapons/titan/textures/muzzle.webp": [
+        8667642,
+        8782892,
+        1254,
+        314
+      ],
+      "../weapons/titan/textures/burst.webp": [
+        8782892,
+        9132696,
+        1254,
+        1254
+      ],
+      "../items/red-barrel/textures/detonation.webp": [
+        9132696,
+        9248290,
+        1254,
+        1254
+      ],
+      "../items/red-barrel/textures/soot.webp": [
+        9248290,
+        9309034,
+        512,
+        512
+      ],
+      "../items/red-barrel/textures/smoke.png": [
+        9309034,
+        9348072,
+        480,
+        220
+      ],
+      "textures/factory/dirty_concrete_disp_1k.jpg": [
+        9348072,
+        9399128,
+        1024,
+        1024
+      ],
+      "textures/yard/caldera.webp": [
+        9399128,
+        9658212,
+        1774,
+        887
+      ],
+      "textures/effects/detonation.webp": [
+        9658212,
+        10049182,
+        1254,
+        1254
+      ],
+      "textures/effects/yard-fire.webp": [
+        10049182,
+        10164108,
+        1152,
+        1152
+      ],
+      "runtime/ember-beast.finish.webp?v=3d338576fc24": [
+        10164108,
+        10339644,
+        552,
+        552
+      ],
+      "runtime/ember-beast.normal.webp?v=3f832ca470e5": [
+        10339644,
+        10528396,
+        1104,
+        1104
+      ],
+      "runtime/basalt-beast.finish.webp?v=d0e652f4fb82": [
+        10528396,
+        10721786,
+        552,
+        552
+      ],
+      "runtime/basalt-beast.normal.webp?v=476c741d0b95": [
+        10721786,
+        10898166,
+        1104,
+        1104
+      ],
+      "runtime/rift-guard.finish.webp?v=9a5f0206701a": [
+        10898166,
+        11104432,
+        552,
+        552
+      ],
+      "runtime/rift-guard.normal.webp?v=6a151d3c1659": [
+        11104432,
+        11242636,
+        1104,
+        1104
+      ],
+      "runtime/inductionPlate.finish.webp?v=8012ea54adc1": [
+        11242636,
+        11255310,
+        512,
+        512
+      ],
+      "runtime/inductionPlate.normal.webp?v=c6fac837abd3": [
+        11255310,
+        11270100,
+        1024,
+        1024
+      ],
+      "runtime/sidearm.shell.finish.webp?v=db5751aae0e4": [
+        11270100,
+        11333110,
+        512,
+        512
+      ],
+      "runtime/sidearm.shell.normal.webp?v=38973fcc2753": [
+        11333110,
+        11387486,
+        1024,
+        1024
+      ],
+      "runtime/pulsePlus.chrome.finish.webp?v=0d6208e211f7": [
+        11387486,
+        11580600,
+        512,
+        512
+      ],
+      "runtime/pulsePlus.chrome.normal.webp?v=6035b0039943": [
+        11580600,
+        11677716,
+        1024,
+        1024
+      ],
+      "runtime/scatter.shell.finish.webp?v=d4f14fb14c81": [
+        11677716,
+        11899784,
+        512,
+        512
+      ],
+      "runtime/scatter.shell.normal.webp?v=62070d83539f": [
+        11899784,
+        12029670,
+        1024,
+        1024
+      ],
+      "runtime/scatterPlus.steel.finish.webp?v=d4f14fb14c81": [
+        12029670,
+        12251738,
+        512,
+        512
+      ],
+      "runtime/scatterPlus.steel.normal.webp?v=62070d83539f": [
+        12251738,
+        12381624,
+        1024,
+        1024
+      ],
+      "runtime/gatling.housing.finish.webp?v=a860a781df28": [
+        12381624,
+        12628838,
+        512,
+        512
+      ],
+      "runtime/gatling.housing.normal.webp?v=e0c1a4554713": [
+        12628838,
+        12763126,
+        1024,
+        1024
+      ],
+      "runtime/gatling.shell.finish.webp?v=db5751aae0e4": [
+        12763126,
+        12826136,
+        512,
+        512
+      ],
+      "runtime/gatling.shell.normal.webp?v=38973fcc2753": [
+        12826136,
+        12880512,
+        1024,
+        1024
+      ],
+      "runtime/plasma.receiver.finish.webp?v=a860a781df28": [
+        12880512,
+        13127726,
+        512,
+        512
+      ],
+      "runtime/plasma.receiver.normal.webp?v=e0c1a4554713": [
+        13127726,
+        13262014,
+        1024,
+        1024
+      ],
+      "runtime/titan.armor.finish.webp?v=115bb435080d": [
+        13262014,
+        13469378,
+        512,
+        512
+      ],
+      "runtime/titan.armor.normal.webp?v=a3f52c45d01f": [
+        13469378,
+        13578890,
+        1024,
+        1024
+      ],
+      "runtime/supply-crate.crateShell.normal.webp?v=0d3541f24cb7": [
+        13578890,
+        13582706,
+        512,
+        512
+      ],
+      "runtime/supply-crate.crateHardware.normal.webp?v=1f5f534c825f": [
+        13582706,
+        13800812,
+        512,
+        512
+      ],
+      "runtime/shared-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        13800812,
+        13806868,
+        512,
+        512
+      ],
+      "runtime/pulse-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        13806868,
+        13812924,
+        512,
+        512
+      ],
+      "runtime/scatter-case.scatterCase.normal.webp?v=61916e7b43f9": [
+        13812924,
+        13818980,
+        512,
+        512
+      ],
+      "runtime/shell-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        13818980,
+        13825036,
+        512,
+        512
+      ],
+      "runtime/backpack.backpack.normal.webp?v=53066b411b16": [
+        13825036,
+        13864678,
+        512,
+        512
+      ],
+      "runtime/aid-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        13864678,
+        13905050,
+        512,
+        512
+      ],
+      "runtime/ammo-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        13905050,
+        13945422,
+        512,
+        512
+      ],
+      "runtime/pulse-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        13945422,
+        13985794,
+        512,
+        512
+      ],
+      "runtime/scatter-kit.scatterPack.normal.webp?v=eeba7761983b": [
+        13985794,
+        14026166,
+        512,
+        512
+      ],
+      "runtime/shell-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        14026166,
+        14066538,
+        512,
+        512
+      ],
+      "runtime/west-core.coreCradle.rg.webp?v=30e797d61736": [
+        14066538,
+        14129264,
+        672,
+        672
+      ],
+      "runtime/south-core.coreCradle.rg.webp?v=30e797d61736": [
+        14129264,
+        14191990,
+        672,
+        672
+      ],
+      "runtime/east-core.coreCradle.rg.webp?v=30e797d61736": [
+        14191990,
+        14254716,
+        672,
+        672
+      ],
+      "runtime/energyCell.normal.webp?v=a7ab06d7a982": [
+        14254716,
+        14438930,
+        512,
+        512
+      ]
+    }
+  },
+  "liteTextures": {
+    "file": "runtime/lite-textures.bin.gz?v=b9224575ec14",
+    "ranges": {
+      "textures/architecture/galvanized-steel.jpg": [
+        0,
+        11058,
+        544,
+        544
+      ],
+      "textures/architecture/galvanized-steel-height.png": [
+        11058,
+        25952,
+        544,
+        544
+      ],
+      "textures/factory/rain-film-height.png": [
+        25952,
+        47506,
+        1254,
+        1254
+      ],
+      "textures/architecture/board-concrete.jpg": [
+        47506,
+        57706,
+        544,
+        544
+      ],
+      "textures/architecture/board-concrete-height.png": [
+        57706,
+        76480,
+        544,
+        544
+      ],
+      "textures/yard/factory-windows.webp": [
+        76480,
+        84956,
+        1536,
+        1024
+      ],
+      "textures/yard/service-panels.webp": [
+        84956,
+        98642,
+        1254,
+        1254
+      ],
+      "textures/yard/service-panels-height.webp": [
+        98642,
+        117872,
+        1024,
+        1024
+      ],
+      "textures/yard/switchgear.webp": [
+        117872,
+        122950,
+        768,
+        384
+      ],
+      "textures/yard/switchgear-height.webp": [
+        122950,
+        129404,
+        768,
+        384
+      ],
+      "textures/yard/industrial-horizon.webp": [
+        129404,
+        149484,
+        1774,
+        887
+      ],
+      "textures/yard/lightning-left.png": [
+        149484,
+        158704,
+        256,
+        512
+      ],
+      "textures/yard/lightning-right.png": [
+        158704,
+        167290,
+        256,
+        512
+      ],
+      "textures/yard/ash-smoke.png": [
+        167290,
+        189986,
+        480,
+        220
+      ],
+      "textures/factory/concrete.jpg": [
+        189986,
+        197512,
+        512,
+        512
+      ],
+      "textures/yard/fence.png": [
+        197512,
+        209434,
+        512,
+        512
+      ],
+      "textures/factory/concrete_floor_worn_02_diff_1k.jpg": [
+        209434,
+        215690,
+        1024,
+        1024
+      ],
+      "textures/factory/concrete_floor_worn_02_rough_1k.jpg": [
+        215690,
+        227894,
+        1024,
+        1024
+      ],
+      "textures/factory/concrete_floor_worn_02_disp_1k.jpg": [
+        227894,
+        244028,
+        1024,
+        1024
+      ],
+      "textures/factory/stair-steel-worn.webp": [
+        244028,
+        246130,
+        512,
+        1024
+      ],
+      "textures/factory/stair-steel-surface.webp": [
+        246130,
+        262560,
+        512,
+        1024
+      ],
+      "textures/floor/steel-tread.jpg": [
+        262560,
+        275970,
+        512,
+        512
+      ],
+      "textures/factory/tread-surface-worn.webp": [
+        275970,
+        340716,
+        320,
+        320
+      ],
+      "textures/factory/tread-height.png": [
+        340716,
+        373944,
+        512,
+        512
+      ],
+      "textures/architecture/aggregate.webp": [
+        373944,
+        391234,
+        512,
+        512
+      ],
+      "textures/architecture/aggregate-height.webp": [
+        391234,
+        421418,
+        512,
+        512
+      ],
+      "textures/architecture/basalt-masonry.jpg": [
+        421418,
+        435098,
+        544,
+        544
+      ],
+      "textures/architecture/basalt-masonry-height.png": [
+        435098,
+        458792,
+        544,
+        544
+      ],
+      "textures/architecture/freight-atlas.webp": [
+        458792,
+        465730,
+        1152,
+        768
+      ],
+      "textures/architecture/freight-surface.png": [
+        465730,
+        502054,
+        768,
+        512
+      ],
+      "textures/factory/vessel-aged-surface.png": [
+        502054,
+        517634,
+        1024,
+        640
+      ],
+      "textures/architecture/furnace-skin.webp": [
+        517634,
+        530632,
+        1254,
+        1254
+      ],
+      "textures/architecture/furnace-skin-height.webp": [
+        530632,
+        554552,
+        1254,
+        1254
+      ],
+      "textures/architecture/hoist-house.webp": [
+        554552,
+        562508,
+        1024,
+        1536
+      ],
+      "textures/architecture/hoist-house-height.webp": [
+        562508,
+        575796,
+        1024,
+        1536
+      ],
+      "textures/architecture/roller-shutter.webp": [
+        575796,
+        588660,
+        896,
+        896
+      ],
+      "textures/architecture/roller-shutter-height.webp": [
+        588660,
+        609076,
+        896,
+        896
+      ],
+      "textures/architecture/bay-05.webp": [
+        609076,
+        619526,
+        1518,
+        1036
+      ],
+      "textures/architecture/bay-05-height.webp": [
+        619526,
+        637750,
+        1518,
+        1036
+      ],
+      "textures/architecture/intake-louvers.jpg": [
+        637750,
+        647754,
+        544,
+        544
+      ],
+      "textures/architecture/intake-louvers-height.png": [
+        647754,
+        665768,
+        544,
+        544
+      ],
+      "textures/factory/rolled-steel.webp": [
+        665768,
+        667754,
+        1152,
+        384
+      ],
+      "textures/factory/rolled-steel-surface.webp": [
+        667754,
+        682704,
+        768,
+        256
+      ],
+      "textures/factory/rolled-steel-height.webp": [
+        682704,
+        688352,
+        1152,
+        384
+      ],
+      "textures/factory/iron.jpg": [
+        688352,
+        696714,
+        512,
+        512
+      ],
+      "textures/factory/iron-surface.png": [
+        696714,
+        723600,
+        320,
+        320
+      ],
+      "textures/factory/iron-height.png": [
+        723600,
+        753512,
+        512,
+        512
+      ],
+      "textures/factory/vessel-aged.jpg": [
+        753512,
+        762356,
+        1024,
+        640
+      ],
+      "textures/factory/vessel-aged-height.png": [
+        762356,
+        773580,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast.jpg": [
+        773580,
+        778862,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast-surface.png": [
+        778862,
+        793344,
+        1024,
+        640
+      ],
+      "textures/factory/compressor-cast-height.png": [
+        793344,
+        802246,
+        1024,
+        640
+      ],
+      "textures/factory/rail-enamel-worn.webp": [
+        802246,
+        806024,
+        1152,
+        384
+      ],
+      "textures/factory/rail-enamel-surface.webp": [
+        806024,
+        822924,
+        768,
+        256
+      ],
+      "textures/factory/rail-enamel-height.webp": [
+        822924,
+        830720,
+        1152,
+        384
+      ],
+      "textures/factory/yellow.jpg": [
+        830720,
+        843304,
+        512,
+        512
+      ],
+      "textures/factory/paint-height.png": [
+        843304,
+        867622,
+        512,
+        512
+      ],
+      "textures/factory/compressor-cage.png": [
+        867622,
+        926858,
+        512,
+        512
+      ],
+      "textures/factory/compressor-cage-height.png": [
+        926858,
+        948972,
+        512,
+        512
+      ],
+      "textures/factory/compressor-fan.jpg": [
+        948972,
+        954972,
+        512,
+        512
+      ],
+      "textures/effects/soot.webp": [
+        954972,
+        990782,
+        512,
+        512
+      ],
+      "textures/yard/tire-tracks.png": [
+        990782,
+        1011944,
+        224,
+        480
+      ],
+      "textures/yard/rain-runoff.png": [
+        1011944,
+        1032860,
+        180,
+        360
+      ],
+      "textures/factory/floor-stain.png": [
+        1032860,
+        1066064,
+        384,
+        384
+      ],
+      "textures/yard/puddle-mask.webp": [
+        1066064,
+        1076036,
+        640,
+        331
+      ],
+      "textures/pulse/charge-dock.jpg": [
+        1076036,
+        1081402,
+        512,
+        512
+      ],
+      "textures/pulse/charge-dock-height.png": [
+        1081402,
+        1092184,
+        512,
+        512
+      ],
+      "textures/pulse/charge-dock-glow.png": [
+        1092184,
+        1093576,
+        512,
+        512
+      ],
+      "textures/signs/filters.png": [
+        1093576,
+        1095492,
+        512,
+        192
+      ],
+      "textures/signs/cooling.png": [
+        1095492,
+        1097512,
+        512,
+        192
+      ],
+      "textures/signs/egress.png": [
+        1097512,
+        1099118,
+        512,
+        192
+      ],
+      "textures/factory/cement-grain-height.png": [
+        1099118,
+        1127528,
+        1254,
+        1254
+      ],
+      "textures/factory/steel-wear-height.png": [
+        1127528,
+        1149532,
+        1254,
+        1254
+      ],
+      "textures/yard/ash-cloud-density.png": [
+        1149532,
+        1185310,
+        1254,
+        1254
+      ],
+      "textures/yard/basalt-height.png": [
+        1185310,
+        1225474,
+        1254,
+        1254
+      ],
+      "textures/checkpoint/portal-face.jpg": [
+        1225474,
+        1230022,
+        960,
+        960
+      ],
+      "textures/checkpoint/portal-face-height.png": [
+        1230022,
+        1238218,
+        960,
+        960
+      ],
+      "textures/checkpoint/portal-base.jpg": [
+        1238218,
+        1243344,
+        384,
+        384
+      ],
+      "textures/checkpoint/portal-base-height.png": [
+        1243344,
+        1257086,
+        384,
+        384
+      ],
+      "textures/checkpoint/portal-header.jpg": [
+        1257086,
+        1260642,
+        512,
+        512
+      ],
+      "textures/checkpoint/portal-header-height.png": [
+        1260642,
+        1267802,
+        512,
+        512
+      ],
+      "../enemies/ember-beast/albedo.png": [
+        1267802,
+        1282904,
+        1254,
+        1254
+      ],
+      "../enemies/basalt-beast/albedo.png": [
+        1282904,
+        1298846,
+        1254,
+        1254
+      ],
+      "../enemies/rift-guard/albedo.png?v=oxide4": [
+        1298846,
+        1310220,
+        1254,
+        1254
+      ],
+      "../enemies/rift-guard/optics.webp": [
+        1310220,
+        1319256,
+        288,
+        96
+      ],
+      "../weapons/sidearm/textures/slide-machined.jpg": [
+        1319256,
+        1323522,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/slide-height.png": [
+        1323522,
+        1347810,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/tempered-color.webp": [
+        1347810,
+        1353634,
+        1024,
+        1024
+      ],
+      "../weapons/pulsePlus/textures/casing.png": [
+        1353634,
+        1363948,
+        1254,
+        1254
+      ],
+      "../weapons/pulsePlus/textures/grip.jpg": [
+        1363948,
+        1376370,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/grip-height.png": [
+        1376370,
+        1408158,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell.jpg": [
+        1408158,
+        1411150,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell-height.png": [
+        1411150,
+        1421074,
+        512,
+        512
+      ],
+      "../weapons/pulsePlus/textures/power-cell-glow.png": [
+        1421074,
+        1421542,
+        512,
+        512
+      ],
+      "../weapons/scatter/textures/casing.png": [
+        1421542,
+        1434860,
+        1254,
+        1254
+      ],
+      "../weapons/scatter/textures/grip.jpg": [
+        1434860,
+        1447282,
+        512,
+        512
+      ],
+      "../weapons/scatter/textures/grip-height.png": [
+        1447282,
+        1479070,
+        512,
+        512
+      ],
+      "../weapons/scatterPlus/textures/casing.png": [
+        1479070,
+        1492388,
+        1254,
+        1254
+      ],
+      "../weapons/scatterPlus/textures/grip.jpg": [
+        1492388,
+        1504810,
+        512,
+        512
+      ],
+      "../weapons/scatterPlus/textures/grip-height.png": [
+        1504810,
+        1536598,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/equipment.webp": [
+        1536598,
+        1551996,
+        1254,
+        1254
+      ],
+      "../weapons/gatling/textures/power-cell.jpg": [
+        1551996,
+        1554988,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/power-cell-height.png": [
+        1554988,
+        1564912,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/power-cell-glow.png": [
+        1564912,
+        1565380,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/tempered-color.webp": [
+        1565380,
+        1571204,
+        1024,
+        1024
+      ],
+      "../weapons/gatling/textures/grip.jpg": [
+        1571204,
+        1583626,
+        512,
+        512
+      ],
+      "../weapons/gatling/textures/grip-height.png": [
+        1583626,
+        1615414,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/equipment.webp": [
+        1615414,
+        1630812,
+        1254,
+        1254
+      ],
+      "../weapons/plasma/textures/emitter-housing.jpg": [
+        1630812,
+        1633764,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/emitter-housing-height.png": [
+        1633764,
+        1643952,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/grip.jpg": [
+        1643952,
+        1656374,
+        512,
+        512
+      ],
+      "../weapons/plasma/textures/grip-height.png": [
+        1656374,
+        1688162,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/plate.webp": [
+        1688162,
+        1704890,
+        1536,
+        1536
+      ],
+      "../weapons/titan/textures/lumen.webp": [
+        1704890,
+        1708660,
+        768,
+        768
+      ],
+      "../weapons/titan/textures/emitter-housing.jpg": [
+        1708660,
+        1711612,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/emitter-housing-height.png": [
+        1711612,
+        1721800,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/grip.jpg": [
+        1721800,
+        1734222,
+        512,
+        512
+      ],
+      "../weapons/titan/textures/grip-height.png": [
+        1734222,
+        1766010,
+        512,
+        512
+      ],
+      "../items/supply-crate/textures/iron.jpg": [
+        1766010,
+        1774372,
+        512,
+        512
+      ],
+      "../items/west-core/textures/machined-cradle.jpg": [
+        1774372,
+        1783724,
+        672,
+        672
+      ],
+      "../items/west-core/textures/machined-cradle-glow.png": [
+        1783724,
+        1784148,
+        672,
+        672
+      ],
+      "../items/west-core/textures/core-mineral.jpg?v=polished2": [
+        1784148,
+        1786020,
+        640,
+        640
+      ],
+      "../items/west-core/textures/core-mineral-height.png": [
+        1786020,
+        1812146,
+        640,
+        640
+      ],
+      "../items/south-core/textures/machined-cradle.jpg": [
+        1812146,
+        1821498,
+        672,
+        672
+      ],
+      "../items/south-core/textures/machined-cradle-glow.png": [
+        1821498,
+        1821922,
+        672,
+        672
+      ],
+      "../items/south-core/textures/core-mineral.jpg?v=polished2": [
+        1821922,
+        1823794,
+        640,
+        640
+      ],
+      "../items/south-core/textures/core-mineral-height.png": [
+        1823794,
+        1849920,
+        640,
+        640
+      ],
+      "../items/east-core/textures/machined-cradle.jpg": [
+        1849920,
+        1859272,
+        672,
+        672
+      ],
+      "../items/east-core/textures/machined-cradle-glow.png": [
+        1859272,
+        1859696,
+        672,
+        672
+      ],
+      "../items/east-core/textures/core-mineral.jpg?v=polished2": [
+        1859696,
+        1861568,
+        640,
+        640
+      ],
+      "../items/east-core/textures/core-mineral-height.png": [
+        1861568,
+        1887694,
+        640,
+        640
+      ],
+      "../items/red-barrel/textures/energy-cell.webp": [
+        1887694,
+        1904386,
+        1254,
+        1254
+      ],
+      "../enemies/ember-beast/smoke.png": [
+        1904386,
+        1927082,
+        480,
+        220
+      ],
+      "../enemies/ember-beast/burst.webp": [
+        1927082,
+        1996920,
+        1254,
+        1254
+      ],
+      "../enemies/ember-beast/residue.webp": [
+        1996920,
+        2024780,
+        768,
+        512
+      ],
+      "../enemies/ember-beast/decay.webp": [
+        2024780,
+        2054964,
+        512,
+        512
+      ],
+      "../enemies/basalt-beast/smoke.png": [
+        2054964,
+        2077660,
+        480,
+        220
+      ],
+      "../enemies/basalt-beast/residue.webp": [
+        2077660,
+        2105520,
+        768,
+        512
+      ],
+      "../enemies/basalt-beast/decay.webp": [
+        2105520,
+        2135704,
+        512,
+        512
+      ],
+      "../enemies/rift-guard/smoke.png": [
+        2135704,
+        2158400,
+        480,
+        220
+      ],
+      "../enemies/rift-guard/burst.webp": [
+        2158400,
+        2228238,
+        1254,
+        1254
+      ],
+      "../enemies/rift-guard/residue.webp": [
+        2228238,
+        2256098,
+        768,
+        512
+      ],
+      "../enemies/rift-guard/decay.webp": [
+        2256098,
+        2286282,
+        512,
+        512
+      ],
+      "../weapons/sidearm/textures/muzzle.webp": [
+        2286282,
+        2309572,
+        1254,
+        314
+      ],
+      "../weapons/sidearm/textures/smoke.png": [
+        2309572,
+        2332268,
+        480,
+        220
+      ],
+      "../weapons/pulsePlus/textures/muzzle.webp": [
+        2332268,
+        2355558,
+        1254,
+        314
+      ],
+      "../weapons/pulsePlus/textures/smoke.png": [
+        2355558,
+        2378254,
+        480,
+        220
+      ],
+      "../weapons/scatter/textures/muzzle.webp": [
+        2378254,
+        2401544,
+        1254,
+        314
+      ],
+      "../weapons/scatter/textures/smoke.png": [
+        2401544,
+        2424240,
+        480,
+        220
+      ],
+      "../weapons/scatterPlus/textures/muzzle.webp": [
+        2424240,
+        2447530,
+        1254,
+        314
+      ],
+      "../weapons/scatterPlus/textures/smoke.png": [
+        2447530,
+        2470226,
+        480,
+        220
+      ],
+      "../weapons/gatling/textures/muzzle.webp": [
+        2470226,
+        2493516,
+        1254,
+        314
+      ],
+      "../weapons/gatling/textures/smoke.png": [
+        2493516,
+        2516212,
+        480,
+        220
+      ],
+      "../weapons/plasma/textures/muzzle.webp": [
+        2516212,
+        2539502,
+        1254,
+        314
+      ],
+      "../weapons/plasma/textures/smoke.png": [
+        2539502,
+        2562198,
+        480,
+        220
+      ],
+      "../weapons/plasma/textures/burst.webp": [
+        2562198,
+        2632036,
+        1254,
+        1254
+      ],
+      "../weapons/titan/textures/muzzle.webp": [
+        2632036,
+        2655326,
+        1254,
+        314
+      ],
+      "../weapons/titan/textures/smoke.png": [
+        2655326,
+        2678022,
+        480,
+        220
+      ],
+      "../weapons/titan/textures/burst.webp": [
+        2678022,
+        2747860,
+        1254,
+        1254
+      ],
+      "../items/red-barrel/textures/detonation.webp": [
+        2747860,
+        2817698,
+        1254,
+        1254
+      ],
+      "../items/red-barrel/textures/soot.webp": [
+        2817698,
+        2853508,
+        512,
+        512
+      ],
+      "../items/red-barrel/textures/smoke.png": [
+        2853508,
+        2876204,
+        480,
+        220
+      ],
+      "textures/factory/dirty_concrete_disp_1k.jpg": [
+        2876204,
+        2895508,
+        1024,
+        1024
+      ],
+      "textures/yard/caldera.webp": [
+        2895508,
+        2917216,
+        1774,
+        887
+      ],
+      "textures/yard/vent-lane.webp": [
+        2917216,
+        2917646,
+        256,
+        256
+      ],
+      "textures/effects/detonation.webp": [
+        2917646,
+        2987484,
+        1254,
+        1254
+      ],
+      "textures/effects/yard-fire.webp": [
+        2987484,
+        3006306,
+        1152,
+        1152
+      ],
+      "runtime/ember-beast.finish.webp?v=3d338576fc24": [
+        3006306,
+        3046294,
+        552,
+        552
+      ],
+      "runtime/ember-beast.normal.webp?v=3f832ca470e5": [
+        3046294,
+        3093268,
+        1104,
+        1104
+      ],
+      "runtime/basalt-beast.finish.webp?v=d0e652f4fb82": [
+        3093268,
+        3138742,
+        552,
+        552
+      ],
+      "runtime/basalt-beast.normal.webp?v=476c741d0b95": [
+        3138742,
+        3187040,
+        1104,
+        1104
+      ],
+      "runtime/rift-guard.finish.webp?v=9a5f0206701a": [
+        3187040,
+        3241262,
+        552,
+        552
+      ],
+      "runtime/rift-guard.normal.webp?v=6a151d3c1659": [
+        3241262,
+        3270958,
+        1104,
+        1104
+      ],
+      "runtime/inductionPlate.finish.webp?v=8012ea54adc1": [
+        3270958,
+        3275022,
+        512,
+        512
+      ],
+      "runtime/inductionPlate.normal.webp?v=c6fac837abd3": [
+        3275022,
+        3279878,
+        1024,
+        1024
+      ],
+      "runtime/sidearm.shell.finish.webp?v=db5751aae0e4": [
+        3279878,
+        3299566,
+        512,
+        512
+      ],
+      "runtime/sidearm.shell.normal.webp?v=38973fcc2753": [
+        3299566,
+        3313990,
+        1024,
+        1024
+      ],
+      "runtime/pulsePlus.chrome.finish.webp?v=0d6208e211f7": [
+        3313990,
+        3363994,
+        512,
+        512
+      ],
+      "runtime/pulsePlus.chrome.normal.webp?v=6035b0039943": [
+        3363994,
+        3388750,
+        1024,
+        1024
+      ],
+      "runtime/scatter.shell.finish.webp?v=d4f14fb14c81": [
+        3388750,
+        3445348,
+        512,
+        512
+      ],
+      "runtime/scatter.shell.normal.webp?v=62070d83539f": [
+        3445348,
+        3483470,
+        1024,
+        1024
+      ],
+      "runtime/scatterPlus.steel.finish.webp?v=d4f14fb14c81": [
+        3483470,
+        3540068,
+        512,
+        512
+      ],
+      "runtime/scatterPlus.steel.normal.webp?v=62070d83539f": [
+        3540068,
+        3578190,
+        1024,
+        1024
+      ],
+      "runtime/gatling.housing.finish.webp?v=a860a781df28": [
+        3578190,
+        3641360,
+        512,
+        512
+      ],
+      "runtime/gatling.housing.normal.webp?v=e0c1a4554713": [
+        3641360,
+        3679184,
+        1024,
+        1024
+      ],
+      "runtime/gatling.shell.finish.webp?v=db5751aae0e4": [
+        3679184,
+        3698872,
+        512,
+        512
+      ],
+      "runtime/gatling.shell.normal.webp?v=38973fcc2753": [
+        3698872,
+        3713296,
+        1024,
+        1024
+      ],
+      "runtime/plasma.receiver.finish.webp?v=a860a781df28": [
+        3713296,
+        3776466,
+        512,
+        512
+      ],
+      "runtime/plasma.receiver.normal.webp?v=e0c1a4554713": [
+        3776466,
+        3814290,
+        1024,
+        1024
+      ],
+      "runtime/titan.armor.finish.webp?v=115bb435080d": [
+        3814290,
+        3871926,
+        512,
+        512
+      ],
+      "runtime/titan.armor.normal.webp?v=a3f52c45d01f": [
+        3871926,
+        3905390,
+        1024,
+        1024
+      ],
+      "runtime/supply-crate.crateShell.finish.webp?v=aadad2916436": [
+        3905390,
+        3906562,
+        256,
+        256
+      ],
+      "runtime/supply-crate.crateShell.normal.webp?v=0d3541f24cb7": [
+        3906562,
+        3908268,
+        512,
+        512
+      ],
+      "runtime/supply-crate.crateHardware.finish.webp?v=efc651a3e5f9": [
+        3908268,
+        3969666,
+        256,
+        256
+      ],
+      "runtime/supply-crate.crateHardware.normal.webp?v=1f5f534c825f": [
+        3969666,
+        4030642,
+        512,
+        512
+      ],
+      "runtime/shared-case.cacheCase.finish.webp?v=a60815e9df7c": [
+        4030642,
+        4032916,
+        256,
+        256
+      ],
+      "runtime/shared-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        4032916,
+        4035870,
+        512,
+        512
+      ],
+      "runtime/pulse-case.cacheCase.finish.webp?v=a60815e9df7c": [
+        4035870,
+        4038144,
+        256,
+        256
+      ],
+      "runtime/pulse-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        4038144,
+        4041098,
+        512,
+        512
+      ],
+      "runtime/scatter-case.scatterCase.finish.webp?v=a60815e9df7c": [
+        4041098,
+        4043372,
+        256,
+        256
+      ],
+      "runtime/scatter-case.scatterCase.normal.webp?v=61916e7b43f9": [
+        4043372,
+        4046326,
+        512,
+        512
+      ],
+      "runtime/shell-case.cacheCase.finish.webp?v=a60815e9df7c": [
+        4046326,
+        4048600,
+        256,
+        256
+      ],
+      "runtime/shell-case.cacheCase.normal.webp?v=61916e7b43f9": [
+        4048600,
+        4051554,
+        512,
+        512
+      ],
+      "runtime/backpack.backpack.finish.webp?v=635ea504b5ca": [
+        4051554,
+        4058198,
+        256,
+        256
+      ],
+      "runtime/backpack.backpack.normal.webp?v=53066b411b16": [
+        4058198,
+        4069686,
+        512,
+        512
+      ],
+      "runtime/aid-kit.fieldPack.finish.webp?v=7a8a15ffa853": [
+        4069686,
+        4076206,
+        256,
+        256
+      ],
+      "runtime/aid-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        4076206,
+        4088922,
+        512,
+        512
+      ],
+      "runtime/ammo-kit.fieldPack.finish.webp?v=7a8a15ffa853": [
+        4088922,
+        4095442,
+        256,
+        256
+      ],
+      "runtime/ammo-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        4095442,
+        4108158,
+        512,
+        512
+      ],
+      "runtime/pulse-kit.fieldPack.finish.webp?v=7a8a15ffa853": [
+        4108158,
+        4114678,
+        256,
+        256
+      ],
+      "runtime/pulse-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        4114678,
+        4127394,
+        512,
+        512
+      ],
+      "runtime/scatter-kit.scatterPack.finish.webp?v=7a8a15ffa853": [
+        4127394,
+        4133914,
+        256,
+        256
+      ],
+      "runtime/scatter-kit.scatterPack.normal.webp?v=eeba7761983b": [
+        4133914,
+        4146630,
+        512,
+        512
+      ],
+      "runtime/shell-kit.fieldPack.finish.webp?v=7a8a15ffa853": [
+        4146630,
+        4153150,
+        256,
+        256
+      ],
+      "runtime/shell-kit.fieldPack.normal.webp?v=eeba7761983b": [
+        4153150,
+        4165866,
+        512,
+        512
+      ],
+      "runtime/west-core.coreCradle.rg.webp?v=30e797d61736": [
+        4165866,
+        4184956,
+        672,
+        672
+      ],
+      "runtime/south-core.coreCradle.rg.webp?v=30e797d61736": [
+        4184956,
+        4204046,
+        672,
+        672
+      ],
+      "runtime/east-core.coreCradle.rg.webp?v=30e797d61736": [
+        4204046,
+        4223136,
+        672,
+        672
+      ],
+      "runtime/energyCell.finish.webp?v=b12fd98a34ac": [
+        4223136,
+        4284512,
+        256,
+        256
+      ],
+      "runtime/energyCell.normal.webp?v=a7ab06d7a982": [
+        4284512,
+        4332458,
+        512,
+        512
+      ]
+    }
+  },
+  "webm": {
+    "runtime/rain-on-steel.ogg?v=a903c4ffae0b": "runtime/rain-on-steel.webm?v=a926573b35e7",
+    "runtime/yard-wind.ogg?v=f3228445e3bb": "runtime/yard-wind.webm?v=d7fd359a70d2",
+    "runtime/cooling-loop.ogg?v=7ce865442ede": "runtime/cooling-loop.webm?v=d967d3478b74",
+    "runtime/containment-score.ogg?v=0771a4e57adb": "runtime/containment-score.webm?v=5874b1e4f0b0",
+    "runtime/return-to-kashmir.ogg?v=00d9f1b1a02c": "runtime/return-to-kashmir.webm?v=94db446d024c",
+    "runtime/last-crossing.ogg?v=b94d8d67dcf6": "runtime/last-crossing.webm?v=e7c262248c2b",
+    "runtime/closing-gate.ogg?v=8a64c1dafe8f": "runtime/closing-gate.webm?v=708547add881",
+    "audio/music/combat/a-taste-of-freedom.ogg": "runtime/combat-a-taste-of-freedom.webm?v=0f34fb87a46d",
+    "audio/music/combat/aria-extended-mix.ogg": "runtime/combat-aria-extended-mix.webm?v=5163a6bd0d69",
+    "audio/music/combat/earth-shaker-drums.ogg": "runtime/combat-earth-shaker-drums.webm?v=cd5397655faf",
+    "audio/music/combat/unknown.ogg": "runtime/combat-unknown.webm?v=6c052db9ec19",
+    "audio/music/combat/golem-tower.ogg": "runtime/combat-golem-tower.webm?v=df0b43e31e8c",
+    "audio/music/combat/world-championship-2024.ogg": "runtime/combat-world-championship-2024.webm?v=9abe8c95f015",
+    "audio/music/combat/silverfrost-mountains.ogg": "runtime/combat-silverfrost-mountains.webm?v=a5f208631150",
+    "audio/music/combat/cloud-pusher.ogg": "runtime/combat-cloud-pusher.webm?v=54cba06f37f5",
+    "audio/music/combat/evolveation.ogg": "runtime/combat-evolveation.webm?v=96147acd4175",
+    "audio/music/combat/return-to-kashmir.ogg": "runtime/combat-return-to-kashmir.webm?v=b04b46ad401d",
+    "audio/music/combat/tower-fierce.ogg": "runtime/combat-tower-fierce.webm?v=12bd76b26905",
+    "audio/music/combat/re-wo-jie-si-ming.ogg": "runtime/combat-re-wo-jie-si-ming.webm?v=b311b3c1f3f7",
+    "audio/music/combat/lian-xin-po-wang.ogg": "runtime/combat-lian-xin-po-wang.webm?v=fe41ede3fe07",
+    "audio/music/combat/ku-zhi-fen-xiang.ogg": "runtime/combat-ku-zhi-fen-xiang.webm?v=e66b08f21091",
+    "audio/music/combat/bai-xian-zhe-feng.ogg": "runtime/combat-bai-xian-zhe-feng.webm?v=28d935909d7a",
+    "audio/music/combat/the-flag-is-still.ogg": "runtime/combat-the-flag-is-still.webm?v=3d1405b53207",
+    "audio/music/combat/wu-cheng-xuan-fan.ogg": "runtime/combat-wu-cheng-xuan-fan.webm?v=6da2c38d74f3"
+  }
+}

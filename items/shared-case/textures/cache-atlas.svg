@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#20262a"/><stop offset=".14" stop-color="#525958"/>
+      <stop offset=".16" stop-color="#1a2022"/><stop offset=".26" stop-color="#3e4547"/>
+      <stop offset=".89" stop-color="#24282b"/><stop offset="1" stop-color="#15191b"/>
+    </linearGradient>
+    <linearGradient id="hardware" x2="0" y2="1">
+      <stop stop-color="#888879"/><stop offset=".26" stop-color="#383b39"/>
+      <stop offset=".52" stop-color="#73736b"/><stop offset=".62" stop-color="#c8beb0"/>
+      <stop offset=".7" stop-color="#656059"/><stop offset="1" stop-color="#363634"/>
+    </linearGradient>
+    <pattern id="warning" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="skewX(-33)">
+      <rect width="16" height="32" fill="#1f2223"/>
+    </pattern>
+    <pattern id="code" width="17" height="18" patternUnits="userSpaceOnUse">
+      <path fill="#e5dfc8" d="M0 0h2v18H0zm5 0h5v18H5zm8 0h1v18h-1z"/>
+    </pattern>
+    <linearGradient id="dust" x2="0" y2="1">
+      <stop stop-color="#fff4bd" stop-opacity=".10"/><stop offset=".22" stop-color="#322416" stop-opacity=".22"/>
+      <stop offset=".37" stop-color="#201910" stop-opacity=".01"/><stop offset=".68" stop-color="#301907" stop-opacity=".06"/>
+      <stop offset="1" stop-color="#311d13" stop-opacity=".66"/>
+    </linearGradient>
+    <filter id="soil" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".034 .018" numOctaves="5" seed="23"/>
+      <feColorMatrix values="0 0 0 0 .13  0 0 0 0 .08  0 0 0 0 .03  0 0 0 2.7 -1.2"/>
+    </filter>
+    <filter id="wear" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".33 .19" numOctaves="3" seed="41"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="3.6" intercept="-1.5"/></feComponentTransfer>
+    </filter>
+    <g id="fastener">
+      <rect width="44" height="93" rx="5" fill="#14191a" stroke="#746955" stroke-width="3"/>
+      <rect x="5" y="9" width="34" height="65" rx="3" fill="url(#hardware)"/>
+      <rect x="11" y="23" width="22" height="10" rx="2" fill="#17191a"/>
+      <circle cx="22" cy="83" r="5" fill="#aa9c84"/>
+    </g>
+    <g id="frame">
+      <rect width="512" height="512" fill="url(#steel)"/>
+      <path d="M0 44h512v62H0zM0 417h512v34H0zM0 154h48v226H0zm464 0h48v226h-48z" fill="currentColor"/>
+      <path d="M126 55h260v40H126zM142 421h228v25H142z" fill="url(#warning)"/>
+      <path d="M0 114h512M0 405h512" fill="none" stroke="#121719" stroke-width="9"/>
+      <path d="M0 120h512M0 411h512" fill="none" stroke="#8a806e" stroke-width="2"/>
+      <path d="M108 133h296l25 26v206l-25 25H108l-25-25V159z" stroke="#74706b" stroke-width="5" fill="#171c20"/>
+      <path d="M116 143h280l22 23v192l-22 22H116l-22-22V166z" fill="currentColor"/>
+      <path d="M122 152h269l18 20v181l-18 18H122l-19-19V172z" fill="none" stroke="#222929" stroke-width="4"/>
+      <path d="M72 195v144m368-144v144" stroke="#141819" stroke-width="13" stroke-linecap="round"/>
+      <path d="M68 196v141m368-141v141" stroke="#85847a" stroke-width="3" stroke-linecap="round"/>
+      <use xlink:href="#fastener" x="64" y="60"/><use xlink:href="#fastener" x="404" y="60"/>
+      <path d="M61 389v83h46v-83zm344 0v83h46v-83z" fill="#25292a" stroke="#4b514f" stroke-width="4"/>
+      <rect x="139" y="461" width="86" height="13" fill="url(#code)"/>
+      <path d="M318 464h61m-61 7h32" stroke="#bab39d" stroke-width="3"/>
+      <rect width="512" height="512" fill="url(#dust)"/>
+      <path d="M122 164l17-3m209 11l39-3m-267 186h61m167 4h35m-266 6l15-14m262-178l-4 37M24 52h88m291 54h63m-185 334l116-8" fill="none" stroke="#f4ebcd" stroke-width="2" opacity=".53"/>
+    </g>
+    <g id="badge">
+      <rect x="157" y="167" width="198" height="145" rx="9" fill="#1b2021"/>
+      <path d="M116 196v81m280-81v81" stroke="#1c2224" stroke-width="9" stroke-dasharray="10 6"/>
+    </g>
+  </defs>
+  <g color="#f9af34">
+    <use xlink:href="#frame"/><use xlink:href="#badge"/>
+    <path fill="#ffe7ac" d="M199 202h26v79h-26zm44 0h26v79h-26zm44 0h26v79h-26z"/>
+  </g>
+  <g transform="translate(512 0)" color="#30dcf3">
+    <use xlink:href="#frame"/><use xlink:href="#badge"/>
+    <path fill="#bafcff" d="M263 178h42l-36 45h43l-88 80 22-56h-42z"/>
+  </g>
+  <g transform="translate(0 512)" color="#ff6463">
+    <use xlink:href="#frame"/><use xlink:href="#badge"/>
+    <path fill="#ffe5c7" d="M256 178l14 38 33-22-17 33 42 12-42 13 17 35-33-22-14 38-13-38-35 22 18-35-42-13 42-12-18-33 35 22z"/>
+    <circle cx="256" cy="240" r="15" fill="#272120"/>
+  </g>
+  <g transform="translate(512 512)" color="#706c61">
+    <use xlink:href="#frame"/>
+    <rect x="117" y="172" width="278" height="171" rx="28" fill="#202322" stroke="#bbb1a0" stroke-width="6"/>
+    <rect x="129" y="184" width="254" height="148" rx="23" fill="url(#steel)"/>
+    <path d="M160 213v84h192v-84" stroke="#101312" fill="none" stroke-width="30" stroke-linejoin="round"/>
+    <path d="M160 207v84h192v-84" stroke="url(#hardware)" fill="none" stroke-width="16" stroke-linejoin="round"/>
+    <rect x="177" y="272" width="158" height="33" rx="8" fill="#1d201d" stroke="#68685c" stroke-width="3"/>
+    <path d="M189 282h134" stroke="#4b4a40" stroke-dasharray="3 7" stroke-width="12"/>
+    <path d="M135 201h50v37h-50zm192 0h50v37h-50z" fill="url(#hardware)" stroke="#232521" stroke-width="4"/>
+  </g>
+  <g fill="#151b1e" font-family="Arial, sans-serif" font-size="35" font-weight="900" letter-spacing="4" text-anchor="middle">
+    <text x="256" y="354">01 / 04</text><text x="768" y="354">02</text><text x="256" y="866">05</text>
+  </g>
+  <rect width="1024" height="1024" filter="url(#soil)" opacity=".50"/>
+  <rect width="1024" height="1024" filter="url(#wear)" opacity=".14"/>
+</svg>

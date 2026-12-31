@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="576" height="1536" viewBox="0 0 576 1536">
+  <defs>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#526064"/>
+      <stop offset=".17" stop-color="#202d30"/>
+      <stop offset="1" stop-color="#090f11"/>
+    </linearGradient>
+    <g id="case">
+      <rect width="576" height="192" fill="#0d1315"/>
+      <rect x="4" y="4" width="568" height="184" fill="url(#steel)" stroke="#617071" stroke-width="3"/>
+      <path d="M28 35L41 22H535L548 35V157L535 170H41L28 157Z" fill="#091316" stroke="currentColor" stroke-width="6"/>
+      <path d="M38 40L46 32H189V160H46L38 152Z" fill="currentColor"/>
+      <path d="M515 42V150M499 42V150" stroke="currentColor" stroke-width="9"/>
+      <g fill="#a7aba2" stroke="#05090b" stroke-width="4">
+        <circle cx="17" cy="17" r="6"/><circle cx="559" cy="17" r="6"/>
+        <circle cx="17" cy="175" r="6"/><circle cx="559" cy="175" r="6"/>
+      </g>
+    </g>
+    <g id="lock" fill="#071413">
+      <rect x="69" y="82" width="86" height="63" rx="8"/>
+      <path d="M112 111V128" stroke="currentColor" stroke-width="10"/>
+      <circle cx="112" cy="108" r="10" fill="currentColor"/>
+    </g>
+    <g id="remote" color="#5c6366">
+      <use xlink:href="#case"/>
+      <path d="M101 82H84A24 24 0 0 0 84 130H101M126 82H143A24 24 0 0 1 143 130H126M87 106H140" transform="translate(0 -10)" fill="none" stroke="#161616" stroke-width="14"/>
+    </g>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="82" font-weight="850" text-anchor="middle" fill="#f6faf0">
+    <g color="#41f79f">
+      <use xlink:href="#case"/><use xlink:href="#lock"/>
+      <path d="M86 90V69A26 26 0 0 1 138 69" fill="none" stroke="#071413" stroke-width="14"/>
+      <text x="341" y="124">可开启</text>
+    </g>
+    <g transform="translate(0 192)" color="#ff5038">
+      <use xlink:href="#case"/><use xlink:href="#lock"/>
+      <path d="M86 88V72A26 26 0 0 1 138 72V88" fill="none" stroke="#071413" stroke-width="14"/>
+      <text x="341" y="124">已上锁</text>
+    </g>
+    <g transform="translate(0 384)" color="#ffb327">
+      <use xlink:href="#case"/>
+      <path d="M75 57L152 134M75 134L152 57" stroke="#201508" stroke-width="23"/>
+      <text x="341" y="124">需破拆</text>
+    </g>
+    <g transform="translate(0 576)" fill="#97a3a6">
+      <use xlink:href="#remote"/>
+      <text x="342" y="83" font-size="46">北门引道</text>
+      <text x="342" y="143" font-size="45">启动厂区开关</text>
+    </g>
+    <g transform="translate(0 768)" color="#687378" fill="#a4b1b5">
+      <use xlink:href="#case"/>
+      <circle cx="112" cy="96" r="43" fill="#141b1d"/>
+      <path d="M84 96H140" stroke="currentColor" stroke-width="15"/>
+      <text x="341" y="119" font-size="66">对侧开启</text>
+    </g>
+    <g transform="translate(0 960)" fill="#97a3a6">
+      <use xlink:href="#remote"/>
+      <text x="342" y="83" font-size="46">西北军械库</text>
+      <text x="342" y="143" font-size="45">领取逃生钥匙</text>
+    </g>
+    <g transform="translate(0 1152)" fill="#97a3a6">
+      <use xlink:href="#remote"/>
+      <text x="342" y="83" font-size="46">东南救援站</text>
+      <text x="342" y="143" font-size="52">接回小精灵</text>
+    </g>
+    <g transform="translate(0 1344)" fill="#97a3a6">
+      <use xlink:href="#remote"/>
+      <text x="342" y="83" font-size="46">中庭泄压台</text>
+      <text x="342" y="143" font-size="52">关闭任一座</text>
+    </g>
+  </g>
+</svg>

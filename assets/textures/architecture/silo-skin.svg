@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1536" viewBox="0 0 1024 1536">
+  <defs>
+    <linearGradient id="finish" x2=".02" y2="1">
+      <stop stop-color="#677879"/><stop offset=".055" stop-color="#a1b2b0"/>
+      <stop offset=".27" stop-color="#cfd3c6"/><stop offset=".74" stop-color="#bdc6bc"/>
+      <stop offset=".97" stop-color="#96a5a1"/><stop offset="1" stop-color="#7d8986"/>
+    </linearGradient>
+    <pattern id="joints" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M0 0V128M0 0H128" stroke="#273839" stroke-width="4" opacity=".7"/>
+      <path d="M4 4V128M4 4H128" stroke="#fdf7df" stroke-width="2" opacity=".55"/>
+      <g fill="#374245" opacity=".78">
+        <circle cx="11" cy="10" r="2.4"/><circle cx="11" cy="64" r="2.4"/><circle cx="65" cy="10" r="2.4"/>
+      </g>
+    </pattern>
+    <pattern id="ribs" width="16" height="31" patternUnits="userSpaceOnUse">
+      <path d="M2 0v31" stroke="#586760" stroke-width="3"/><path d="M5 0v31" stroke="#f3f4e4" stroke-width="2"/>
+    </pattern>
+    <filter id="pits" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".39 .27" numOctaves="3" seed="81"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="1" intercept=".4"/></feComponentTransfer>
+    </filter>
+    <filter id="runoff" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".065 .005" numOctaves="4" seed="38"/>
+      <feColorMatrix values="0 0 0 0 .24 0 0 0 0 .13 0 0 0 0 .06 1.65 1.2 0 0 -1.52"/>
+    </filter>
+    <g id="bay">
+      <rect width="1024" height="512" fill="url(#finish)"/>
+      <path d="M64 0h132v512H64zM828 0h132v512H828z" fill="#246678"/>
+      <path d="M209 0v512M815 0v512" stroke="#236672" stroke-width="10"/>
+      <rect width="1024" height="512" fill="url(#ribs)" opacity=".23"/>
+    </g>
+  </defs>
+  <use xlink:href="#bay"/><use xlink:href="#bay" y="512"/><use xlink:href="#bay" y="1024"/>
+  <g fill="#17495c" id="drum">
+    <path d="M0 552H1024V607H0ZM0 934H1024V972H0Z"/>
+    <text x="512" y="899" font-family="monospace" font-size="41" text-anchor="middle" font-weight="bold" letter-spacing="9">AIRLIFT</text>
+  </g>
+  <use xlink:href="#drum" y="512"/>
+  <g fill="#17495c" font-family="monospace" font-size="258" text-anchor="middle" font-weight="bold">
+    <text x="512" y="833">A1</text><text x="512" y="1345">A2</text>
+  </g>
+  <rect width="1024" height="1536" fill="url(#joints)"/>
+  <rect width="1024" height="1536" filter="url(#pits)" opacity=".26"/>
+  <rect width="1024" height="1536" filter="url(#runoff)" opacity=".62"/>
+</svg>

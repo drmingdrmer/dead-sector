@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="prism" x2="0" y2="1">
+      <stop stop-color="#888"/>
+      <stop offset=".13" stop-color="#383838"/>
+      <stop offset=".43" stop-color="#202020"/>
+      <stop offset=".59" stop-color="#464646"/>
+      <stop offset=".65" stop-color="#373737"/>
+      <stop offset=".81" stop-color="#141414"/>
+      <stop offset="1" stop-color="#777"/>
+    </linearGradient>
+    <linearGradient id="cut" x2=".86" y2=".38">
+      <stop stop-color="#aaa"/>
+      <stop offset=".24" stop-color="#555"/>
+      <stop offset="1" stop-color="#090909"/>
+    </linearGradient>
+    <radialGradient id="fire">
+      <stop stop-color="#fafafa"/>
+      <stop offset=".25" stop-color="#ccc" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#888" stop-opacity="0"/>
+    </radialGradient>
+    <g id="face">
+      <path d="M0 190 5 0H90L95 190 47 323Z" fill="url(#prism)"/>
+      <path d="M5 0 18 73 7 142 0 190Z M90 0 66 123 95 190Z M0 190 47 323 28 210Z" fill="url(#cut)" opacity=".82"/>
+      <path d="M0 190 36 155 49 32 79 81 61 164 95 190Z" fill="url(#cut)" opacity=".36"/>
+      <path d="M0 190 52 203 47 323Z M94 188 52 203 76 243Z" fill="url(#cut)" opacity=".77"/>
+      <path d="M7 82 47 16 10 104Z M79 62 39 153 47 149Z M30 206 18 208 41 265Z" fill="#bbb" opacity=".23"/>
+      <g fill="none" stroke="white">
+        <path d="M0 191 5 0H90L95 190 47 323Z" opacity=".56" stroke-width="2"/>
+        <path d="M1 190 52 203 95 190M52 203 47 323M94 190 67 123 90 0" opacity=".28"/>
+        <path d="M8 13 4 109M3 155 1 191 31 278M94 185 92 89" stroke-width="1.5"/>
+      </g>
+    </g>
+  </defs>
+  <rect width="512" height="512" fill="#242424"/>
+  <path d="M0 496 50 428H135L185 496 93 512Z M190 428H284L246 504Z M328 328 404 366 418 450 328 422Z" fill="url(#cut)" stroke="#aaa" stroke-width="3"/>
+  <!-- The sixth face lies across the atlas, with its tip pointing right. -->
+  <use xlink:href="#face"/>
+  <use xlink:href="#face" transform="translate(195) scale(-1 1)" opacity=".63"/>
+  <use xlink:href="#face" x="200" opacity=".9"/>
+  <use xlink:href="#face" transform="translate(395) scale(-1 1)"/>
+  <use xlink:href="#face" x="400" opacity=".61"/>
+  <use xlink:href="#face" transform="translate(0 423) rotate(-90)" opacity=".74"/>
+  <g fill="url(#fire)">
+    <ellipse cx="7" cy="183" rx="12" ry="48"/>
+    <ellipse cx="128" cy="75" rx="24" ry="44" opacity=".32"/>
+    <ellipse cx="293" cy="165" rx="10" ry="65"/>
+    <ellipse cx="365" cy="114" rx="21" ry="47" opacity=".42"/>
+    <ellipse cx="438" cy="290" rx="12" ry="35"/>
+    <ellipse cx="45" cy="343" rx="48" ry="14" opacity=".78"/>
+  </g>
+</svg>

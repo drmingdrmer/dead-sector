@@ -1,0 +1,59 @@
+{
+  "kind": "core",
+  "line": "west",
+  "name": "西线",
+  "color": "#d3afff",
+  "glow": {
+    "glintColor": "#fff2df",
+    "haloOpacity": 0.26,
+    "glintOpacity": 1,
+    "spillOpacity": 0.26,
+    "lightIntensity": 17,
+    "lightReach": 4.4
+  },
+  "model": {
+    "file": "west-core.glb",
+    "materials": {"core cradle": "coreCradle", "cradle clamps": "coreCradle", "*": "crystal"},
+    "source": "west-core.sculta"
+  },
+  "materials": {
+    "coreCradle": {
+      "map": "textures/machined-cradle.jpg",
+      "color": "#ede3e9",
+      "roughness": 1,
+      "metalness": 0.72,
+      "roughnessMap": "textures/machined-cradle-roughness.png",
+      "bumpMap": "textures/machined-cradle-height.png",
+      "bumpScale": 0.13,
+      "emissiveMap": "textures/machined-cradle-glow.png",
+      "emissive": "#a289ff",
+      "emissiveIntensity": 0.68,
+      "reflections": true
+    },
+    "crystal": {
+      "type": "physical",
+      "map": "textures/core-mineral.jpg?v=polished2",
+      "color": "#faf0ff",
+      "roughness": 0.085,
+      "metalness": 0,
+      "ior": 1.78,
+      "transmission": 0.53,
+      "thickness": 0.32,
+      "attenuationColor": "#d2b2f6",
+      "attenuationDistance": 0.91,
+      "bumpMap": "textures/core-mineral-height.png",
+      "bumpScale": 0.024,
+      "emissiveMap": "textures/core-facets.svg",
+      "emissive": "#d3b3ff",
+      "emissiveIntensity": 4.5,
+      "reflections": true
+    }
+  },
+  "audio": {"west-core.pickup": ["audio/pickup-core.wav", 0.5]},
+  "effectMaps": {
+    "glint": "textures/core-glint.png",
+    "dial": "textures/core-dial.svg",
+    "beacon": "textures/core-beacon.svg",
+    "glow": "textures/soft-glow.png"
+  }
+}

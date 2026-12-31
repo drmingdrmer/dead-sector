@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="nylon" x2=".16" y2="1">
+      <stop stop-color="#252925"/><stop offset=".16" stop-color="#646655"/>
+      <stop offset=".44" stop-color="#3a3d33"/><stop offset=".72" stop-color="#535649"/>
+      <stop offset=".9" stop-color="#242a22"/><stop offset="1" stop-color="#171b17"/>
+    </linearGradient>
+    <linearGradient id="webbing">
+      <stop stop-color="#141612" stop-opacity=".8"/><stop offset=".13" stop-color="#201e10" stop-opacity=".2"/>
+      <stop offset=".29" stop-color="#fffde0" stop-opacity=".18"/><stop offset=".75" stop-color="#fffde0" stop-opacity="0"/>
+      <stop offset="1" stop-color="#3c2c18" stop-opacity=".58"/>
+    </linearGradient>
+    <linearGradient id="buckle" x2="0" y2="1">
+      <stop stop-color="#aaac96"/><stop offset=".12" stop-color="#565b5a"/>
+      <stop offset=".37" stop-color="#1b201f"/><stop offset=".81" stop-color="#303431"/>
+      <stop offset=".9" stop-color="#64685d"/><stop offset="1" stop-color="#121917"/>
+    </linearGradient>
+    <pattern id="weave" width="12" height="10" patternUnits="userSpaceOnUse">
+      <path d="M0 1h12M1 0v10M7 0v10" stroke="#060a09" stroke-width="2"/>
+      <path d="M1 3h5m1 4h5" stroke="#faf2c7"/>
+    </pattern>
+    <filter id="grit" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".049 .085" numOctaves="4" seed="57"/>
+      <feColorMatrix values="0 0 0 0 .16  0 0 0 0 .11  0 0 0 0 .05  0 0 0 2.3 -.97"/>
+    </filter>
+    <g id="strap">
+      <path d="M-38 0h76v512h-76z" fill="#0c100f"/>
+      <path d="M-32 0h64v512h-64z" fill="currentColor"/>
+      <path d="M-32 0h64v512h-64z" fill="url(#webbing)"/>
+      <path d="M-24 0v512M24 0v512" fill="none" stroke="#ded9ab" stroke-width="3" stroke-dasharray="8 6"/>
+      <path d="M-30 107h60v23h-60zm0 271h60v23h-60z" fill="#e8e7cf"/>
+      <rect x="-40" y="204" width="80" height="117" rx="12" fill="#101413"/>
+      <rect x="-38" y="200" width="76" height="104" rx="9" fill="url(#buckle)" stroke="#121612" stroke-width="3"/>
+      <path d="M-28 218h56v17h-56zm0 55h56v13h-56z" fill="#111410"/>
+      <path d="M-24 221h48v10h-48z" fill="currentColor"/>
+      <path d="M-24 247h48m-48 7h48m-48 7h48" stroke="#686858" stroke-width="3"/>
+    </g>
+    <g id="base">
+      <rect width="512" height="512" fill="url(#nylon)"/>
+      <path d="M0 63h512M0 449h512" stroke="#171b17" stroke-width="34"/>
+      <path d="M0 63h512M0 449h512" stroke="#8e897a" stroke-dasharray="6 5" stroke-width="13"/>
+      <path d="M0 64h512M0 449h512" stroke="#252622" stroke-width="3"/>
+      <rect x="126" y="88" width="260" height="336" rx="33" fill="#202825" stroke="#171c17" stroke-width="11"/>
+      <rect x="129" y="86" width="254" height="328" rx="27" fill="currentColor"/>
+      <rect x="144" y="101" width="224" height="298" rx="19" fill="none" stroke="#282d24" stroke-width="4" stroke-dasharray="8 5"/>
+      <path d="M165 127h48m-48 7h23m117 246h42m-26-7h26" stroke="#222b27" stroke-width="5"/>
+      <use xlink:href="#strap" x="83"/><use xlink:href="#strap" x="429"/>
+      <path d="M300 47h63v34h-63z" fill="url(#buckle)" stroke="#161a19" stroke-width="3"/>
+      <rect x="227" y="56" width="94" height="16" rx="8" fill="none" stroke="#aba68d" stroke-width="7"/>
+    </g>
+    <path id="plus" d="M222 0h68v88h57v91h-57v88h-68v-88h-57V88h57z"/>
+    <path id="bars" d="M169 161h41v178h-41zm66 0h42v178h-42zm67 0h41v178h-41z"/>
+    <g id="wear">
+      <rect width="512" height="512" fill="url(#weave)" opacity=".15"/>
+      <rect width="512" height="512" filter="url(#grit)" opacity=".38"/>
+    </g>
+  </defs>
+  <g color="#40dfff">
+    <use xlink:href="#base"/>
+    <path d="M264 126h69l-58 91h59L191 379l43-117h-58z" fill="#082838"/>
+    <use xlink:href="#wear"/>
+  </g>
+  <g transform="translate(512 0)" color="#ffffff">
+    <use xlink:href="#base"/>
+    <use xlink:href="#plus" y="117" fill="#df0011"/>
+    <use xlink:href="#wear"/>
+  </g>
+  <g transform="translate(0 512)" color="#ffc344">
+    <use xlink:href="#base"/><use xlink:href="#bars" fill="#211d18"/>
+    <use xlink:href="#wear"/>
+  </g>
+  <g transform="translate(512 512)" color="#ff7960">
+    <use xlink:href="#base"/>
+    <path d="M256 118l104 132-104 132-104-132z" fill="#311d27"/>
+    <path d="M256 154l15 61 36-33-18 47 49 21-49 18 18 48-36-33-15 63-15-63-36 33 18-48-49-18 49-21-18-47 36 33z" fill="#fff8e0"/>
+    <ellipse cx="256" cy="250" rx="16" ry="22" fill="#311d27"/>
+    <use xlink:href="#wear"/>
+  </g>
+</svg>

@@ -1,0 +1,124 @@
+{
+  "role": "ram",
+  "guide": {"label": "岩甲兽", "status": "冲撞", "detail": "岩甲能抵住正面火力。引它撞墙，趁甲片张开时打亮起的裂缝。", "color": "#a8c4db"},
+  "stats": {
+    "health": 4.65,
+    "speed": 2.63,
+    "evadeSpeed": 3.8,
+    "spacing": 1.9,
+    "sight": 35,
+    "reach": 0,
+    "period": 2.66,
+    "turnRate": 5.8,
+    "remains": {"health": 6, "rounds": 3},
+    "wallReach": 1.16,
+    "lunge": {
+      "stepReach": 1.56,
+      "height": 0,
+      "contact": 1.1,
+      "damage": 18,
+      "radius": 0.54,
+      "stride": 5.064,
+      "prepSpeed": 1.6666666666666667,
+      "exposure": 0.84,
+      "staggerExposure": 0.52,
+      "frontCos": 0.58,
+      "contactLead": 0.28
+    }
+  },
+  "combat": {
+    "ramCollision": {
+      "runup": 1.15, "armorWear": 2, "damage": 2.45, "shove": 1.18, "recovery": 0.78,
+      "player": {
+        "shoveDistance": 4.6, "liftSpeed": 0.62, "liftLimit": 2.9, "speedLimit": 9.2,
+        "shortStrike": 0.58, "braking": 0.9, "viewKick": 2.25, "viewDuration": 0.42, "rumbleMs": 160
+      }
+    },
+    "basaltStomp": {
+      "triggerRange": 2.65, "radius": 3.3, "strike": 0.9, "openAt": 0.53, "cooldown": 4.6,
+      "damage": 14, "enemyDamage": 0.85, "armorWear": 1, "stagger": 0.55, "waveTime": 0.34,
+      "player": {
+        "shoveDistance": 2.15, "liftSpeed": 1.05, "minForce": 0.55, "braking": 0.9,
+        "viewKick": 1.4, "viewDuration": 0.32
+      }
+    }
+  },
+  "residue": {"color": "#b46e56", "roughness": 0.72, "opacity": 0.94},
+  "effectMaps": {"glow": "glow.png", "smoke": "smoke.png", "residue": "residue.webp", "decay": "decay.webp"},
+  "effects": {
+    "ramLane": {"color": "#ffcc73", "opacity": 0.82},
+    "basaltStomp": {"warningColor": "#ffbb73", "waveColor": "#ffe5b0"},
+    "basalt": {"windup": "#ffb94e", "exposed": "#ff913d"}
+  },
+  "model": {
+    "file": "basalt-beast.glb",
+    "actor": {
+      "socket": "Head",
+      "offset": [0, -0.047, 0.525],
+      "growlCaption": "basaltGrowl",
+      "groundContact": 0.488,
+      "footPlants": [0.25, 0.75]
+    },
+    "materials": {"Beast atlas": "basaltSkin", "Basalt plates": "basaltShell", "Basalt eyes": "basaltEyes"}
+  },
+  "surfaceBake": {
+    "material": "basaltSkin", "relief": 0.43, "folds": 0.68, "pores": 0.32, "polish": 1.4,
+    "roughnessBias": [14, -6, 13, 12, 4, -6, -6, -6, -5]
+  },
+  "materials": {
+    "basaltSkin": {
+      "type": "physical",
+      "color": [1.24, 0.97, 0.62],
+      "roughness": 1,
+      "metalness": 0,
+      "ior": 1.46,
+      "diffuseRoughness": 0.54,
+      "subsurface": [0.39, 0.16, 0.08],
+      "specularIntensity": 0.7,
+      "reflections": true,
+      "map": "albedo.png",
+      "roughnessMap": "roughness.png",
+      "bumpMap": "height.png",
+      "bumpScale": 2.2
+    },
+    "basaltEyes": {
+      "map": "iris.webp",
+      "emissiveMap": "iris.webp",
+      "emissive": "#ffdda3",
+      "emissiveIntensity": 1.01,
+      "roughness": 0.2
+    },
+    "basaltShell": {
+      "map": "albedo.png",
+      "type": "physical",
+      "color": [0.82, 1.15, 1.47],
+      "roughness": 1,
+      "ior": 1.51,
+      "diffuseRoughness": 0.78,
+      "specularIntensity": 0.53,
+      "metalness": 0,
+      "roughnessMap": "roughness.png",
+      "bumpMap": "height.png",
+      "bumpScale": 2.9,
+      "emissiveMap": "albedo.png",
+      "reflections": true
+    },
+    "basaltExposed": {"color": [3.5, 1.15, 0.42], "emissive": "#ff913d", "emissiveIntensity": 1.6}
+  },
+  "reverb": ["metal", "fall", "concreteStep", "steelStep", "splash"],
+  "echo": {"growl": 1.12, "warning": 1, "lunge": 0.86, "bodyImpact": 0.68, "armorBreak": 0.62},
+  "audio": {
+    "warning": ["audio/basalt-charge.wav", 0.84],
+    "lunge": ["audio/basalt-ram.wav", 0.84],
+    "bodyImpact": ["audio/basalt-slam.wav", 0.96],
+    "growl": [["audio/basalt-growl-01.wav", "audio/basalt-growl-02.wav", "audio/basalt-growl-03.wav"], 0.82],
+    "fall": ["audio/enemy-fall.wav", 0.59],
+    "concreteStep": [["audio/step-concrete.wav", "audio/step-concrete-02.wav", "audio/step-concrete-03.wav", "audio/step-concrete-04.wav"], 0.37],
+    "steelStep": [["audio/step-steel.wav", "audio/step-steel-02.wav", "audio/step-steel-03.wav", "audio/step-steel-04.wav"], 0.332],
+    "splash": [["audio/splash-step-01.wav", "audio/splash-step-02.wav", "audio/splash-step-03.wav"], 0.27],
+    "flesh": ["audio/impact-enemy.wav", 0.57],
+    "metal": [["audio/impact-metal-01.wav", "audio/impact-metal-02.wav"], 0.52],
+    "armorBreak": ["audio/impact-armor-break.wav", 0.68],
+    "precisionHit": ["audio/impact-precision.wav", 0.41]
+  }
+}
